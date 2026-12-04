@@ -1,0 +1,903 @@
+{
+  "id": "soneto_v_escrito_esta_en_mi_alma",
+  "title": "Soneto V: «Escrito está en mi alma»",
+  "work": "Soneto V · Argumento y tópicos",
+  "author": "Garcilaso de la Vega",
+  "folder": "Española",
+  "critics": "Cátedra (Clase 7) · Blecua",
+  "duration": 138.15,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Forma · Petrarquismo y Cancionero",
+      "start": 0.0,
+      "end": 30.24,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Soneto V · Garcilaso",
+      "badgeSub": "ABBA ABBA CDE CDE · Petrarquismo + Cancionero",
+      "badgeAt": 1.5
+    },
+    {
+      "type": "foco",
+      "chapter": "Cuarteto 1 · Escritura en el alma",
+      "start": 30.24,
+      "end": 53.27,
+      "title": "El <span>gesto</span> escrito en el alma",
+      "img": "assets/escritura_alma.png",
+      "aura": "gold",
+      "caption": {
+        "text": "Ella sola lo escribió · Él lo lee en secreto",
+        "at": 40.78
+      },
+      "pill": {
+        "text": "Trato noble de «vos» · Reserva del amor cortés",
+        "at": 51.01
+      },
+      "arrowAt": 36.92,
+      "verse": {
+        "text": "«Escrito está en mi alma vuestro gesto… / vos sola lo escribisteis, yo lo leo / tan solo, que aun de vos me guardo en esto.»",
+        "work": "Soneto V · Cuarteto 1",
+        "at": 35.42
+      }
+    },
+    {
+      "type": "duelo",
+      "chapter": "Cuarteto 2 · Religio amoris",
+      "start": 53.27,
+      "end": 72.62,
+      "title": "De la <span>razón</span> a la fe",
+      "left": {
+        "img": "assets/escritura_alma.png",
+        "aura": "night",
+        "title": "Razón humana",
+        "sub": "«No cabe en mí cuanto en vos veo»",
+        "at": 53.77,
+        "dimAt": 65.44
+      },
+      "right": {
+        "img": "assets/fe_misterio.png",
+        "aura": "gold",
+        "title": "Fe amorosa",
+        "sub": "«Lo que no entiendo creo»",
+        "at": 65.44
+      },
+      "arrow": {
+        "label": "Fe",
+        "at": 65.14
+      },
+      "pill": {
+        "text": "Religio amoris · Dama elevada al plano divino",
+        "at": 70.62
+      }
+    },
+    {
+      "type": "convergencia",
+      "chapter": "Terceto 1 · Alma y hábito",
+      "start": 72.62,
+      "end": 92.6,
+      "title": "A <span>medida</span> del alma",
+      "left": {
+        "img": "assets/escritura_alma.png",
+        "aura": "gold",
+        "title": "Predestinación",
+        "sub": "«Yo no nací sino para quereros»",
+        "at": 78.62
+      },
+      "right": {
+        "img": "assets/habito_alma.png",
+        "aura": "teal",
+        "title": "«Hábito del alma»",
+        "sub": "Costumbre + vestimenta espiritual",
+        "at": 86.75
+      },
+      "arrow": {
+        "label": "Unión",
+        "at": 81.13
+      },
+      "convergeAt": 87.25,
+      "pill": {
+        "text": "Doble sentido de «hábito» · Clase 7",
+        "at": 88.25
+      }
+    },
+    {
+      "type": "contraste",
+      "chapter": "Terceto 2 · Morir de amor",
+      "start": 92.6,
+      "end": 112.07,
+      "title": "Paradoja: <span>vida</span> y muerte",
+      "verse": {
+        "text": "«Por vos nací, por vos tengo la vida, / por vos he de morir, y por vos muero.»",
+        "work": "Soneto V · Anáfora «por vos»",
+        "at": 97.13
+      },
+      "left": {
+        "img": "assets/habito_alma.png",
+        "aura": "gold",
+        "title": "«Por vos tengo la vida»",
+        "sub": "Origen y sentido de todo su ser",
+        "at": 93.1
+      },
+      "right": {
+        "img": "assets/vida_muerte.png",
+        "aura": "crimson",
+        "title": "«Por vos muero»",
+        "sub": "Tópico cancioneril del morir de amor",
+        "at": 102.37
+      },
+      "arrow": {
+        "label": "Paradoja",
+        "at": 105.93
+      },
+      "pill": {
+        "text": "Morir de amor · Cárcel de amor (Diego de San Pedro)",
+        "at": 103.37
+      }
+    },
+    {
+      "type": "clave",
+      "chapter": "Cierre · Relaciones en Garcilaso",
+      "start": 112.07,
+      "end": 138.15,
+      "critic": "Cátedra · Clase 7",
+      "img": "assets/fe_misterio.png",
+      "aura": "teal",
+      "title": "Puente con los <span>otros sonetos</span>",
+      "points": [
+        {
+          "label": "Con el Soneto XXIII",
+          "text": "Mismo tú poético (la dama idealizada), pero allí predomina el carpe diem sereno.",
+          "at": 117.57
+        },
+        {
+          "label": "Con el Soneto XI",
+          "text": "Mismo morir de amor, proyectado allí sobre paisaje bucólico y ninfas del río.",
+          "at": 128.11
+        }
+      ],
+      "pill": {
+        "text": "Eje común: amor humano y petrarquismo",
+        "at": 133.15
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.1,
+      "end": 0.95,
+      "text": "Soneto cinco de"
+    },
+    {
+      "start": 0.96,
+      "end": 1.78,
+      "text": "Garcilaso de la"
+    },
+    {
+      "start": 1.79,
+      "end": 3.04,
+      "text": "Vega: Escrito está"
+    },
+    {
+      "start": 3.05,
+      "end": 3.61,
+      "text": "en mi alma"
+    },
+    {
+      "start": 3.62,
+      "end": 4.42,
+      "text": "vuestro gesto."
+    },
+    {
+      "start": 5.25,
+      "end": 5.9,
+      "text": "Es un soneto"
+    },
+    {
+      "start": 5.91,
+      "end": 6.84,
+      "text": "de dos cuartetos"
+    },
+    {
+      "start": 6.85,
+      "end": 7.6,
+      "text": "y dos tercetos"
+    },
+    {
+      "start": 7.61,
+      "end": 8.77,
+      "text": "endecasílabos con rima"
+    },
+    {
+      "start": 8.79,
+      "end": 9.57,
+      "text": "consonante A,"
+    },
+    {
+      "start": 9.74,
+      "end": 10.46,
+      "text": "B, B,"
+    },
+    {
+      "start": 10.64,
+      "end": 11.19,
+      "text": "A, A,"
+    },
+    {
+      "start": 11.38,
+      "end": 12.14,
+      "text": "B, B,"
+    },
+    {
+      "start": 12.33,
+      "end": 13.06,
+      "text": "A, C,"
+    },
+    {
+      "start": 13.32,
+      "end": 13.99,
+      "text": "D, E,"
+    },
+    {
+      "start": 14.27,
+      "end": 14.98,
+      "text": "C, D,"
+    },
+    {
+      "start": 15.22,
+      "end": 16.05,
+      "text": "E, la forma"
+    },
+    {
+      "start": 16.06,
+      "end": 17.3,
+      "text": "italiana que Garcilaso"
+    },
+    {
+      "start": 17.31,
+      "end": 18.0,
+      "text": "y Juan Boscán"
+    },
+    {
+      "start": 18.02,
+      "end": 18.86,
+      "text": "consolidan en el"
+    },
+    {
+      "start": 18.87,
+      "end": 20.04,
+      "text": "Renacimiento español."
+    },
+    {
+      "start": 20.88,
+      "end": 21.49,
+      "text": "Aquí cruza el"
+    },
+    {
+      "start": 21.5,
+      "end": 22.33,
+      "text": "petrarquismo de la"
+    },
+    {
+      "start": 22.34,
+      "end": 23.35,
+      "text": "dama idealizada con"
+    },
+    {
+      "start": 23.37,
+      "end": 24.23,
+      "text": "juegos de palabras"
+    },
+    {
+      "start": 24.24,
+      "end": 25.32,
+      "text": "y paradojas heredados"
+    },
+    {
+      "start": 25.34,
+      "end": 25.93,
+      "text": "de la lírica"
+    },
+    {
+      "start": 25.94,
+      "end": 27.07,
+      "text": "cancioneril del siglo"
+    },
+    {
+      "start": 27.08,
+      "end": 28.26,
+      "text": "quince, como destaca"
+    },
+    {
+      "start": 28.27,
+      "end": 29.41,
+      "text": "José Manuel Blecua."
+    },
+    {
+      "start": 30.24,
+      "end": 30.84,
+      "text": "¿Qué pasa en"
+    },
+    {
+      "start": 30.85,
+      "end": 31.91,
+      "text": "el primer cuarteto?"
+    },
+    {
+      "start": 32.75,
+      "end": 33.52,
+      "text": "Un enamorado le"
+    },
+    {
+      "start": 33.53,
+      "end": 34.1,
+      "text": "habla de vos"
+    },
+    {
+      "start": 34.11,
+      "end": 34.6,
+      "text": "a su dama"
+    },
+    {
+      "start": 34.62,
+      "end": 35.29,
+      "text": "y le confiesa"
+    },
+    {
+      "start": 35.3,
+      "end": 35.82,
+      "text": "que lleva su"
+    },
+    {
+      "start": 35.83,
+      "end": 36.92,
+      "text": "gesto, es decir,"
+    },
+    {
+      "start": 37.25,
+      "end": 37.86,
+      "text": "su rostro y"
+    },
+    {
+      "start": 37.87,
+      "end": 38.39,
+      "text": "su porte,"
+    },
+    {
+      "start": 38.68,
+      "end": 39.64,
+      "text": "grabado dentro del"
+    },
+    {
+      "start": 39.65,
+      "end": 41.35,
+      "text": "alma. Pero atención"
+    },
+    {
+      "start": 41.36,
+      "end": 41.79,
+      "text": "al giro:"
+    },
+    {
+      "start": 42.13,
+      "end": 42.82,
+      "text": "no lo escribió"
+    },
+    {
+      "start": 42.84,
+      "end": 43.81,
+      "text": "él, sino ella"
+    },
+    {
+      "start": 43.82,
+      "end": 44.9,
+      "text": "sola; él apenas"
+    },
+    {
+      "start": 44.92,
+      "end": 45.77,
+      "text": "lee esa huella"
+    },
+    {
+      "start": 45.78,
+      "end": 46.29,
+      "text": "por dentro,"
+    },
+    {
+      "start": 46.54,
+      "end": 47.38,
+      "text": "en total soledad"
+    },
+    {
+      "start": 47.39,
+      "end": 47.93,
+      "text": "y secreto,"
+    },
+    {
+      "start": 48.25,
+      "end": 49.28,
+      "text": "cuidándose incluso de"
+    },
+    {
+      "start": 49.29,
+      "end": 49.89,
+      "text": "que ella no"
+    },
+    {
+      "start": 49.9,
+      "end": 50.31,
+      "text": "se entere,"
+    },
+    {
+      "start": 50.61,
+      "end": 51.43,
+      "text": "según la reserva"
+    },
+    {
+      "start": 51.44,
+      "end": 52.43,
+      "text": "del amor cortés."
+    },
+    {
+      "start": 53.27,
+      "end": 53.88,
+      "text": "En el segundo"
+    },
+    {
+      "start": 53.89,
+      "end": 54.68,
+      "text": "cuarteto da un"
+    },
+    {
+      "start": 54.69,
+      "end": 55.77,
+      "text": "paso decisivo hacia"
+    },
+    {
+      "start": 55.78,
+      "end": 56.75,
+      "text": "la religio amoris,"
+    },
+    {
+      "start": 57.03,
+      "end": 57.74,
+      "text": "la religión del"
+    },
+    {
+      "start": 57.75,
+      "end": 59.66,
+      "text": "amor. Al contemplarla"
+    },
+    {
+      "start": 59.68,
+      "end": 60.18,
+      "text": "por dentro,"
+    },
+    {
+      "start": 60.46,
+      "end": 61.07,
+      "text": "advierte que la"
+    },
+    {
+      "start": 61.08,
+      "end": 61.77,
+      "text": "perfección de la"
+    },
+    {
+      "start": 61.78,
+      "end": 62.42,
+      "text": "dama es tan"
+    },
+    {
+      "start": 62.43,
+      "end": 63.04,
+      "text": "grande que no"
+    },
+    {
+      "start": 63.05,
+      "end": 63.55,
+      "text": "cabe en su"
+    },
+    {
+      "start": 63.56,
+      "end": 64.62,
+      "text": "entendimiento humano."
+    },
+    {
+      "start": 65.44,
+      "end": 66.14,
+      "text": "Igual que frente"
+    },
+    {
+      "start": 66.15,
+      "end": 66.78,
+      "text": "al misterio de"
+    },
+    {
+      "start": 66.79,
+      "end": 67.82,
+      "text": "Dios, aquello que"
+    },
+    {
+      "start": 67.84,
+      "end": 68.4,
+      "text": "la razón no"
+    },
+    {
+      "start": 68.41,
+      "end": 69.42,
+      "text": "alcanza a explicar"
+    },
+    {
+      "start": 69.44,
+      "end": 70.34,
+      "text": "lo acepta creyendo:"
+    },
+    {
+      "start": 70.62,
+      "end": 71.36,
+      "text": "funda su amor"
+    },
+    {
+      "start": 71.37,
+      "end": 71.78,
+      "text": "en la fe."
+    },
+    {
+      "start": 72.62,
+      "end": 73.43,
+      "text": "Desde esa fe,"
+    },
+    {
+      "start": 73.75,
+      "end": 74.6,
+      "text": "el primer terceto"
+    },
+    {
+      "start": 74.62,
+      "end": 75.11,
+      "text": "pasa de la"
+    },
+    {
+      "start": 75.12,
+      "end": 76.0,
+      "text": "contemplación a la"
+    },
+    {
+      "start": 76.01,
+      "end": 76.84,
+      "text": "entrega total."
+    },
+    {
+      "start": 77.67,
+      "end": 78.49,
+      "text": "El amante afirma"
+    },
+    {
+      "start": 78.5,
+      "end": 79.56,
+      "text": "que nació únicamente"
+    },
+    {
+      "start": 79.57,
+      "end": 80.16,
+      "text": "para quererla,"
+    },
+    {
+      "start": 80.38,
+      "end": 80.91,
+      "text": "que su alma"
+    },
+    {
+      "start": 80.93,
+      "end": 81.53,
+      "text": "la ha cortado"
+    },
+    {
+      "start": 81.54,
+      "end": 82.06,
+      "text": "a su propia"
+    },
+    {
+      "start": 82.07,
+      "end": 82.75,
+      "text": "medida y que"
+    },
+    {
+      "start": 82.76,
+      "end": 83.37,
+      "text": "la ama por"
+    },
+    {
+      "start": 83.38,
+      "end": 84.13,
+      "text": "hábito del alma"
+    },
+    {
+      "start": 84.15,
+      "end": 86.2,
+      "text": "mismo. Ahí Garcilaso"
+    },
+    {
+      "start": 86.21,
+      "end": 86.9,
+      "text": "juega con dos"
+    },
+    {
+      "start": 86.91,
+      "end": 87.85,
+      "text": "sentidos de hábito:"
+    },
+    {
+      "start": 88.12,
+      "end": 89.17,
+      "text": "la costumbre arraigada"
+    },
+    {
+      "start": 89.18,
+      "end": 89.86,
+      "text": "y la vestimenta"
+    },
+    {
+      "start": 89.87,
+      "end": 90.71,
+      "text": "espiritual que el"
+    },
+    {
+      "start": 90.72,
+      "end": 91.77,
+      "text": "alma lleva puesta."
+    },
+    {
+      "start": 92.6,
+      "end": 93.19,
+      "text": "En el último"
+    },
+    {
+      "start": 93.2,
+      "end": 94.56,
+      "text": "terceto confiesa deberle"
+    },
+    {
+      "start": 94.57,
+      "end": 95.07,
+      "text": "todo lo que"
+    },
+    {
+      "start": 95.08,
+      "end": 95.96,
+      "text": "tiene, como si"
+    },
+    {
+      "start": 95.97,
+      "end": 96.78,
+      "text": "hablara con Dios,"
+    },
+    {
+      "start": 97.02,
+      "end": 97.7,
+      "text": "y remata con"
+    },
+    {
+      "start": 97.72,
+      "end": 98.49,
+      "text": "la anáfora por"
+    },
+    {
+      "start": 98.5,
+      "end": 100.4,
+      "text": "vos. Así condensa"
+    },
+    {
+      "start": 100.41,
+      "end": 101.48,
+      "text": "el tópico cancioneril"
+    },
+    {
+      "start": 101.49,
+      "end": 102.36,
+      "text": "y sentimental del"
+    },
+    {
+      "start": 102.37,
+      "end": 103.0,
+      "text": "morir de amor,"
+    },
+    {
+      "start": 103.33,
+      "end": 103.82,
+      "text": "el mismo de"
+    },
+    {
+      "start": 103.83,
+      "end": 104.57,
+      "text": "Cárcel de amor"
+    },
+    {
+      "start": 104.58,
+      "end": 105.08,
+      "text": "de Diego de"
+    },
+    {
+      "start": 105.1,
+      "end": 105.64,
+      "text": "San Pedro,"
+    },
+    {
+      "start": 105.93,
+      "end": 106.62,
+      "text": "en la paradoja"
+    },
+    {
+      "start": 106.63,
+      "end": 107.56,
+      "text": "final: por ella"
+    },
+    {
+      "start": 107.57,
+      "end": 108.33,
+      "text": "nació y tiene"
+    },
+    {
+      "start": 108.34,
+      "end": 108.71,
+      "text": "la vida,"
+    },
+    {
+      "start": 109.03,
+      "end": 109.69,
+      "text": "pero por ella"
+    },
+    {
+      "start": 109.7,
+      "end": 110.19,
+      "text": "ha de morir"
+    },
+    {
+      "start": 110.2,
+      "end": 110.71,
+      "text": "y ya está"
+    },
+    {
+      "start": 110.72,
+      "end": 112.56,
+      "text": "muriendo. Para cerrar"
+    },
+    {
+      "start": 112.57,
+      "end": 113.28,
+      "text": "en el examen,"
+    },
+    {
+      "start": 113.62,
+      "end": 114.42,
+      "text": "enlazalo con los"
+    },
+    {
+      "start": 114.44,
+      "end": 115.32,
+      "text": "otros dos sonetos"
+    },
+    {
+      "start": 115.34,
+      "end": 116.08,
+      "text": "de Garcilaso."
+    },
+    {
+      "start": 116.91,
+      "end": 117.56,
+      "text": "Comparte con el"
+    },
+    {
+      "start": 117.57,
+      "end": 118.51,
+      "text": "Soneto veintitrés la"
+    },
+    {
+      "start": 118.52,
+      "end": 119.53,
+      "text": "apelación directa a"
+    },
+    {
+      "start": 119.54,
+      "end": 120.56,
+      "text": "la amada idealizada,"
+    },
+    {
+      "start": 120.77,
+      "end": 121.35,
+      "text": "aunque allí el"
+    },
+    {
+      "start": 121.36,
+      "end": 122.2,
+      "text": "poeta invita con"
+    },
+    {
+      "start": 122.21,
+      "end": 123.25,
+      "text": "serenidad a disfrutar"
+    },
+    {
+      "start": 123.26,
+      "end": 124.12,
+      "text": "la juventud antes"
+    },
+    {
+      "start": 124.13,
+      "end": 124.74,
+      "text": "de la vejez,"
+    },
+    {
+      "start": 125.0,
+      "end": 125.65,
+      "text": "bajo el carpe"
+    },
+    {
+      "start": 125.66,
+      "end": 127.26,
+      "text": "diem. En cambio,"
+    },
+    {
+      "start": 127.56,
+      "end": 128.1,
+      "text": "se acerca al"
+    },
+    {
+      "start": 128.11,
+      "end": 128.98,
+      "text": "Soneto once por"
+    },
+    {
+      "start": 128.99,
+      "end": 130.01,
+      "text": "el sufrimiento extremo"
+    },
+    {
+      "start": 130.02,
+      "end": 130.38,
+      "text": "de amor,"
+    },
+    {
+      "start": 130.62,
+      "end": 131.06,
+      "text": "que allí se"
+    },
+    {
+      "start": 131.07,
+      "end": 131.75,
+      "text": "vuelca sobre un"
+    },
+    {
+      "start": 131.77,
+      "end": 132.79,
+      "text": "paisaje bucólico y"
+    },
+    {
+      "start": 132.8,
+      "end": 133.89,
+      "text": "mitológico donde el"
+    },
+    {
+      "start": 133.91,
+      "end": 135.18,
+      "text": "enamorado pide consuelo"
+    },
+    {
+      "start": 135.19,
+      "end": 135.79,
+      "text": "a las ninfas"
+    },
+    {
+      "start": 135.81,
+      "end": 136.49,
+      "text": "del río hasta"
+    },
+    {
+      "start": 136.5,
+      "end": 137.55,
+      "text": "deshacerse en agua."
+    }
+  ]
+}

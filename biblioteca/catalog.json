@@ -7,6 +7,925 @@
       "path": "Española",
       "folders": [
         {
+          "name": "Garcilaso de la Vega",
+          "path": "Española/Garcilaso de la Vega",
+          "folders": [],
+          "videos": [
+            {
+              "kind": "reel",
+              "id": "soneto_v_escrito_esta_en_mi_alma",
+              "title": "Soneto V: «Escrito está en mi alma»",
+              "subtitle": "Soneto V · Argumento y tópicos",
+              "duration": 138.15,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Garcilaso%20de%20la%20Vega/01_soneto_v_escrito_esta_en_mi_alma/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Garcilaso%20de%20la%20Vega/01_soneto_v_escrito_esta_en_mi_alma/assets/apertura.jpg",
+              "reel": {
+                "id": "soneto_v_escrito_esta_en_mi_alma",
+                "title": "Soneto V: «Escrito está en mi alma»",
+                "work": "Soneto V · Argumento y tópicos",
+                "author": "Garcilaso de la Vega",
+                "folder": "Española",
+                "critics": "Cátedra (Clase 7) · Blecua",
+                "duration": 138.15,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Forma · Petrarquismo y Cancionero",
+                    "start": 0.0,
+                    "end": 30.24,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Soneto V · Garcilaso",
+                    "badgeSub": "ABBA ABBA CDE CDE · Petrarquismo + Cancionero",
+                    "badgeAt": 1.5
+                  },
+                  {
+                    "type": "foco",
+                    "chapter": "Cuarteto 1 · Escritura en el alma",
+                    "start": 30.24,
+                    "end": 53.27,
+                    "title": "El <span>gesto</span> escrito en el alma",
+                    "img": "assets/escritura_alma.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Ella sola lo escribió · Él lo lee en secreto",
+                      "at": 40.78
+                    },
+                    "pill": {
+                      "text": "Trato noble de «vos» · Reserva del amor cortés",
+                      "at": 51.01
+                    },
+                    "arrowAt": 36.92,
+                    "verse": {
+                      "text": "«Escrito está en mi alma vuestro gesto… / vos sola lo escribisteis, yo lo leo / tan solo, que aun de vos me guardo en esto.»",
+                      "work": "Soneto V · Cuarteto 1",
+                      "at": 35.42
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "Cuarteto 2 · Religio amoris",
+                    "start": 53.27,
+                    "end": 72.62,
+                    "title": "De la <span>razón</span> a la fe",
+                    "left": {
+                      "img": "assets/escritura_alma.png",
+                      "aura": "night",
+                      "title": "Razón humana",
+                      "sub": "«No cabe en mí cuanto en vos veo»",
+                      "at": 53.77,
+                      "dimAt": 65.44
+                    },
+                    "right": {
+                      "img": "assets/fe_misterio.png",
+                      "aura": "gold",
+                      "title": "Fe amorosa",
+                      "sub": "«Lo que no entiendo creo»",
+                      "at": 65.44
+                    },
+                    "arrow": {
+                      "label": "Fe",
+                      "at": 65.14
+                    },
+                    "pill": {
+                      "text": "Religio amoris · Dama elevada al plano divino",
+                      "at": 70.62
+                    }
+                  },
+                  {
+                    "type": "convergencia",
+                    "chapter": "Terceto 1 · Alma y hábito",
+                    "start": 72.62,
+                    "end": 92.6,
+                    "title": "A <span>medida</span> del alma",
+                    "left": {
+                      "img": "assets/escritura_alma.png",
+                      "aura": "gold",
+                      "title": "Predestinación",
+                      "sub": "«Yo no nací sino para quereros»",
+                      "at": 78.62
+                    },
+                    "right": {
+                      "img": "assets/habito_alma.png",
+                      "aura": "teal",
+                      "title": "«Hábito del alma»",
+                      "sub": "Costumbre + vestimenta espiritual",
+                      "at": 86.75
+                    },
+                    "arrow": {
+                      "label": "Unión",
+                      "at": 81.13
+                    },
+                    "convergeAt": 87.25,
+                    "pill": {
+                      "text": "Doble sentido de «hábito» · Clase 7",
+                      "at": 88.25
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "chapter": "Terceto 2 · Morir de amor",
+                    "start": 92.6,
+                    "end": 112.07,
+                    "title": "Paradoja: <span>vida</span> y muerte",
+                    "verse": {
+                      "text": "«Por vos nací, por vos tengo la vida, / por vos he de morir, y por vos muero.»",
+                      "work": "Soneto V · Anáfora «por vos»",
+                      "at": 97.13
+                    },
+                    "left": {
+                      "img": "assets/habito_alma.png",
+                      "aura": "gold",
+                      "title": "«Por vos tengo la vida»",
+                      "sub": "Origen y sentido de todo su ser",
+                      "at": 93.1
+                    },
+                    "right": {
+                      "img": "assets/vida_muerte.png",
+                      "aura": "crimson",
+                      "title": "«Por vos muero»",
+                      "sub": "Tópico cancioneril del morir de amor",
+                      "at": 102.37
+                    },
+                    "arrow": {
+                      "label": "Paradoja",
+                      "at": 105.93
+                    },
+                    "pill": {
+                      "text": "Morir de amor · Cárcel de amor (Diego de San Pedro)",
+                      "at": 103.37
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "chapter": "Cierre · Relaciones en Garcilaso",
+                    "start": 112.07,
+                    "end": 138.15,
+                    "critic": "Cátedra · Clase 7",
+                    "img": "assets/fe_misterio.png",
+                    "aura": "teal",
+                    "title": "Puente con los <span>otros sonetos</span>",
+                    "points": [
+                      {
+                        "label": "Con el Soneto XXIII",
+                        "text": "Mismo tú poético (la dama idealizada), pero allí predomina el carpe diem sereno.",
+                        "at": 117.57
+                      },
+                      {
+                        "label": "Con el Soneto XI",
+                        "text": "Mismo morir de amor, proyectado allí sobre paisaje bucólico y ninfas del río.",
+                        "at": 128.11
+                      }
+                    ],
+                    "pill": {
+                      "text": "Eje común: amor humano y petrarquismo",
+                      "at": 133.15
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.1,
+                    "end": 0.95,
+                    "text": "Soneto cinco de"
+                  },
+                  {
+                    "start": 0.96,
+                    "end": 1.78,
+                    "text": "Garcilaso de la"
+                  },
+                  {
+                    "start": 1.79,
+                    "end": 3.04,
+                    "text": "Vega: Escrito está"
+                  },
+                  {
+                    "start": 3.05,
+                    "end": 3.61,
+                    "text": "en mi alma"
+                  },
+                  {
+                    "start": 3.62,
+                    "end": 4.42,
+                    "text": "vuestro gesto."
+                  },
+                  {
+                    "start": 5.25,
+                    "end": 5.9,
+                    "text": "Es un soneto"
+                  },
+                  {
+                    "start": 5.91,
+                    "end": 6.84,
+                    "text": "de dos cuartetos"
+                  },
+                  {
+                    "start": 6.85,
+                    "end": 7.6,
+                    "text": "y dos tercetos"
+                  },
+                  {
+                    "start": 7.61,
+                    "end": 8.77,
+                    "text": "endecasílabos con rima"
+                  },
+                  {
+                    "start": 8.79,
+                    "end": 9.57,
+                    "text": "consonante A,"
+                  },
+                  {
+                    "start": 9.74,
+                    "end": 10.46,
+                    "text": "B, B,"
+                  },
+                  {
+                    "start": 10.64,
+                    "end": 11.19,
+                    "text": "A, A,"
+                  },
+                  {
+                    "start": 11.38,
+                    "end": 12.14,
+                    "text": "B, B,"
+                  },
+                  {
+                    "start": 12.33,
+                    "end": 13.06,
+                    "text": "A, C,"
+                  },
+                  {
+                    "start": 13.32,
+                    "end": 13.99,
+                    "text": "D, E,"
+                  },
+                  {
+                    "start": 14.27,
+                    "end": 14.98,
+                    "text": "C, D,"
+                  },
+                  {
+                    "start": 15.22,
+                    "end": 16.05,
+                    "text": "E, la forma"
+                  },
+                  {
+                    "start": 16.06,
+                    "end": 17.3,
+                    "text": "italiana que Garcilaso"
+                  },
+                  {
+                    "start": 17.31,
+                    "end": 18.0,
+                    "text": "y Juan Boscán"
+                  },
+                  {
+                    "start": 18.02,
+                    "end": 18.86,
+                    "text": "consolidan en el"
+                  },
+                  {
+                    "start": 18.87,
+                    "end": 20.04,
+                    "text": "Renacimiento español."
+                  },
+                  {
+                    "start": 20.88,
+                    "end": 21.49,
+                    "text": "Aquí cruza el"
+                  },
+                  {
+                    "start": 21.5,
+                    "end": 22.33,
+                    "text": "petrarquismo de la"
+                  },
+                  {
+                    "start": 22.34,
+                    "end": 23.35,
+                    "text": "dama idealizada con"
+                  },
+                  {
+                    "start": 23.37,
+                    "end": 24.23,
+                    "text": "juegos de palabras"
+                  },
+                  {
+                    "start": 24.24,
+                    "end": 25.32,
+                    "text": "y paradojas heredados"
+                  },
+                  {
+                    "start": 25.34,
+                    "end": 25.93,
+                    "text": "de la lírica"
+                  },
+                  {
+                    "start": 25.94,
+                    "end": 27.07,
+                    "text": "cancioneril del siglo"
+                  },
+                  {
+                    "start": 27.08,
+                    "end": 28.26,
+                    "text": "quince, como destaca"
+                  },
+                  {
+                    "start": 28.27,
+                    "end": 29.41,
+                    "text": "José Manuel Blecua."
+                  },
+                  {
+                    "start": 30.24,
+                    "end": 30.84,
+                    "text": "¿Qué pasa en"
+                  },
+                  {
+                    "start": 30.85,
+                    "end": 31.91,
+                    "text": "el primer cuarteto?"
+                  },
+                  {
+                    "start": 32.75,
+                    "end": 33.52,
+                    "text": "Un enamorado le"
+                  },
+                  {
+                    "start": 33.53,
+                    "end": 34.1,
+                    "text": "habla de vos"
+                  },
+                  {
+                    "start": 34.11,
+                    "end": 34.6,
+                    "text": "a su dama"
+                  },
+                  {
+                    "start": 34.62,
+                    "end": 35.29,
+                    "text": "y le confiesa"
+                  },
+                  {
+                    "start": 35.3,
+                    "end": 35.82,
+                    "text": "que lleva su"
+                  },
+                  {
+                    "start": 35.83,
+                    "end": 36.92,
+                    "text": "gesto, es decir,"
+                  },
+                  {
+                    "start": 37.25,
+                    "end": 37.86,
+                    "text": "su rostro y"
+                  },
+                  {
+                    "start": 37.87,
+                    "end": 38.39,
+                    "text": "su porte,"
+                  },
+                  {
+                    "start": 38.68,
+                    "end": 39.64,
+                    "text": "grabado dentro del"
+                  },
+                  {
+                    "start": 39.65,
+                    "end": 41.35,
+                    "text": "alma. Pero atención"
+                  },
+                  {
+                    "start": 41.36,
+                    "end": 41.79,
+                    "text": "al giro:"
+                  },
+                  {
+                    "start": 42.13,
+                    "end": 42.82,
+                    "text": "no lo escribió"
+                  },
+                  {
+                    "start": 42.84,
+                    "end": 43.81,
+                    "text": "él, sino ella"
+                  },
+                  {
+                    "start": 43.82,
+                    "end": 44.9,
+                    "text": "sola; él apenas"
+                  },
+                  {
+                    "start": 44.92,
+                    "end": 45.77,
+                    "text": "lee esa huella"
+                  },
+                  {
+                    "start": 45.78,
+                    "end": 46.29,
+                    "text": "por dentro,"
+                  },
+                  {
+                    "start": 46.54,
+                    "end": 47.38,
+                    "text": "en total soledad"
+                  },
+                  {
+                    "start": 47.39,
+                    "end": 47.93,
+                    "text": "y secreto,"
+                  },
+                  {
+                    "start": 48.25,
+                    "end": 49.28,
+                    "text": "cuidándose incluso de"
+                  },
+                  {
+                    "start": 49.29,
+                    "end": 49.89,
+                    "text": "que ella no"
+                  },
+                  {
+                    "start": 49.9,
+                    "end": 50.31,
+                    "text": "se entere,"
+                  },
+                  {
+                    "start": 50.61,
+                    "end": 51.43,
+                    "text": "según la reserva"
+                  },
+                  {
+                    "start": 51.44,
+                    "end": 52.43,
+                    "text": "del amor cortés."
+                  },
+                  {
+                    "start": 53.27,
+                    "end": 53.88,
+                    "text": "En el segundo"
+                  },
+                  {
+                    "start": 53.89,
+                    "end": 54.68,
+                    "text": "cuarteto da un"
+                  },
+                  {
+                    "start": 54.69,
+                    "end": 55.77,
+                    "text": "paso decisivo hacia"
+                  },
+                  {
+                    "start": 55.78,
+                    "end": 56.75,
+                    "text": "la religio amoris,"
+                  },
+                  {
+                    "start": 57.03,
+                    "end": 57.74,
+                    "text": "la religión del"
+                  },
+                  {
+                    "start": 57.75,
+                    "end": 59.66,
+                    "text": "amor. Al contemplarla"
+                  },
+                  {
+                    "start": 59.68,
+                    "end": 60.18,
+                    "text": "por dentro,"
+                  },
+                  {
+                    "start": 60.46,
+                    "end": 61.07,
+                    "text": "advierte que la"
+                  },
+                  {
+                    "start": 61.08,
+                    "end": 61.77,
+                    "text": "perfección de la"
+                  },
+                  {
+                    "start": 61.78,
+                    "end": 62.42,
+                    "text": "dama es tan"
+                  },
+                  {
+                    "start": 62.43,
+                    "end": 63.04,
+                    "text": "grande que no"
+                  },
+                  {
+                    "start": 63.05,
+                    "end": 63.55,
+                    "text": "cabe en su"
+                  },
+                  {
+                    "start": 63.56,
+                    "end": 64.62,
+                    "text": "entendimiento humano."
+                  },
+                  {
+                    "start": 65.44,
+                    "end": 66.14,
+                    "text": "Igual que frente"
+                  },
+                  {
+                    "start": 66.15,
+                    "end": 66.78,
+                    "text": "al misterio de"
+                  },
+                  {
+                    "start": 66.79,
+                    "end": 67.82,
+                    "text": "Dios, aquello que"
+                  },
+                  {
+                    "start": 67.84,
+                    "end": 68.4,
+                    "text": "la razón no"
+                  },
+                  {
+                    "start": 68.41,
+                    "end": 69.42,
+                    "text": "alcanza a explicar"
+                  },
+                  {
+                    "start": 69.44,
+                    "end": 70.34,
+                    "text": "lo acepta creyendo:"
+                  },
+                  {
+                    "start": 70.62,
+                    "end": 71.36,
+                    "text": "funda su amor"
+                  },
+                  {
+                    "start": 71.37,
+                    "end": 71.78,
+                    "text": "en la fe."
+                  },
+                  {
+                    "start": 72.62,
+                    "end": 73.43,
+                    "text": "Desde esa fe,"
+                  },
+                  {
+                    "start": 73.75,
+                    "end": 74.6,
+                    "text": "el primer terceto"
+                  },
+                  {
+                    "start": 74.62,
+                    "end": 75.11,
+                    "text": "pasa de la"
+                  },
+                  {
+                    "start": 75.12,
+                    "end": 76.0,
+                    "text": "contemplación a la"
+                  },
+                  {
+                    "start": 76.01,
+                    "end": 76.84,
+                    "text": "entrega total."
+                  },
+                  {
+                    "start": 77.67,
+                    "end": 78.49,
+                    "text": "El amante afirma"
+                  },
+                  {
+                    "start": 78.5,
+                    "end": 79.56,
+                    "text": "que nació únicamente"
+                  },
+                  {
+                    "start": 79.57,
+                    "end": 80.16,
+                    "text": "para quererla,"
+                  },
+                  {
+                    "start": 80.38,
+                    "end": 80.91,
+                    "text": "que su alma"
+                  },
+                  {
+                    "start": 80.93,
+                    "end": 81.53,
+                    "text": "la ha cortado"
+                  },
+                  {
+                    "start": 81.54,
+                    "end": 82.06,
+                    "text": "a su propia"
+                  },
+                  {
+                    "start": 82.07,
+                    "end": 82.75,
+                    "text": "medida y que"
+                  },
+                  {
+                    "start": 82.76,
+                    "end": 83.37,
+                    "text": "la ama por"
+                  },
+                  {
+                    "start": 83.38,
+                    "end": 84.13,
+                    "text": "hábito del alma"
+                  },
+                  {
+                    "start": 84.15,
+                    "end": 86.2,
+                    "text": "mismo. Ahí Garcilaso"
+                  },
+                  {
+                    "start": 86.21,
+                    "end": 86.9,
+                    "text": "juega con dos"
+                  },
+                  {
+                    "start": 86.91,
+                    "end": 87.85,
+                    "text": "sentidos de hábito:"
+                  },
+                  {
+                    "start": 88.12,
+                    "end": 89.17,
+                    "text": "la costumbre arraigada"
+                  },
+                  {
+                    "start": 89.18,
+                    "end": 89.86,
+                    "text": "y la vestimenta"
+                  },
+                  {
+                    "start": 89.87,
+                    "end": 90.71,
+                    "text": "espiritual que el"
+                  },
+                  {
+                    "start": 90.72,
+                    "end": 91.77,
+                    "text": "alma lleva puesta."
+                  },
+                  {
+                    "start": 92.6,
+                    "end": 93.19,
+                    "text": "En el último"
+                  },
+                  {
+                    "start": 93.2,
+                    "end": 94.56,
+                    "text": "terceto confiesa deberle"
+                  },
+                  {
+                    "start": 94.57,
+                    "end": 95.07,
+                    "text": "todo lo que"
+                  },
+                  {
+                    "start": 95.08,
+                    "end": 95.96,
+                    "text": "tiene, como si"
+                  },
+                  {
+                    "start": 95.97,
+                    "end": 96.78,
+                    "text": "hablara con Dios,"
+                  },
+                  {
+                    "start": 97.02,
+                    "end": 97.7,
+                    "text": "y remata con"
+                  },
+                  {
+                    "start": 97.72,
+                    "end": 98.49,
+                    "text": "la anáfora por"
+                  },
+                  {
+                    "start": 98.5,
+                    "end": 100.4,
+                    "text": "vos. Así condensa"
+                  },
+                  {
+                    "start": 100.41,
+                    "end": 101.48,
+                    "text": "el tópico cancioneril"
+                  },
+                  {
+                    "start": 101.49,
+                    "end": 102.36,
+                    "text": "y sentimental del"
+                  },
+                  {
+                    "start": 102.37,
+                    "end": 103.0,
+                    "text": "morir de amor,"
+                  },
+                  {
+                    "start": 103.33,
+                    "end": 103.82,
+                    "text": "el mismo de"
+                  },
+                  {
+                    "start": 103.83,
+                    "end": 104.57,
+                    "text": "Cárcel de amor"
+                  },
+                  {
+                    "start": 104.58,
+                    "end": 105.08,
+                    "text": "de Diego de"
+                  },
+                  {
+                    "start": 105.1,
+                    "end": 105.64,
+                    "text": "San Pedro,"
+                  },
+                  {
+                    "start": 105.93,
+                    "end": 106.62,
+                    "text": "en la paradoja"
+                  },
+                  {
+                    "start": 106.63,
+                    "end": 107.56,
+                    "text": "final: por ella"
+                  },
+                  {
+                    "start": 107.57,
+                    "end": 108.33,
+                    "text": "nació y tiene"
+                  },
+                  {
+                    "start": 108.34,
+                    "end": 108.71,
+                    "text": "la vida,"
+                  },
+                  {
+                    "start": 109.03,
+                    "end": 109.69,
+                    "text": "pero por ella"
+                  },
+                  {
+                    "start": 109.7,
+                    "end": 110.19,
+                    "text": "ha de morir"
+                  },
+                  {
+                    "start": 110.2,
+                    "end": 110.71,
+                    "text": "y ya está"
+                  },
+                  {
+                    "start": 110.72,
+                    "end": 112.56,
+                    "text": "muriendo. Para cerrar"
+                  },
+                  {
+                    "start": 112.57,
+                    "end": 113.28,
+                    "text": "en el examen,"
+                  },
+                  {
+                    "start": 113.62,
+                    "end": 114.42,
+                    "text": "enlazalo con los"
+                  },
+                  {
+                    "start": 114.44,
+                    "end": 115.32,
+                    "text": "otros dos sonetos"
+                  },
+                  {
+                    "start": 115.34,
+                    "end": 116.08,
+                    "text": "de Garcilaso."
+                  },
+                  {
+                    "start": 116.91,
+                    "end": 117.56,
+                    "text": "Comparte con el"
+                  },
+                  {
+                    "start": 117.57,
+                    "end": 118.51,
+                    "text": "Soneto veintitrés la"
+                  },
+                  {
+                    "start": 118.52,
+                    "end": 119.53,
+                    "text": "apelación directa a"
+                  },
+                  {
+                    "start": 119.54,
+                    "end": 120.56,
+                    "text": "la amada idealizada,"
+                  },
+                  {
+                    "start": 120.77,
+                    "end": 121.35,
+                    "text": "aunque allí el"
+                  },
+                  {
+                    "start": 121.36,
+                    "end": 122.2,
+                    "text": "poeta invita con"
+                  },
+                  {
+                    "start": 122.21,
+                    "end": 123.25,
+                    "text": "serenidad a disfrutar"
+                  },
+                  {
+                    "start": 123.26,
+                    "end": 124.12,
+                    "text": "la juventud antes"
+                  },
+                  {
+                    "start": 124.13,
+                    "end": 124.74,
+                    "text": "de la vejez,"
+                  },
+                  {
+                    "start": 125.0,
+                    "end": 125.65,
+                    "text": "bajo el carpe"
+                  },
+                  {
+                    "start": 125.66,
+                    "end": 127.26,
+                    "text": "diem. En cambio,"
+                  },
+                  {
+                    "start": 127.56,
+                    "end": 128.1,
+                    "text": "se acerca al"
+                  },
+                  {
+                    "start": 128.11,
+                    "end": 128.98,
+                    "text": "Soneto once por"
+                  },
+                  {
+                    "start": 128.99,
+                    "end": 130.01,
+                    "text": "el sufrimiento extremo"
+                  },
+                  {
+                    "start": 130.02,
+                    "end": 130.38,
+                    "text": "de amor,"
+                  },
+                  {
+                    "start": 130.62,
+                    "end": 131.06,
+                    "text": "que allí se"
+                  },
+                  {
+                    "start": 131.07,
+                    "end": 131.75,
+                    "text": "vuelca sobre un"
+                  },
+                  {
+                    "start": 131.77,
+                    "end": 132.79,
+                    "text": "paisaje bucólico y"
+                  },
+                  {
+                    "start": 132.8,
+                    "end": 133.89,
+                    "text": "mitológico donde el"
+                  },
+                  {
+                    "start": 133.91,
+                    "end": 135.18,
+                    "text": "enamorado pide consuelo"
+                  },
+                  {
+                    "start": 135.19,
+                    "end": 135.79,
+                    "text": "a las ninfas"
+                  },
+                  {
+                    "start": 135.81,
+                    "end": 136.49,
+                    "text": "del río hasta"
+                  },
+                  {
+                    "start": 136.5,
+                    "end": 137.55,
+                    "text": "deshacerse en agua."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "name": "San Juan de la Cruz",
           "path": "Española/San Juan de la Cruz",
           "folders": [],
@@ -912,6 +1831,2320 @@
               "duration": 0,
               "src": "./biblioteca/Espa%C3%B1ola/San%20Juan%20de%20la%20Cruz/08_La_fuga_clandestina_del_alma.mp4",
               "cover": ""
+            },
+            {
+              "kind": "reel",
+              "id": "cantico_espiritual_trama_y_analisis",
+              "title": "Cántico espiritual: trama y análisis",
+              "subtitle": "Cántico espiritual (39 liras) · Recorrido completo",
+              "duration": 333.89,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/San%20Juan%20de%20la%20Cruz/09_cantico_espiritual_trama_y_analisis/",
+              "cover": "./biblioteca/Espa%C3%B1ola/San%20Juan%20de%20la%20Cruz/09_cantico_espiritual_trama_y_analisis/assets/apertura.jpg",
+              "reel": {
+                "id": "cantico_espiritual_trama_y_analisis",
+                "title": "Cántico espiritual: trama y análisis",
+                "work": "Cántico espiritual (39 liras) · Recorrido completo",
+                "author": "San Juan de la Cruz",
+                "folder": "Española",
+                "critics": "Cátedra (Clase 3) · Nápoli · Cuevas García · Jauralde Pou",
+                "duration": 333.89,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Prólogo · Cárcel de Toledo",
+                    "start": 0.0,
+                    "end": 17.21,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Cántico espiritual",
+                    "badgeSub": "Trama completa y claves · 39 liras",
+                    "badgeAt": 1.4
+                  },
+                  {
+                    "type": "travesia",
+                    "chapter": "I. Búsqueda · Est. 1–3",
+                    "start": 17.21,
+                    "end": 40.97,
+                    "acts": [
+                      "I. Búsqueda",
+                      "II. Encuentro",
+                      "III. Bodas",
+                      "IV. Plenitud"
+                    ],
+                    "actIndex": 0,
+                    "stanzas": "Estrofas 1–3",
+                    "title": "La <span>herida</span> y la salida",
+                    "img": "assets/ciervo_herido.png",
+                    "aura": "crimson",
+                    "verse": {
+                      "text": "«¿Adónde te escondiste, / Amado, y me dejaste con gemido? / Como el ciervo huiste, / habiéndome herido»",
+                      "work": "Cántico A · Estrofa 1",
+                      "at": 21.98
+                    },
+                    "pill": {
+                      "text": "Cacería invertida: huye el cazador · Clase 3",
+                      "at": 26.96
+                    }
+                  },
+                  {
+                    "type": "dialogo",
+                    "chapter": "I. Búsqueda · Est. 4–5",
+                    "start": 40.97,
+                    "end": 61.68,
+                    "stanzas": "Estrofas 4–5",
+                    "title": "Pregunta a las <span>criaturas</span>",
+                    "turns": [
+                      {
+                        "voice": "ESPOSA",
+                        "aura": "crimson",
+                        "img": "assets/bosque_criaturas.png",
+                        "text": "«¡Oh bosques y espesuras / plantadas por la mano del Amado... / decid si por vosotros ha pasado!»",
+                        "note": "Paisaje con firma del Creador",
+                        "at": 45.43,
+                        "dimAt": 52.96
+                      },
+                      {
+                        "voice": "CRIATURAS",
+                        "aura": "teal",
+                        "img": "assets/bosque_criaturas.png",
+                        "text": "«Mil gracias derramando / pasó por estos sotos con presura... / vestidos los dejó de hermosura.»",
+                        "note": "Respuesta coral con elipsis verbal",
+                        "at": 52.96
+                      }
+                    ],
+                    "pill": {
+                      "text": "San Francisco · Jacopone da Todi · Clase 3",
+                      "at": 60.3
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "chapter": "I. Búsqueda · Est. 6–11",
+                    "start": 61.68,
+                    "end": 89.11,
+                    "title": "El <span>balbuceo</span> y la fuente",
+                    "img": "assets/fuente_ojos.png",
+                    "aura": "night",
+                    "caption": {
+                      "text": "«Un no sé qué que quedan balbuciendo»",
+                      "at": 71.44
+                    },
+                    "pill": {
+                      "text": "San Bernardo · Soneto V de Garcilaso",
+                      "at": 79.07
+                    },
+                    "arrowAt": 81.07,
+                    "verse": {
+                      "text": "«¡Oh cristalina fuente, / si en esos tus semblantes plateados / formases de repente / los ojos deseados...!»",
+                      "work": "Estrofa 11 · Ojos dibujados en las entrañas",
+                      "at": 82.14
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "chapter": "Clave · Retórica y tradiciones",
+                    "start": 89.11,
+                    "end": 113.4,
+                    "critic": "Cuevas García · Clase 3",
+                    "img": "assets/fuente_ojos.png",
+                    "aura": "teal",
+                    "title": "Artesanía <span>afectiva</span>",
+                    "points": [
+                      {
+                        "label": "Estilo patético (Cuevas)",
+                        "text": "Interrogaciones, exclamaciones y apóstrofes orientados a conmover (mouere)",
+                        "at": 98.56
+                      },
+                      {
+                        "label": "Cuatro tradiciones en un verso",
+                        "text": "Cantar de los Cantares, mística (San Bernardo), Garcilaso y lírica tradicional",
+                        "at": 105.78
+                      }
+                    ],
+                    "pill": {
+                      "text": "Retórica consciente, no escritura automática",
+                      "at": 111.9
+                    }
+                  },
+                  {
+                    "type": "dialogo",
+                    "chapter": "II. Encuentro · Est. 12",
+                    "start": 113.4,
+                    "end": 132.6,
+                    "stanzas": "Estrofa 12 · Giro decisivo",
+                    "title": "Irrupción del <span>Esposo</span>",
+                    "turns": [
+                      {
+                        "voice": "ESPOSA",
+                        "aura": "crimson",
+                        "img": "assets/paloma_vuelo.png",
+                        "text": "«Apártalos, Amado, / que voy de vuelo.»",
+                        "note": "Arrebato ante los ojos del Amado",
+                        "at": 119.77,
+                        "dimAt": 123.34
+                      },
+                      {
+                        "voice": "ESPOSO",
+                        "aura": "gold",
+                        "img": "assets/ciervo_herido.png",
+                        "text": "«Vuélvete, paloma, / que el ciervo vulnerado / por el otero asoma...»",
+                        "note": "Primera voz del Amado: también herido de amor",
+                        "at": 123.34
+                      }
+                    ],
+                    "pill": {
+                      "text": "Quiebre en medio del verso · Cambio total de tono",
+                      "at": 128.74
+                    }
+                  },
+                  {
+                    "type": "escalera",
+                    "chapter": "II. Encuentro · Est. 13–14",
+                    "start": 132.6,
+                    "end": 156.26,
+                    "title": "Escala de la <span>vía iluminativa</span>",
+                    "steps": [
+                      {
+                        "img": "assets/bosque_criaturas.png",
+                        "name": "Naturaleza exterior",
+                        "sub": "Montañas, valles nemorosos, ínsulas extrañas",
+                        "at": 145.45
+                      },
+                      {
+                        "img": "assets/montanas_noche.png",
+                        "name": "Silencio paradójico",
+                        "sub": "«La música callada, la soledad sonora»",
+                        "at": 149.07
+                      },
+                      {
+                        "img": "assets/bodega_vino.png",
+                        "name": "Intimidad sacramental",
+                        "sub": "«La cena que recrea y enamora»",
+                        "at": 153.9,
+                        "highlightAt": 154.91
+                      }
+                    ],
+                    "footer": {
+                      "text": "Dr. Nápoli · Enumeración sin verbo (Clase 3)",
+                      "at": 141.93
+                    }
+                  },
+                  {
+                    "type": "travesia",
+                    "chapter": "II. Encuentro · Est. 15–20",
+                    "start": 156.26,
+                    "end": 182.26,
+                    "acts": [
+                      "I. Búsqueda",
+                      "II. Encuentro",
+                      "III. Bodas",
+                      "IV. Plenitud"
+                    ],
+                    "actIndex": 1,
+                    "stanzas": "Estrofas 15–20",
+                    "title": "La <span>interior bodega</span>",
+                    "img": "assets/bodega_vino.png",
+                    "aura": "gold",
+                    "verse": {
+                      "text": "«En la interior bodega / de mi Amado bebí... / ya cosa no sabía, / y el ganado perdí que antes seguía.»",
+                      "work": "Estrofa 17 · Éxtasis y promesa esponsal",
+                      "at": 164.01
+                    },
+                    "pill": {
+                      "text": "«Me hice perdidiza, y fui ganada» (Est. 20)",
+                      "at": 178.04
+                    }
+                  },
+                  {
+                    "type": "convergencia",
+                    "chapter": "II. Encuentro · Est. 21–26",
+                    "start": 182.26,
+                    "end": 202.99,
+                    "title": "Mirada que <span>hermosea</span>",
+                    "left": {
+                      "img": "assets/lecho_escudos.png",
+                      "aura": "night",
+                      "title": "Amor recíproco",
+                      "sub": "Preso en un cabello · Gracia impresa",
+                      "at": 185.63
+                    },
+                    "right": {
+                      "img": "assets/manzano_huerto.png",
+                      "aura": "gold",
+                      "title": "Viña y huerto",
+                      "sub": "Cazar raposas · Viento austro",
+                      "at": 195.99
+                    },
+                    "arrow": {
+                      "label": "Prepara",
+                      "at": 198.35
+                    },
+                    "convergeAt": 201.04,
+                    "pill": {
+                      "text": "Estrofas 21–26 · Umbral del desposorio",
+                      "at": 199.5
+                    }
+                  },
+                  {
+                    "type": "travesia",
+                    "chapter": "III. Bodas · Est. 27–28",
+                    "start": 202.99,
+                    "end": 226.7,
+                    "acts": [
+                      "I. Búsqueda",
+                      "II. Encuentro",
+                      "III. Bodas",
+                      "IV. Plenitud"
+                    ],
+                    "actIndex": 2,
+                    "stanzas": "Estrofas 27–28 · Voz del Esposo",
+                    "title": "Debajo del <span>manzano</span>",
+                    "img": "assets/manzano_huerto.png",
+                    "aura": "gold",
+                    "verse": {
+                      "text": "«Debajo del manzano, / allí conmigo fuiste desposada, / allí te di la mano, / y fuiste reparada / donde tu madre fuera violada.»",
+                      "work": "Estrofa 28 · Tipología de Eva",
+                      "at": 213.64
+                    },
+                    "pill": {
+                      "text": "Jauralde Pou · Marca sacro-alegórica",
+                      "at": 219.22
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "chapter": "Clave · Historicidad e interioridad",
+                    "start": 226.7,
+                    "end": 248.81,
+                    "critic": "Pablo Jauralde Pou",
+                    "img": "assets/lecho_escudos.png",
+                    "aura": "gold",
+                    "title": "Canto, <span>siglo XVI</span> e interioridad",
+                    "points": [
+                      {
+                        "label": "Liras independientes y cantadas",
+                        "text": "Transmisión oral en conventos que decanta el verso «como un vaso de agua pura»",
+                        "at": 231.78
+                      },
+                      {
+                        "label": "Interiorización radical",
+                        "text": "Lleva al límite el arco petrarquista: el código erótico se absorbe en experiencia interior",
+                        "at": 241.6
+                      }
+                    ],
+                    "pill": {
+                      "text": "La condición histórica del Cántico Espiritual",
+                      "at": 241.6
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "III. Bodas · Est. 29–32",
+                    "start": 248.81,
+                    "end": 270.94,
+                    "title": "Silencio en el <span>muro</span>",
+                    "left": {
+                      "img": "assets/lira_conjuro.png",
+                      "aura": "gold",
+                      "title": "Conjuro del Esposo",
+                      "sub": "«Por las amenas liras... no toquéis al muro»",
+                      "at": 254.78
+                    },
+                    "right": {
+                      "img": "assets/bosque_criaturas.png",
+                      "aura": "night",
+                      "title": "Ninfas y Carillo",
+                      "sub": "Arrabales fuera · Adiós al mundo exterior",
+                      "at": 265.72,
+                      "dimAt": 269.52
+                    },
+                    "arrow": {
+                      "label": "Resguarda",
+                      "at": 262.98
+                    },
+                    "pill": {
+                      "text": "Metapoética («liras») · Ninfas (Garcilaso) · Clase 3",
+                      "at": 252.88
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "chapter": "IV. Plenitud · Est. 33–34",
+                    "start": 270.94,
+                    "end": 291.17,
+                    "title": "Soledad <span>fecunda</span>",
+                    "verse": {
+                      "text": "«En soledad vivía, / y en soledad ha puesto ya su nido, / y en soledad la guía / a solas su Querido...»",
+                      "work": "Estrofa 34 · Anáfora de soledad",
+                      "at": 285.68
+                    },
+                    "left": {
+                      "img": "assets/paloma_vuelo.png",
+                      "aura": "teal",
+                      "title": "Paloma · Génesis",
+                      "sub": "Vuelve al arca con el ramo de paz",
+                      "at": 277.4
+                    },
+                    "right": {
+                      "img": "assets/tortola_nido.png",
+                      "aura": "gold",
+                      "title": "Tórtola · Fonte Frida",
+                      "sub": "Invierte el duelo: halló a su socio",
+                      "at": 279.52
+                    },
+                    "arrow": {
+                      "label": "Paz",
+                      "at": 283.74
+                    },
+                    "pill": {
+                      "text": "Génesis + Romancero · Soledad plena con Dios",
+                      "at": 285.94
+                    }
+                  },
+                  {
+                    "type": "travesia",
+                    "chapter": "IV. Plenitud · Est. 35–38",
+                    "start": 291.17,
+                    "end": 311.88,
+                    "acts": [
+                      "I. Búsqueda",
+                      "II. Encuentro",
+                      "III. Bodas",
+                      "IV. Plenitud"
+                    ],
+                    "actIndex": 3,
+                    "stanzas": "Estrofas 35–38",
+                    "title": "Más adentro en la <span>espesura</span>",
+                    "img": "assets/caverna_granada.png",
+                    "aura": "crimson",
+                    "verse": {
+                      "text": "«Entremos más adentro en la espesura... / a las subidas cavernas de la piedra nos iremos... / con llama que consume y no da pena.»",
+                      "work": "Estrofas 35–38 · Filomena y mosto de granadas",
+                      "at": 300.01
+                    },
+                    "pill": {
+                      "text": "Intimidad sin tedio · Inefable («el otro día»)",
+                      "at": 304.81
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "chapter": "IV. Plenitud · Est. 39",
+                    "start": 311.88,
+                    "end": 333.89,
+                    "title": "Quietud y <span>riego espiritual</span>",
+                    "img": "assets/aguas_serenas.png",
+                    "aura": "teal",
+                    "caption": {
+                      "text": "«Que nadie lo miraba... Aminadab tampoco parecía»",
+                      "at": 318.06
+                    },
+                    "pill": {
+                      "text": "Vía unitiva · Riego espiritual (Santa Teresa)",
+                      "at": 329.38
+                    },
+                    "arrowAt": 324.46,
+                    "verse": {
+                      "text": "«Y el cerco sosegaba, / y la caballería / a vista de las aguas descendía.»",
+                      "work": "Cántico A · Estrofa 39 (Final)",
+                      "at": 326.19
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.1,
+                    "end": 1.14,
+                    "text": "El Cántico espiritual"
+                  },
+                  {
+                    "start": 1.16,
+                    "end": 1.71,
+                    "text": "es un poema"
+                  },
+                  {
+                    "start": 1.72,
+                    "end": 2.73,
+                    "text": "dramático de treinta"
+                  },
+                  {
+                    "start": 2.74,
+                    "end": 3.42,
+                    "text": "y nueve liras"
+                  },
+                  {
+                    "start": 3.43,
+                    "end": 3.74,
+                    "text": "en el que"
+                  },
+                  {
+                    "start": 3.75,
+                    "end": 4.25,
+                    "text": "la Esposa,"
+                  },
+                  {
+                    "start": 4.53,
+                    "end": 4.99,
+                    "text": "que es el"
+                  },
+                  {
+                    "start": 5.0,
+                    "end": 5.25,
+                    "text": "alma,"
+                  },
+                  {
+                    "start": 5.52,
+                    "end": 6.18,
+                    "text": "sale a buscar"
+                  },
+                  {
+                    "start": 6.19,
+                    "end": 7.32,
+                    "text": "al Esposo escondido."
+                  },
+                  {
+                    "start": 8.15,
+                    "end": 9.15,
+                    "text": "Escrito hacia mil"
+                  },
+                  {
+                    "start": 9.16,
+                    "end": 10.07,
+                    "text": "quinientos setenta y"
+                  },
+                  {
+                    "start": 10.08,
+                    "end": 10.32,
+                    "text": "ocho,"
+                  },
+                  {
+                    "start": 10.55,
+                    "end": 11.5,
+                    "text": "probablemente en la"
+                  },
+                  {
+                    "start": 11.51,
+                    "end": 12.37,
+                    "text": "cárcel de Toledo,"
+                  },
+                  {
+                    "start": 12.6,
+                    "end": 13.5,
+                    "text": "enlaza un relato"
+                  },
+                  {
+                    "start": 13.51,
+                    "end": 14.44,
+                    "text": "apasionado de amor"
+                  },
+                  {
+                    "start": 14.45,
+                    "end": 15.14,
+                    "text": "pastoril con la"
+                  },
+                  {
+                    "start": 15.16,
+                    "end": 16.36,
+                    "text": "experiencia mística."
+                  },
+                  {
+                    "start": 17.31,
+                    "end": 18.2,
+                    "text": "La trama arranca"
+                  },
+                  {
+                    "start": 18.21,
+                    "end": 18.93,
+                    "text": "sin rodeos,"
+                  },
+                  {
+                    "start": 19.17,
+                    "end": 19.99,
+                    "text": "in medias res,"
+                  },
+                  {
+                    "start": 20.24,
+                    "end": 20.96,
+                    "text": "con una pregunta"
+                  },
+                  {
+                    "start": 20.97,
+                    "end": 21.56,
+                    "text": "desgarrada:"
+                  },
+                  {
+                    "start": 21.84,
+                    "end": 22.61,
+                    "text": "el Amado hirió"
+                  },
+                  {
+                    "start": 22.62,
+                    "end": 23.18,
+                    "text": "al alma y"
+                  },
+                  {
+                    "start": 23.2,
+                    "end": 23.87,
+                    "text": "huyó como un"
+                  },
+                  {
+                    "start": 23.88,
+                    "end": 24.31,
+                    "text": "ciervo."
+                  },
+                  {
+                    "start": 25.15,
+                    "end": 25.8,
+                    "text": "Como marca la"
+                  },
+                  {
+                    "start": 25.81,
+                    "end": 26.25,
+                    "text": "cátedra,"
+                  },
+                  {
+                    "start": 26.57,
+                    "end": 27.36,
+                    "text": "aquí se invierte"
+                  },
+                  {
+                    "start": 27.38,
+                    "end": 28.05,
+                    "text": "la cacería de"
+                  },
+                  {
+                    "start": 28.06,
+                    "end": 28.35,
+                    "text": "amor:"
+                  },
+                  {
+                    "start": 28.69,
+                    "end": 29.29,
+                    "text": "quien huye como"
+                  },
+                  {
+                    "start": 29.3,
+                    "end": 30.0,
+                    "text": "ciervo es el"
+                  },
+                  {
+                    "start": 30.01,
+                    "end": 30.93,
+                    "text": "propio cazador."
+                  },
+                  {
+                    "start": 31.76,
+                    "end": 32.14,
+                    "text": "Herida,"
+                  },
+                  {
+                    "start": 32.45,
+                    "end": 33.17,
+                    "text": "la Esposa manda"
+                  },
+                  {
+                    "start": 33.18,
+                    "end": 33.75,
+                    "text": "recado a los"
+                  },
+                  {
+                    "start": 33.76,
+                    "end": 34.48,
+                    "text": "pastores y se"
+                  },
+                  {
+                    "start": 34.49,
+                    "end": 35.41,
+                    "text": "lanza por montes"
+                  },
+                  {
+                    "start": 35.42,
+                    "end": 35.98,
+                    "text": "y riberas,"
+                  },
+                  {
+                    "start": 36.2,
+                    "end": 36.97,
+                    "text": "dispuesta a cruzar"
+                  },
+                  {
+                    "start": 36.98,
+                    "end": 37.93,
+                    "text": "fuertes y fronteras"
+                  },
+                  {
+                    "start": 37.94,
+                    "end": 38.71,
+                    "text": "sin detenerse en"
+                  },
+                  {
+                    "start": 38.72,
+                    "end": 39.58,
+                    "text": "flores ni temer"
+                  },
+                  {
+                    "start": 39.59,
+                    "end": 40.12,
+                    "text": "fieras."
+                  },
+                  {
+                    "start": 41.07,
+                    "end": 41.73,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 41.74,
+                    "end": 42.57,
+                    "text": "cuatro y cinco"
+                  },
+                  {
+                    "start": 42.58,
+                    "end": 43.46,
+                    "text": "ocurre el primer"
+                  },
+                  {
+                    "start": 43.47,
+                    "end": 44.48,
+                    "text": "diálogo del poema."
+                  },
+                  {
+                    "start": 45.32,
+                    "end": 46.26,
+                    "text": "La Esposa interroga"
+                  },
+                  {
+                    "start": 46.27,
+                    "end": 46.91,
+                    "text": "a los bosques"
+                  },
+                  {
+                    "start": 46.92,
+                    "end": 47.58,
+                    "text": "y espesuras,"
+                  },
+                  {
+                    "start": 47.77,
+                    "end": 48.18,
+                    "text": "que aquí no"
+                  },
+                  {
+                    "start": 48.19,
+                    "end": 48.9,
+                    "text": "son un paisaje"
+                  },
+                  {
+                    "start": 48.91,
+                    "end": 50.12,
+                    "text": "bucólico neutro sino"
+                  },
+                  {
+                    "start": 50.13,
+                    "end": 51.02,
+                    "text": "obra plantada por"
+                  },
+                  {
+                    "start": 51.03,
+                    "end": 51.56,
+                    "text": "la mano del"
+                  },
+                  {
+                    "start": 51.57,
+                    "end": 51.95,
+                    "text": "Amado."
+                  },
+                  {
+                    "start": 52.78,
+                    "end": 53.43,
+                    "text": "Las criaturas"
+                  },
+                  {
+                    "start": 53.44,
+                    "end": 54.33,
+                    "text": "responden en coro,"
+                  },
+                  {
+                    "start": 54.61,
+                    "end": 55.7,
+                    "text": "incluso omitiendo el"
+                  },
+                  {
+                    "start": 55.72,
+                    "end": 56.02,
+                    "text": "verbo:"
+                  },
+                  {
+                    "start": 56.27,
+                    "end": 57.04,
+                    "text": "confirman que Él"
+                  },
+                  {
+                    "start": 57.05,
+                    "end": 57.75,
+                    "text": "pasó de prisa,"
+                  },
+                  {
+                    "start": 58.01,
+                    "end": 59.01,
+                    "text": "derramando gracias y"
+                  },
+                  {
+                    "start": 59.02,
+                    "end": 60.16,
+                    "text": "dejándolas vestidas de"
+                  },
+                  {
+                    "start": 60.17,
+                    "end": 60.85,
+                    "text": "su hermosura."
+                  },
+                  {
+                    "start": 61.78,
+                    "end": 62.37,
+                    "text": "Pero el rastro"
+                  },
+                  {
+                    "start": 62.38,
+                    "end": 63.21,
+                    "text": "en la naturaleza"
+                  },
+                  {
+                    "start": 63.22,
+                    "end": 64.01,
+                    "text": "no alcanza."
+                  },
+                  {
+                    "start": 64.85,
+                    "end": 65.56,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 65.57,
+                    "end": 66.25,
+                    "text": "seis a diez,"
+                  },
+                  {
+                    "start": 66.55,
+                    "end": 67.09,
+                    "text": "la Esposa se"
+                  },
+                  {
+                    "start": 67.1,
+                    "end": 68.16,
+                    "text": "impacienta y rechaza"
+                  },
+                  {
+                    "start": 68.17,
+                    "end": 69.04,
+                    "text": "todo mensajero,"
+                  },
+                  {
+                    "start": 69.17,
+                    "end": 70.0,
+                    "text": "porque las criaturas"
+                  },
+                  {
+                    "start": 70.01,
+                    "end": 70.66,
+                    "text": "solo dejan un"
+                  },
+                  {
+                    "start": 70.67,
+                    "end": 71.02,
+                    "text": "no sé qué"
+                  },
+                  {
+                    "start": 71.03,
+                    "end": 71.43,
+                    "text": "que quedan"
+                  },
+                  {
+                    "start": 71.44,
+                    "end": 72.0,
+                    "text": "balbuciendo,"
+                  },
+                  {
+                    "start": 72.29,
+                    "end": 72.95,
+                    "text": "un verso que,"
+                  },
+                  {
+                    "start": 73.19,
+                    "end": 73.96,
+                    "text": "como señala la"
+                  },
+                  {
+                    "start": 73.98,
+                    "end": 74.34,
+                    "text": "clase,"
+                  },
+                  {
+                    "start": 74.6,
+                    "end": 75.37,
+                    "text": "tartamudea con la"
+                  },
+                  {
+                    "start": 75.38,
+                    "end": 76.17,
+                    "text": "repetición de la"
+                  },
+                  {
+                    "start": 76.19,
+                    "end": 76.81,
+                    "text": "sílaba que,"
+                  },
+                  {
+                    "start": 77.02,
+                    "end": 77.56,
+                    "text": "al modo de"
+                  },
+                  {
+                    "start": 77.57,
+                    "end": 78.17,
+                    "text": "los profetas"
+                  },
+                  {
+                    "start": 78.18,
+                    "end": 79.06,
+                    "text": "tartamudos de San"
+                  },
+                  {
+                    "start": 79.07,
+                    "end": 79.58,
+                    "text": "Bernardo."
+                  },
+                  {
+                    "start": 80.41,
+                    "end": 81.06,
+                    "text": "En la estrofa"
+                  },
+                  {
+                    "start": 81.07,
+                    "end": 81.34,
+                    "text": "once,"
+                  },
+                  {
+                    "start": 81.58,
+                    "end": 82.02,
+                    "text": "se asoma a"
+                  },
+                  {
+                    "start": 82.03,
+                    "end": 82.99,
+                    "text": "la cristalina fuente"
+                  },
+                  {
+                    "start": 83.0,
+                    "end": 83.57,
+                    "text": "deseando ver"
+                  },
+                  {
+                    "start": 83.58,
+                    "end": 84.66,
+                    "text": "reflejados los ojos"
+                  },
+                  {
+                    "start": 84.67,
+                    "end": 85.63,
+                    "text": "que lleva dibujados"
+                  },
+                  {
+                    "start": 85.65,
+                    "end": 86.55,
+                    "text": "en sus entrañas,"
+                  },
+                  {
+                    "start": 86.84,
+                    "end": 87.59,
+                    "text": "eco directo de"
+                  },
+                  {
+                    "start": 87.61,
+                    "end": 88.27,
+                    "text": "Garcilaso."
+                  },
+                  {
+                    "start": 89.21,
+                    "end": 89.95,
+                    "text": "Si miramos cómo"
+                  },
+                  {
+                    "start": 89.97,
+                    "end": 91.01,
+                    "text": "construye San Juan"
+                  },
+                  {
+                    "start": 91.03,
+                    "end": 91.91,
+                    "text": "toda esta primera"
+                  },
+                  {
+                    "start": 91.93,
+                    "end": 92.35,
+                    "text": "búsqueda,"
+                  },
+                  {
+                    "start": 92.62,
+                    "end": 93.39,
+                    "text": "Cristóbal Cuevas"
+                  },
+                  {
+                    "start": 93.41,
+                    "end": 94.35,
+                    "text": "García desarma el"
+                  },
+                  {
+                    "start": 94.37,
+                    "end": 95.15,
+                    "text": "mito del poeta"
+                  },
+                  {
+                    "start": 95.16,
+                    "end": 95.78,
+                    "text": "improvisado:"
+                  },
+                  {
+                    "start": 96.1,
+                    "end": 96.71,
+                    "text": "hay aquí una"
+                  },
+                  {
+                    "start": 96.72,
+                    "end": 97.79,
+                    "text": "retórica consciente,"
+                  },
+                  {
+                    "start": 98.12,
+                    "end": 99.13,
+                    "text": "de estilo patético,"
+                  },
+                  {
+                    "start": 99.39,
+                    "end": 100.1,
+                    "text": "concentrada en"
+                  },
+                  {
+                    "start": 100.11,
+                    "end": 101.04,
+                    "text": "interrogaciones,"
+                  },
+                  {
+                    "start": 101.29,
+                    "end": 102.2,
+                    "text": "exclamaciones y"
+                  },
+                  {
+                    "start": 102.21,
+                    "end": 103.02,
+                    "text": "apóstrofes para"
+                  },
+                  {
+                    "start": 103.03,
+                    "end": 104.09,
+                    "text": "conmover al lector."
+                  },
+                  {
+                    "start": 104.93,
+                    "end": 105.77,
+                    "text": "Todo ello funde"
+                  },
+                  {
+                    "start": 105.78,
+                    "end": 106.79,
+                    "text": "cuatro tradiciones a"
+                  },
+                  {
+                    "start": 106.8,
+                    "end": 107.2,
+                    "text": "la vez:"
+                  },
+                  {
+                    "start": 107.43,
+                    "end": 107.87,
+                    "text": "la Biblia,"
+                  },
+                  {
+                    "start": 108.17,
+                    "end": 108.87,
+                    "text": "la mística de"
+                  },
+                  {
+                    "start": 108.88,
+                    "end": 109.55,
+                    "text": "San Bernardo,"
+                  },
+                  {
+                    "start": 109.74,
+                    "end": 110.55,
+                    "text": "el petrarquismo de"
+                  },
+                  {
+                    "start": 110.57,
+                    "end": 111.48,
+                    "text": "Garcilaso y la"
+                  },
+                  {
+                    "start": 111.49,
+                    "end": 112.57,
+                    "text": "lírica tradicional."
+                  },
+                  {
+                    "start": 113.5,
+                    "end": 114.04,
+                    "text": "En la estrofa"
+                  },
+                  {
+                    "start": 114.05,
+                    "end": 115.04,
+                    "text": "doce se produce"
+                  },
+                  {
+                    "start": 115.05,
+                    "end": 115.77,
+                    "text": "el gran giro"
+                  },
+                  {
+                    "start": 115.78,
+                    "end": 116.32,
+                    "text": "de la trama."
+                  },
+                  {
+                    "start": 117.16,
+                    "end": 117.79,
+                    "text": "Al intuir por"
+                  },
+                  {
+                    "start": 117.8,
+                    "end": 118.45,
+                    "text": "fin los ojos"
+                  },
+                  {
+                    "start": 118.46,
+                    "end": 118.88,
+                    "text": "del Amado,"
+                  },
+                  {
+                    "start": 119.19,
+                    "end": 119.76,
+                    "text": "la Esposa se"
+                  },
+                  {
+                    "start": 119.77,
+                    "end": 120.65,
+                    "text": "arrebata y grita"
+                  },
+                  {
+                    "start": 120.66,
+                    "end": 121.04,
+                    "text": "que va de"
+                  },
+                  {
+                    "start": 121.06,
+                    "end": 121.42,
+                    "text": "vuelo."
+                  },
+                  {
+                    "start": 122.25,
+                    "end": 123.23,
+                    "text": "Entonces el Esposo"
+                  },
+                  {
+                    "start": 123.24,
+                    "end": 123.92,
+                    "text": "la interrumpe en"
+                  },
+                  {
+                    "start": 123.93,
+                    "end": 124.77,
+                    "text": "la mitad exacta"
+                  },
+                  {
+                    "start": 124.78,
+                    "end": 125.38,
+                    "text": "del verso y"
+                  },
+                  {
+                    "start": 125.39,
+                    "end": 126.15,
+                    "text": "habla por primera"
+                  },
+                  {
+                    "start": 126.16,
+                    "end": 126.49,
+                    "text": "vez:"
+                  },
+                  {
+                    "start": 126.75,
+                    "end": 127.49,
+                    "text": "la llama paloma"
+                  },
+                  {
+                    "start": 127.5,
+                    "end": 128.06,
+                    "text": "y se revela"
+                  },
+                  {
+                    "start": 128.08,
+                    "end": 128.72,
+                    "text": "como el ciervo"
+                  },
+                  {
+                    "start": 128.74,
+                    "end": 129.69,
+                    "text": "vulnerado que asoma"
+                  },
+                  {
+                    "start": 129.7,
+                    "end": 130.3,
+                    "text": "por el otero,"
+                  },
+                  {
+                    "start": 130.51,
+                    "end": 131.38,
+                    "text": "también herido de"
+                  },
+                  {
+                    "start": 131.39,
+                    "end": 131.75,
+                    "text": "amor."
+                  },
+                  {
+                    "start": 132.7,
+                    "end": 133.74,
+                    "text": "Ese anticipo cambia"
+                  },
+                  {
+                    "start": 133.76,
+                    "end": 134.55,
+                    "text": "por completo el"
+                  },
+                  {
+                    "start": 134.56,
+                    "end": 134.87,
+                    "text": "tono."
+                  },
+                  {
+                    "start": 135.71,
+                    "end": 136.4,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 136.41,
+                    "end": 137.25,
+                    "text": "trece y catorce,"
+                  },
+                  {
+                    "start": 137.53,
+                    "end": 138.37,
+                    "text": "la Esposa celebra"
+                  },
+                  {
+                    "start": 138.38,
+                    "end": 138.98,
+                    "text": "al Amado con"
+                  },
+                  {
+                    "start": 138.99,
+                    "end": 139.97,
+                    "text": "una enumeración sin"
+                  },
+                  {
+                    "start": 139.98,
+                    "end": 140.84,
+                    "text": "verbo que funciona,"
+                  },
+                  {
+                    "start": 141.16,
+                    "end": 141.91,
+                    "text": "según el doctor"
+                  },
+                  {
+                    "start": 141.93,
+                    "end": 142.37,
+                    "text": "Nápoli,"
+                  },
+                  {
+                    "start": 142.65,
+                    "end": 143.31,
+                    "text": "como la escala"
+                  },
+                  {
+                    "start": 143.32,
+                    "end": 143.75,
+                    "text": "de la vía"
+                  },
+                  {
+                    "start": 143.77,
+                    "end": 144.4,
+                    "text": "iluminativa:"
+                  },
+                  {
+                    "start": 144.69,
+                    "end": 145.44,
+                    "text": "asciende desde"
+                  },
+                  {
+                    "start": 145.45,
+                    "end": 146.09,
+                    "text": "montañas,"
+                  },
+                  {
+                    "start": 146.35,
+                    "end": 147.29,
+                    "text": "valles nemorosos e"
+                  },
+                  {
+                    "start": 147.3,
+                    "end": 148.5,
+                    "text": "ínsulas extrañas hasta"
+                  },
+                  {
+                    "start": 148.51,
+                    "end": 149.57,
+                    "text": "los célebres oxímoros"
+                  },
+                  {
+                    "start": 149.58,
+                    "end": 150.15,
+                    "text": "de la música"
+                  },
+                  {
+                    "start": 150.16,
+                    "end": 150.8,
+                    "text": "callada y la"
+                  },
+                  {
+                    "start": 150.81,
+                    "end": 151.65,
+                    "text": "soledad sonora,"
+                  },
+                  {
+                    "start": 151.88,
+                    "end": 152.52,
+                    "text": "culminando en la"
+                  },
+                  {
+                    "start": 152.53,
+                    "end": 153.68,
+                    "text": "intimidad eucarística"
+                  },
+                  {
+                    "start": 153.69,
+                    "end": 154.18,
+                    "text": "de la cena"
+                  },
+                  {
+                    "start": 154.19,
+                    "end": 154.9,
+                    "text": "que recrea y"
+                  },
+                  {
+                    "start": 154.91,
+                    "end": 155.41,
+                    "text": "enamora."
+                  },
+                  {
+                    "start": 156.36,
+                    "end": 157.28,
+                    "text": "El relato avanza"
+                  },
+                  {
+                    "start": 157.29,
+                    "end": 157.99,
+                    "text": "cada vez más"
+                  },
+                  {
+                    "start": 158.0,
+                    "end": 158.39,
+                    "text": "adentro:"
+                  },
+                  {
+                    "start": 158.66,
+                    "end": 159.51,
+                    "text": "del lecho florido,"
+                  },
+                  {
+                    "start": 159.79,
+                    "end": 160.8,
+                    "text": "en púrpura tendido"
+                  },
+                  {
+                    "start": 160.81,
+                    "end": 161.4,
+                    "text": "y rodeado de"
+                  },
+                  {
+                    "start": 161.41,
+                    "end": 162.4,
+                    "text": "leones y escudos"
+                  },
+                  {
+                    "start": 162.41,
+                    "end": 162.78,
+                    "text": "de oro,"
+                  },
+                  {
+                    "start": 162.97,
+                    "end": 163.57,
+                    "text": "pasamos a la"
+                  },
+                  {
+                    "start": 163.59,
+                    "end": 164.47,
+                    "text": "interior bodega."
+                  },
+                  {
+                    "start": 165.3,
+                    "end": 166.04,
+                    "text": "Allí la Esposa"
+                  },
+                  {
+                    "start": 166.05,
+                    "end": 166.64,
+                    "text": "bebe el vino"
+                  },
+                  {
+                    "start": 166.65,
+                    "end": 167.21,
+                    "text": "del Amado y"
+                  },
+                  {
+                    "start": 167.23,
+                    "end": 167.85,
+                    "text": "sale ebria,"
+                  },
+                  {
+                    "start": 168.15,
+                    "end": 169.28,
+                    "text": "enajenada del mundo:"
+                  },
+                  {
+                    "start": 169.58,
+                    "end": 170.46,
+                    "text": "pierde el ganado"
+                  },
+                  {
+                    "start": 170.47,
+                    "end": 171.19,
+                    "text": "y todo otro"
+                  },
+                  {
+                    "start": 171.2,
+                    "end": 171.66,
+                    "text": "oficio."
+                  },
+                  {
+                    "start": 172.49,
+                    "end": 173.02,
+                    "text": "En la estrofa"
+                  },
+                  {
+                    "start": 173.03,
+                    "end": 174.08,
+                    "text": "dieciocho recibe su"
+                  },
+                  {
+                    "start": 174.09,
+                    "end": 174.41,
+                    "text": "pecho,"
+                  },
+                  {
+                    "start": 174.7,
+                    "end": 175.64,
+                    "text": "aprende ciencia muy"
+                  },
+                  {
+                    "start": 175.65,
+                    "end": 176.67,
+                    "text": "sabrosa y promete"
+                  },
+                  {
+                    "start": 176.69,
+                    "end": 177.38,
+                    "text": "ser su esposa;"
+                  },
+                  {
+                    "start": 177.67,
+                    "end": 178.73,
+                    "text": "hacerse perdidiza por"
+                  },
+                  {
+                    "start": 178.74,
+                    "end": 179.26,
+                    "text": "amor es,"
+                  },
+                  {
+                    "start": 179.5,
+                    "end": 180.45,
+                    "text": "paradójicamente,"
+                  },
+                  {
+                    "start": 180.76,
+                    "end": 181.42,
+                    "text": "ser ganada."
+                  },
+                  {
+                    "start": 182.35,
+                    "end": 183.26,
+                    "text": "Entre las estrofas"
+                  },
+                  {
+                    "start": 183.27,
+                    "end": 183.82,
+                    "text": "veintiuno y"
+                  },
+                  {
+                    "start": 183.83,
+                    "end": 184.47,
+                    "text": "veintiséis,"
+                  },
+                  {
+                    "start": 184.71,
+                    "end": 185.29,
+                    "text": "el amor se"
+                  },
+                  {
+                    "start": 185.3,
+                    "end": 186.28,
+                    "text": "vuelve recíproco."
+                  },
+                  {
+                    "start": 187.12,
+                    "end": 188.0,
+                    "text": "La Esposa recuerda"
+                  },
+                  {
+                    "start": 188.01,
+                    "end": 188.64,
+                    "text": "cómo el Amado"
+                  },
+                  {
+                    "start": 188.65,
+                    "end": 189.36,
+                    "text": "quedó preso en"
+                  },
+                  {
+                    "start": 189.37,
+                    "end": 190.09,
+                    "text": "un solo cabello"
+                  },
+                  {
+                    "start": 190.1,
+                    "end": 190.68,
+                    "text": "de su cuello"
+                  },
+                  {
+                    "start": 190.69,
+                    "end": 191.16,
+                    "text": "y cómo su"
+                  },
+                  {
+                    "start": 191.17,
+                    "end": 192.38,
+                    "text": "mirada imprimió gracia"
+                  },
+                  {
+                    "start": 192.39,
+                    "end": 193.27,
+                    "text": "y hermosura sobre"
+                  },
+                  {
+                    "start": 193.28,
+                    "end": 194.13,
+                    "text": "su color moreno."
+                  },
+                  {
+                    "start": 194.96,
+                    "end": 195.84,
+                    "text": "Luego pide cazar"
+                  },
+                  {
+                    "start": 195.85,
+                    "end": 196.51,
+                    "text": "las raposas que"
+                  },
+                  {
+                    "start": 196.52,
+                    "end": 197.4,
+                    "text": "amenazan la viña"
+                  },
+                  {
+                    "start": 197.41,
+                    "end": 198.05,
+                    "text": "y convoca al"
+                  },
+                  {
+                    "start": 198.06,
+                    "end": 198.84,
+                    "text": "viento austro para"
+                  },
+                  {
+                    "start": 198.85,
+                    "end": 199.49,
+                    "text": "que perfume el"
+                  },
+                  {
+                    "start": 199.5,
+                    "end": 200.24,
+                    "text": "huerto donde el"
+                  },
+                  {
+                    "start": 200.25,
+                    "end": 201.03,
+                    "text": "Amado vendrá a"
+                  },
+                  {
+                    "start": 201.04,
+                    "end": 202.15,
+                    "text": "pacer entre flores."
+                  },
+                  {
+                    "start": 203.09,
+                    "end": 203.74,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 203.75,
+                    "end": 204.34,
+                    "text": "veintisiete y"
+                  },
+                  {
+                    "start": 204.35,
+                    "end": 205.21,
+                    "text": "veintiocho vuelve a"
+                  },
+                  {
+                    "start": 205.22,
+                    "end": 205.99,
+                    "text": "hablar el Esposo"
+                  },
+                  {
+                    "start": 206.0,
+                    "end": 206.77,
+                    "text": "para anunciar el"
+                  },
+                  {
+                    "start": 206.78,
+                    "end": 207.81,
+                    "text": "centro narrativo del"
+                  },
+                  {
+                    "start": 207.83,
+                    "end": 208.15,
+                    "text": "poema:"
+                  },
+                  {
+                    "start": 208.46,
+                    "end": 209.11,
+                    "text": "la Esposa ha"
+                  },
+                  {
+                    "start": 209.12,
+                    "end": 209.92,
+                    "text": "entrado al ameno"
+                  },
+                  {
+                    "start": 209.93,
+                    "end": 210.83,
+                    "text": "huerto deseado y"
+                  },
+                  {
+                    "start": 210.84,
+                    "end": 211.72,
+                    "text": "reposa sobre sus"
+                  },
+                  {
+                    "start": 211.73,
+                    "end": 212.28,
+                    "text": "brazos."
+                  },
+                  {
+                    "start": 213.12,
+                    "end": 214.06,
+                    "text": "Debajo del manzano"
+                  },
+                  {
+                    "start": 214.07,
+                    "end": 214.7,
+                    "text": "se sellan las"
+                  },
+                  {
+                    "start": 214.71,
+                    "end": 215.28,
+                    "text": "bodas y se"
+                  },
+                  {
+                    "start": 215.29,
+                    "end": 216.14,
+                    "text": "repara la caída"
+                  },
+                  {
+                    "start": 216.15,
+                    "end": 217.04,
+                    "text": "original de Eva,"
+                  },
+                  {
+                    "start": 217.41,
+                    "end": 217.92,
+                    "text": "su madre."
+                  },
+                  {
+                    "start": 218.75,
+                    "end": 219.68,
+                    "text": "Para Pablo Jauralde"
+                  },
+                  {
+                    "start": 219.69,
+                    "end": 219.93,
+                    "text": "Pou,"
+                  },
+                  {
+                    "start": 220.23,
+                    "end": 220.9,
+                    "text": "esta estrofa es"
+                  },
+                  {
+                    "start": 220.91,
+                    "end": 221.89,
+                    "text": "la marca inequívoca"
+                  },
+                  {
+                    "start": 221.9,
+                    "end": 222.63,
+                    "text": "donde la lectura"
+                  },
+                  {
+                    "start": 222.64,
+                    "end": 223.86,
+                    "text": "sacro-alegórica rompe"
+                  },
+                  {
+                    "start": 223.87,
+                    "end": 224.81,
+                    "text": "el velo puramente"
+                  },
+                  {
+                    "start": 224.82,
+                    "end": 225.88,
+                    "text": "erótico y pastoril."
+                  },
+                  {
+                    "start": 226.8,
+                    "end": 227.97,
+                    "text": "Jauralde Pou subraya"
+                  },
+                  {
+                    "start": 227.98,
+                    "end": 228.69,
+                    "text": "que el Cántico"
+                  },
+                  {
+                    "start": 228.7,
+                    "end": 229.45,
+                    "text": "es hijo pleno"
+                  },
+                  {
+                    "start": 229.46,
+                    "end": 230.71,
+                    "text": "del siglo dieciséis."
+                  },
+                  {
+                    "start": 231.55,
+                    "end": 232.04,
+                    "text": "Sus liras"
+                  },
+                  {
+                    "start": 232.05,
+                    "end": 232.8,
+                    "text": "sintácticamente"
+                  },
+                  {
+                    "start": 232.81,
+                    "end": 233.46,
+                    "text": "independientes"
+                  },
+                  {
+                    "start": 233.47,
+                    "end": 234.25,
+                    "text": "permitieron que las"
+                  },
+                  {
+                    "start": 234.26,
+                    "end": 235.24,
+                    "text": "monjas las cantaran"
+                  },
+                  {
+                    "start": 235.25,
+                    "end": 236.0,
+                    "text": "de memoria hasta"
+                  },
+                  {
+                    "start": 236.01,
+                    "end": 237.08,
+                    "text": "decantarlas como un"
+                  },
+                  {
+                    "start": 237.09,
+                    "end": 237.79,
+                    "text": "vaso de agua"
+                  },
+                  {
+                    "start": 237.8,
+                    "end": 238.12,
+                    "text": "pura."
+                  },
+                  {
+                    "start": 238.96,
+                    "end": 239.42,
+                    "text": "Y al llevar"
+                  },
+                  {
+                    "start": 239.43,
+                    "end": 240.09,
+                    "text": "al extremo el"
+                  },
+                  {
+                    "start": 240.1,
+                    "end": 240.75,
+                    "text": "descubrimiento"
+                  },
+                  {
+                    "start": 240.77,
+                    "end": 241.58,
+                    "text": "petrarquista de la"
+                  },
+                  {
+                    "start": 241.6,
+                    "end": 242.21,
+                    "text": "interioridad,"
+                  },
+                  {
+                    "start": 242.44,
+                    "end": 243.24,
+                    "text": "San Juan absorbe"
+                  },
+                  {
+                    "start": 243.25,
+                    "end": 244.2,
+                    "text": "el lenguaje erótico"
+                  },
+                  {
+                    "start": 244.22,
+                    "end": 244.79,
+                    "text": "del Cantar de"
+                  },
+                  {
+                    "start": 244.81,
+                    "end": 245.74,
+                    "text": "los Cantares dentro"
+                  },
+                  {
+                    "start": 245.75,
+                    "end": 246.72,
+                    "text": "de una experiencia"
+                  },
+                  {
+                    "start": 246.73,
+                    "end": 247.97,
+                    "text": "radicalmente interior."
+                  },
+                  {
+                    "start": 248.91,
+                    "end": 250.1,
+                    "text": "Consumadas las bodas,"
+                  },
+                  {
+                    "start": 250.37,
+                    "end": 251.15,
+                    "text": "hay que resguardar"
+                  },
+                  {
+                    "start": 251.17,
+                    "end": 251.79,
+                    "text": "el reposo."
+                  },
+                  {
+                    "start": 252.63,
+                    "end": 253.31,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 253.33,
+                    "end": 254.35,
+                    "text": "veintinueve y treinta,"
+                  },
+                  {
+                    "start": 254.65,
+                    "end": 255.75,
+                    "text": "el Esposo recapitula"
+                  },
+                  {
+                    "start": 255.77,
+                    "end": 256.74,
+                    "text": "todas las criaturas"
+                  },
+                  {
+                    "start": 256.75,
+                    "end": 257.2,
+                    "text": "y miedos de"
+                  },
+                  {
+                    "start": 257.21,
+                    "end": 257.74,
+                    "text": "la noche y"
+                  },
+                  {
+                    "start": 257.75,
+                    "end": 258.53,
+                    "text": "los conjura por"
+                  },
+                  {
+                    "start": 258.54,
+                    "end": 259.43,
+                    "text": "las amenas liras,"
+                  },
+                  {
+                    "start": 259.69,
+                    "end": 260.23,
+                    "text": "en un guiño"
+                  },
+                  {
+                    "start": 260.24,
+                    "end": 260.73,
+                    "text": "a la propia"
+                  },
+                  {
+                    "start": 260.74,
+                    "end": 261.67,
+                    "text": "estrofa del poema,"
+                  },
+                  {
+                    "start": 261.96,
+                    "end": 262.49,
+                    "text": "para que no"
+                  },
+                  {
+                    "start": 262.5,
+                    "end": 263.29,
+                    "text": "toquen el muro."
+                  },
+                  {
+                    "start": 264.12,
+                    "end": 264.72,
+                    "text": "La Esposa se"
+                  },
+                  {
+                    "start": 264.73,
+                    "end": 265.53,
+                    "text": "suma alejando a"
+                  },
+                  {
+                    "start": 265.54,
+                    "end": 266.16,
+                    "text": "las ninfas de"
+                  },
+                  {
+                    "start": 266.18,
+                    "end": 267.27,
+                    "text": "Judea y despidiendo"
+                  },
+                  {
+                    "start": 267.28,
+                    "end": 267.71,
+                    "text": "a Carillo,"
+                  },
+                  {
+                    "start": 267.92,
+                    "end": 268.57,
+                    "text": "el pastor que"
+                  },
+                  {
+                    "start": 268.58,
+                    "end": 269.5,
+                    "text": "condensa el mundo"
+                  },
+                  {
+                    "start": 269.52,
+                    "end": 270.08,
+                    "text": "exterior."
+                  },
+                  {
+                    "start": 271.03,
+                    "end": 271.72,
+                    "text": "En las estrofas"
+                  },
+                  {
+                    "start": 271.73,
+                    "end": 272.34,
+                    "text": "treinta y tres"
+                  },
+                  {
+                    "start": 272.36,
+                    "end": 272.76,
+                    "text": "y treinta y"
+                  },
+                  {
+                    "start": 272.78,
+                    "end": 273.11,
+                    "text": "cuatro,"
+                  },
+                  {
+                    "start": 273.41,
+                    "end": 274.25,
+                    "text": "el Esposo celebra"
+                  },
+                  {
+                    "start": 274.27,
+                    "end": 275.18,
+                    "text": "la paz alcanzada"
+                  },
+                  {
+                    "start": 275.19,
+                    "end": 276.19,
+                    "text": "cruzando el Génesis"
+                  },
+                  {
+                    "start": 276.2,
+                    "end": 277.03,
+                    "text": "con el Romancero:"
+                  },
+                  {
+                    "start": 277.3,
+                    "end": 278.05,
+                    "text": "la paloma vuelve"
+                  },
+                  {
+                    "start": 278.06,
+                    "end": 278.63,
+                    "text": "al arca con"
+                  },
+                  {
+                    "start": 278.64,
+                    "end": 279.06,
+                    "text": "el ramo,"
+                  },
+                  {
+                    "start": 279.31,
+                    "end": 279.97,
+                    "text": "y la tortolica"
+                  },
+                  {
+                    "start": 279.99,
+                    "end": 280.77,
+                    "text": "invierte el dolor"
+                  },
+                  {
+                    "start": 280.78,
+                    "end": 281.86,
+                    "text": "solitario del romance"
+                  },
+                  {
+                    "start": 281.87,
+                    "end": 282.79,
+                    "text": "Fonte Frida porque"
+                  },
+                  {
+                    "start": 282.8,
+                    "end": 283.51,
+                    "text": "por fin halló"
+                  },
+                  {
+                    "start": 283.52,
+                    "end": 284.17,
+                    "text": "a su socio."
+                  },
+                  {
+                    "start": 285.0,
+                    "end": 285.67,
+                    "text": "La anáfora de"
+                  },
+                  {
+                    "start": 285.68,
+                    "end": 286.44,
+                    "text": "soledad ya no"
+                  },
+                  {
+                    "start": 286.45,
+                    "end": 287.31,
+                    "text": "nombra desamparo,"
+                  },
+                  {
+                    "start": 287.56,
+                    "end": 288.68,
+                    "text": "sino intimidad plena"
+                  },
+                  {
+                    "start": 288.69,
+                    "end": 289.37,
+                    "text": "y fecunda a"
+                  },
+                  {
+                    "start": 289.38,
+                    "end": 290.33,
+                    "text": "solas con Dios."
+                  },
+                  {
+                    "start": 291.27,
+                    "end": 291.89,
+                    "text": "Incluso en la"
+                  },
+                  {
+                    "start": 291.9,
+                    "end": 292.2,
+                    "text": "unión,"
+                  },
+                  {
+                    "start": 292.53,
+                    "end": 293.09,
+                    "text": "la trama no"
+                  },
+                  {
+                    "start": 293.11,
+                    "end": 293.8,
+                    "text": "se estanca ni"
+                  },
+                  {
+                    "start": 293.81,
+                    "end": 294.72,
+                    "text": "produce tedio."
+                  },
+                  {
+                    "start": 295.54,
+                    "end": 296.38,
+                    "text": "Entre las estrofas"
+                  },
+                  {
+                    "start": 296.4,
+                    "end": 297.08,
+                    "text": "treinta y cinco"
+                  },
+                  {
+                    "start": 297.09,
+                    "end": 297.55,
+                    "text": "y treinta y"
+                  },
+                  {
+                    "start": 297.56,
+                    "end": 297.81,
+                    "text": "ocho,"
+                  },
+                  {
+                    "start": 298.12,
+                    "end": 298.92,
+                    "text": "la Esposa invita"
+                  },
+                  {
+                    "start": 298.93,
+                    "end": 299.55,
+                    "text": "a entrar más"
+                  },
+                  {
+                    "start": 299.56,
+                    "end": 300.0,
+                    "text": "adentro en la"
+                  },
+                  {
+                    "start": 300.01,
+                    "end": 300.74,
+                    "text": "espesura y en"
+                  },
+                  {
+                    "start": 300.75,
+                    "end": 301.75,
+                    "text": "las subidas cavernas"
+                  },
+                  {
+                    "start": 301.76,
+                    "end": 302.26,
+                    "text": "de la piedra,"
+                  },
+                  {
+                    "start": 302.54,
+                    "end": 303.07,
+                    "text": "a gustar el"
+                  },
+                  {
+                    "start": 303.08,
+                    "end": 304.0,
+                    "text": "mosto de granadas"
+                  },
+                  {
+                    "start": 304.02,
+                    "end": 304.8,
+                    "text": "y recibir aquello"
+                  },
+                  {
+                    "start": 304.81,
+                    "end": 305.66,
+                    "text": "inefable que Él"
+                  },
+                  {
+                    "start": 305.68,
+                    "end": 306.12,
+                    "text": "le dio el"
+                  },
+                  {
+                    "start": 306.13,
+                    "end": 306.61,
+                    "text": "otro día:"
+                  },
+                  {
+                    "start": 306.87,
+                    "end": 307.42,
+                    "text": "el canto de"
+                  },
+                  {
+                    "start": 307.43,
+                    "end": 307.91,
+                    "text": "Filomena,"
+                  },
+                  {
+                    "start": 308.21,
+                    "end": 309.0,
+                    "text": "la noche serena"
+                  },
+                  {
+                    "start": 309.02,
+                    "end": 309.49,
+                    "text": "y la llama"
+                  },
+                  {
+                    "start": 309.5,
+                    "end": 310.34,
+                    "text": "que consume y"
+                  },
+                  {
+                    "start": 310.35,
+                    "end": 311.06,
+                    "text": "no da pena."
+                  },
+                  {
+                    "start": 311.98,
+                    "end": 312.56,
+                    "text": "El poema se"
+                  },
+                  {
+                    "start": 312.57,
+                    "end": 313.04,
+                    "text": "cierra en la"
+                  },
+                  {
+                    "start": 313.05,
+                    "end": 313.83,
+                    "text": "estrofa treinta y"
+                  },
+                  {
+                    "start": 313.84,
+                    "end": 314.51,
+                    "text": "nueve con una"
+                  },
+                  {
+                    "start": 314.53,
+                    "end": 315.51,
+                    "text": "quietud absoluta."
+                  },
+                  {
+                    "start": 316.34,
+                    "end": 317.11,
+                    "text": "Nadie observa la"
+                  },
+                  {
+                    "start": 317.12,
+                    "end": 317.64,
+                    "text": "unión y ni"
+                  },
+                  {
+                    "start": 317.65,
+                    "end": 318.53,
+                    "text": "siquiera Aminadab,"
+                  },
+                  {
+                    "start": 318.84,
+                    "end": 319.78,
+                    "text": "figura bíblica del"
+                  },
+                  {
+                    "start": 319.79,
+                    "end": 320.83,
+                    "text": "enemigo o demonio,"
+                  },
+                  {
+                    "start": 321.15,
+                    "end": 321.75,
+                    "text": "se atreve a"
+                  },
+                  {
+                    "start": 321.76,
+                    "end": 322.35,
+                    "text": "aparecer."
+                  },
+                  {
+                    "start": 323.19,
+                    "end": 323.78,
+                    "text": "El asedio se"
+                  },
+                  {
+                    "start": 323.79,
+                    "end": 324.45,
+                    "text": "sosiega y la"
+                  },
+                  {
+                    "start": 324.46,
+                    "end": 325.55,
+                    "text": "caballería desciende a"
+                  },
+                  {
+                    "start": 325.56,
+                    "end": 326.18,
+                    "text": "vista de las"
+                  },
+                  {
+                    "start": 326.19,
+                    "end": 326.58,
+                    "text": "aguas:"
+                  },
+                  {
+                    "start": 326.86,
+                    "end": 327.67,
+                    "text": "la imagen serena"
+                  },
+                  {
+                    "start": 327.69,
+                    "end": 328.33,
+                    "text": "de los sentidos"
+                  },
+                  {
+                    "start": 328.35,
+                    "end": 329.37,
+                    "text": "apaciguados y del"
+                  },
+                  {
+                    "start": 329.38,
+                    "end": 330.37,
+                    "text": "riego espiritual que,"
+                  },
+                  {
+                    "start": 330.57,
+                    "end": 331.17,
+                    "text": "como en Santa"
+                  },
+                  {
+                    "start": 331.18,
+                    "end": 331.6,
+                    "text": "Teresa,"
+                  },
+                  {
+                    "start": 331.87,
+                    "end": 332.6,
+                    "text": "colma por fin"
+                  },
+                  {
+                    "start": 332.61,
+                    "end": 333.05,
+                    "text": "al alma."
+                  }
+                ]
+              }
             },
             {
               "kind": "mp4",

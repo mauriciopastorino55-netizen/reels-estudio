@@ -595,6 +595,101 @@
     }
     .critics-footer.show { opacity: 1; transform: translateY(0); }
 
+    /* Plantilla 8: Travesía (progreso de actos + estrofas) */
+    .act-rail {
+      display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px;
+      margin-bottom: 10px; max-width: 96%;
+    }
+    .act-chip {
+      font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 4px 9px; border-radius: 99px; background: var(--card-bg); border: 1px solid var(--border);
+      color: var(--ink-soft); transition: all 0.35s ease;
+    }
+    .act-chip.done { color: var(--teal); border-color: rgba(98, 184, 168, 0.38); }
+    .act-chip.current {
+      color: var(--gold); background: var(--gold-soft); border-color: rgba(230, 184, 92, 0.55);
+      box-shadow: 0 0 14px rgba(230, 184, 92, 0.18);
+    }
+    .stanza-badge {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 6px; opacity: 0.92;
+    }
+
+    /* Plantilla 9: Diálogo (turnos de voces Esposa / Criaturas / Esposo) */
+    .dialogue-stack {
+      width: 100%; max-width: 348px; display: flex; flex-direction: column; gap: 11px; margin: 4px 0 12px;
+    }
+    .dialogue-turn {
+      display: flex; align-items: center; gap: 12px; padding: 11px 13px; border-radius: 15px;
+      background: var(--card-bg); border: 1px solid var(--border); text-align: left;
+      opacity: 0; transform: translateY(14px) scale(0.97);
+      transition: opacity 0.5s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.4s ease, filter 0.4s ease;
+    }
+    .dialogue-turn.show { opacity: 1; transform: translateY(0) scale(1); }
+    .dialogue-turn.dimmed { opacity: 0.48; transform: scale(0.97); filter: saturate(0.55); }
+    .dialogue-turn.turn-gold { border-color: rgba(230, 184, 92, 0.42); }
+    .dialogue-turn.turn-teal { border-color: rgba(98, 184, 168, 0.42); }
+    .dialogue-turn.turn-crimson { border-color: rgba(224, 108, 117, 0.42); }
+    .dialogue-turn.turn-night { border-color: rgba(140, 175, 225, 0.38); }
+    .dialogue-thumb-wrap {
+      width: 68px; height: 68px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .dialogue-thumb { width: 60px; height: 60px; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.35)); }
+    .dialogue-body { min-width: 0; flex: 1; }
+    .voice-tag {
+      display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: 0.09em;
+      text-transform: uppercase; padding: 2px 8px; border-radius: 99px; margin-bottom: 5px;
+      background: rgba(255, 255, 255, 0.08); color: var(--gold);
+    }
+    .turn-teal .voice-tag { color: var(--teal); }
+    .turn-crimson .voice-tag { color: var(--crimson); }
+    .dialogue-text {
+      font-family: Georgia, "Times New Roman", serif; font-style: italic;
+      font-size: 14.5px; line-height: 1.35; color: var(--ink);
+    }
+    .dialogue-note { margin-top: 4px; font-size: 11.5px; color: var(--ink-soft); line-height: 1.28; }
+
+    /* Plantilla 10: Clave (lente analítico / bibliográfico) */
+    .critic-eyebrow {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: 99px;
+      background: rgba(98, 184, 168, 0.14); border: 1px solid rgba(98, 184, 168, 0.42);
+      color: var(--teal); font-size: 11.5px; font-weight: 750; letter-spacing: 0.05em;
+      text-transform: uppercase; margin-bottom: 10px;
+    }
+    .clave-head {
+      display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; max-width: 346px; margin-bottom: 12px;
+    }
+    .clave-medallion {
+      width: 96px; height: 96px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .clave-medallion .sprite-img { width: 84px; height: 84px; }
+    .clave-points {
+      width: 100%; max-width: 348px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px;
+    }
+    .clave-point {
+      padding: 10px 13px; border-radius: 12px; background: var(--card-bg); border: 1px solid var(--border);
+      border-left: 3px solid var(--teal); text-align: left;
+      opacity: 0; transform: translateX(-10px);
+      transition: opacity 0.48s ease, transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .clave-point.show { opacity: 1; transform: translateX(0); }
+    .clave-point strong {
+      display: block; font-size: 12px; font-weight: 750; letter-spacing: 0.04em;
+      text-transform: uppercase; color: var(--gold); margin-bottom: 2px;
+    }
+    .clave-point span { display: block; font-size: 13.5px; line-height: 1.32; color: var(--ink); }
+
+    /* Marcas de capítulos en la barra de progreso */
+    .scrub-ticks { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+    .scrub-tick {
+      position: absolute; top: -1px; bottom: -1px; width: 2px; border-radius: 2px;
+      background: rgba(12, 16, 24, 0.78); box-shadow: 0 0 0 1px rgba(230, 184, 92, 0.48);
+      transform: translateX(-50%);
+    }
+    html[data-theme="light"] .scrub-tick { background: rgba(245, 241, 232, 0.9); box-shadow: 0 0 0 1px rgba(181, 124, 28, 0.55); }
+
     .subtitle-zone {
       position: absolute; bottom: 46px; left: 14px; right: 14px;
       display: flex; justify-content: center; align-items: center; min-height: 54px;
@@ -732,6 +827,7 @@
       <div class="scrub-zone" id="scrubZone">
         <div class="scrub-tooltip" id="scrubTooltip">0:00</div>
         <div class="scrub-track" id="scrubTrack">
+          <div class="scrub-ticks" id="scrubTicks"></div>
           <div class="scrub-fill" id="scrubFill"><div class="scrub-thumb"></div></div>
         </div>
       </div>
@@ -1632,6 +1728,60 @@
           ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
         </section>`;
       }
+
+      if (sc.type === "travesia") {
+        const acts = sc.acts || [];
+        const actIdx = typeof sc.actIndex === "number" ? sc.actIndex : -1;
+        const railHtml = acts.length
+          ? `<div class="act-rail">${acts.map((a, i) => `<span class="act-chip${i < actIdx ? " done" : (i === actIdx ? " current" : "")}">${a}</span>`).join("")}</div>`
+          : "";
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          ${railHtml}
+          ${sc.stanzas ? `<div class="stanza-badge">${sc.stanzas}</div>` : ""}
+          <h1 class="scene-title" style="margin-bottom:12px;">${sc.title || ""}</h1>
+          <div class="sprite-medallion large medallion-${sc.aura || "gold"}" style="width:176px;height:176px;margin-bottom:12px;"><img class="sprite-img" draggable="false" style="width:158px;height:158px;" src="${img(sc.img)}" alt="" /></div>
+          ${sc.verse ? `<div class="verse-box" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : ""}
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "dialogo") {
+        const turnsHtml = (sc.turns || []).map(tr => `
+          <div class="dialogue-turn turn-${tr.aura || "gold"}" data-at="${tr.at ?? sc.start}" ${tr.dimAt ? `data-dim-at="${tr.dimAt}"` : ""}>
+            <div class="dialogue-thumb-wrap medallion-${tr.aura || "gold"}"><img class="dialogue-thumb" draggable="false" src="${img(tr.img)}" alt="" /></div>
+            <div class="dialogue-body">
+              <span class="voice-tag">${tr.voice || ""}</span>
+              <div class="dialogue-text">${tr.text || ""}</div>
+              ${tr.note ? `<div class="dialogue-note">${tr.note}</div>` : ""}
+            </div>
+          </div>`).join("");
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          ${sc.stanzas ? `<div class="stanza-badge">${sc.stanzas}</div>` : ""}
+          <h1 class="scene-title" style="margin-bottom:10px;">${sc.title || ""}</h1>
+          <div class="dialogue-stack">${turnsHtml}</div>
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "clave") {
+        const ptsHtml = (sc.points || []).map(pt => `
+          <div class="clave-point" data-at="${pt.at ?? sc.start}">
+            ${pt.label ? `<strong>${pt.label}</strong>` : ""}
+            <span>${pt.text || ""}</span>
+          </div>`).join("");
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          ${sc.critic ? `<div class="critic-eyebrow">${sc.critic}</div>` : ""}
+          <div class="clave-head">
+            ${sc.img ? `<div class="clave-medallion medallion-${sc.aura || "teal"}"><img class="sprite-img" draggable="false" src="${img(sc.img)}" alt="" /></div>` : ""}
+            <h1 class="scene-title" style="margin-bottom:0;text-align:left;font-size:21px;line-height:1.2;">${sc.title || ""}</h1>
+          </div>
+          <div class="clave-points">${ptsHtml}</div>
+          ${sc.verse ? `<div class="verse-box" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : ""}
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+        </section>`;
+      }
       return "";
     }
 
@@ -1665,6 +1815,7 @@
       revokeUrls(activeObjectUrls);
 
       if (activeVideoItem.kind === "mp4") {
+        renderScrubTicks([], 0);
         subtitleZone.classList.add("hidden");
         const src = activeVideoItem.source === "idb"
           ? (() => { const u = URL.createObjectURL(activeVideoItem.blob); activeObjectUrls.push(u); return u; })()
@@ -1680,6 +1831,7 @@
       } else {
         subtitleZone.classList.toggle("hidden", settings.subs === "off");
         const scenes = (activeVideoItem.reel && activeVideoItem.reel.scenes) || [];
+        renderScrubTicks(scenes, activeVideoItem.reel?.duration || activeVideoItem.duration || 0);
         reelViewport.innerHTML = scenes.map((sc, i) => buildSceneHTML(sc, i, activeVideoItem, activeObjectUrls, i === 0)).join("");
         audio.src = getAssetUrl(activeVideoItem, activeVideoItem.reel.audio, activeObjectUrls);
         activeMediaEl = audio;
@@ -1689,6 +1841,36 @@
         updateVisuals(0);
         if (autoplay) audio.play().catch(() => showStatus("▶ Tocá para reproducir"));
       }
+    }
+
+    function renderScrubTicks(scenes, dur) {
+      const box = document.getElementById("scrubTicks");
+      if (!box) return;
+      if (!dur || !scenes || !scenes.length) { box.innerHTML = ""; return; }
+      let lastChap = "";
+      const ticks = [];
+      for (const sc of scenes) {
+        const ch = sc.chapter || "";
+        if (ch && ch !== lastChap) {
+          lastChap = ch;
+          if (sc.start > 0.5 && sc.start < dur - 0.5) {
+            const pct = (sc.start / dur) * 100;
+            ticks.push(`<span class="scrub-tick" style="left:${pct.toFixed(2)}%;"></span>`);
+          }
+        }
+      }
+      box.innerHTML = ticks.join("");
+    }
+
+    function getChapterAt(t) {
+      if (!activeVideoItem || activeVideoItem.kind !== "reel") return "";
+      const scenes = (activeVideoItem.reel && activeVideoItem.reel.scenes) || [];
+      let ch = "";
+      for (const sc of scenes) {
+        if (t >= sc.start) { if (sc.chapter) ch = sc.chapter; }
+        else break;
+      }
+      return ch;
     }
 
     function renderPeekFor(targetIdx) {
@@ -1981,7 +2163,8 @@
       const dur = (activeMediaEl.duration && isFinite(activeMediaEl.duration)) ? activeMediaEl.duration : (activeVideoItem?.duration || 1);
       const targetT = pct * dur;
       scrubFill.style.width = `${pct * 100}%`;
-      scrubTooltip.textContent = `${fmt(targetT)} / ${fmt(dur)}`;
+      const chap = getChapterAt(targetT);
+      scrubTooltip.textContent = chap ? `${fmt(targetT)} · ${chap}` : `${fmt(targetT)} / ${fmt(dur)}`;
       activeMediaEl.currentTime = targetT;
       updateVisuals(targetT);
     }
