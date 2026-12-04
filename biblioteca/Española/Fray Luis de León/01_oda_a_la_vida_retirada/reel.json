@@ -1,0 +1,926 @@
+{
+  "id": "oda_a_la_vida_retirada",
+  "title": "Oda a la vida retirada",
+  "work": "Canción de la vida solitaria · Recorrido y claves",
+  "author": "Fray Luis de León",
+  "folder": "Española",
+  "critics": "Celina Sabor de Cortázar · Alcina · Clase 9",
+  "duration": 146.49,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Forma y tesis · Beatus ille cristiano",
+      "start": 0.0,
+      "end": 35.41,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Oda a la vida retirada",
+      "badgeSub": "Liras (aBabB) · Beatus ille ascético y cristiano",
+      "badgeAt": 1.5
+    },
+    {
+      "type": "duelo",
+      "chapter": "Paso 1 · Huir del mundanal ruido",
+      "start": 35.41,
+      "end": 54.94,
+      "title": "Del <span>ruido</span> a la senda escondida",
+      "left": {
+        "img": "assets/mundanal_ruido.png",
+        "aura": "crimson",
+        "title": "«Mundanal ruido»",
+        "sub": "Poder, oro, fama y angustia",
+        "at": 35.91,
+        "dimAt": 40.02
+      },
+      "right": {
+        "img": "assets/huerto_fuente.png",
+        "aura": "teal",
+        "title": "«Escondida senda»",
+        "sub": "El retiro de los pocos sabios",
+        "at": 40.02
+      },
+      "arrow": {
+        "label": "Retiro",
+        "at": 39.72
+      },
+      "pill": {
+        "text": "Tópico de vivir ocultamente · Lejos de bienes inestables",
+        "at": 48.57
+      }
+    },
+    {
+      "type": "foco",
+      "chapter": "Paso 2 · Estoicismo de Séneca",
+      "start": 54.94,
+      "end": 77.93,
+      "title": "<span>Vivir quiero</span> conmigo",
+      "img": "assets/barco_tormenta.png",
+      "aura": "night",
+      "caption": {
+        "text": "Huir de la ciudad no basta sin calma interior",
+        "at": 65.38
+      },
+      "pill": {
+        "text": "Estoicismo de Séneca · Dominio de las pasiones",
+        "at": 69.52
+      },
+      "arrowAt": 66.73,
+      "verse": {
+        "text": "«Vivir quiero conmigo; / gozar quiero del bien que debo al cielo, / a solas, sin testigo, / libre de amor, de celo, / de odio, de esperanzas, de recelo.»",
+        "work": "Oda a la vida retirada · Autarquía estoica",
+        "at": 67.03
+      }
+    },
+    {
+      "type": "contraste",
+      "chapter": "Paso 3 · Huerto vs. mar tempestuoso",
+      "start": 77.93,
+      "end": 100.82,
+      "title": "El <span>huerto</span> simbólico",
+      "verse": {
+        "text": "«Del monte en la ladera, / por mi mano plantado, tengo un huerto… / con un manso ruido, / que del oro y del cetro pone olvido.»",
+        "work": "Locus amoenus simbólico · Trabajo interior",
+        "at": 84.86
+      },
+      "left": {
+        "img": "assets/huerto_fuente.png",
+        "aura": "gold",
+        "title": "Huerto y mesa humilde",
+        "sub": "Trabajo interior y paz del alma",
+        "at": 89.92
+      },
+      "right": {
+        "img": "assets/barco_tormenta.png",
+        "aura": "crimson",
+        "title": "«Mar tempestuoso»",
+        "sub": "Naufragio de los ambiciosos",
+        "at": 95.61
+      },
+      "arrow": {
+        "label": "Frente a",
+        "at": 95.31
+      },
+      "pill": {
+        "text": "Celina Sabor de Cortázar · Huerto = alma cultivada",
+        "at": 90.92
+      }
+    },
+    {
+      "type": "escalera",
+      "chapter": "Paso 4 · Progresión sonora hacia Dios",
+      "start": 100.82,
+      "end": 123.94,
+      "title": "Del <span>ruido</span> a la música divina",
+      "steps": [
+        {
+          "img": "assets/mundanal_ruido.png",
+          "name": "«Mundanal ruido»",
+          "sub": "Ambición, fama y agitación urbana",
+          "at": 104.36
+        },
+        {
+          "img": "assets/huerto_fuente.png",
+          "name": "«Manso ruido»",
+          "sub": "Brisa del huerto y calma del alma",
+          "at": 106.5
+        },
+        {
+          "img": "assets/plectro_armonia.png",
+          "name": "«Son dulce, acordado»",
+          "sub": "Dios músico · Armonía neoplatónica y cristiana",
+          "at": 112.44
+        }
+      ],
+      "highlightAt": 118.97
+    },
+    {
+      "type": "clave",
+      "chapter": "Cierre · Relaciones en Fray Luis",
+      "start": 123.94,
+      "end": 146.49,
+      "critic": "Cátedra · Clase 9",
+      "img": "assets/plectro_armonia.png",
+      "aura": "teal",
+      "title": "Puente con las <span>otras odas</span>",
+      "points": [
+        {
+          "label": "Se une a Noche serena",
+          "text": "Ambas buscan elevar el alma hacia la armonía de Dios (el huerto aquí; el cielo estrellado allí).",
+          "at": 131.71
+        },
+        {
+          "label": "Contracara de Tajo y Magdalena",
+          "text": "Muestran la ruina colectiva (Rodrigo) o personal (Elisa) por dejarse dominar por las pasiones.",
+          "at": 139.3
+        }
+      ],
+      "pill": {
+        "text": "Eje luisiano: contemplación ascética y paz en Dios",
+        "at": 141.49
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.1,
+      "end": 0.6,
+      "text": "Oda a la"
+    },
+    {
+      "start": 0.61,
+      "end": 1.4,
+      "text": "vida retirada,"
+    },
+    {
+      "start": 1.66,
+      "end": 2.27,
+      "text": "o Canción de"
+    },
+    {
+      "start": 2.29,
+      "end": 3.21,
+      "text": "la vida solitaria,"
+    },
+    {
+      "start": 3.52,
+      "end": 4.2,
+      "text": "de Fray Luis"
+    },
+    {
+      "start": 4.21,
+      "end": 4.68,
+      "text": "de León."
+    },
+    {
+      "start": 5.52,
+      "end": 6.23,
+      "text": "Está escrita en"
+    },
+    {
+      "start": 6.24,
+      "end": 7.31,
+      "text": "liras, la estrofa"
+    },
+    {
+      "start": 7.32,
+      "end": 8.09,
+      "text": "de cinco versos"
+    },
+    {
+      "start": 8.1,
+      "end": 9.62,
+      "text": "heptasílabos y endecasílabos"
+    },
+    {
+      "start": 9.63,
+      "end": 10.65,
+      "text": "con rima consonante"
+    },
+    {
+      "start": 10.66,
+      "end": 11.66,
+      "text": "que Garcilaso trajo"
+    },
+    {
+      "start": 11.67,
+      "end": 12.14,
+      "text": "de Italia,"
+    },
+    {
+      "start": 12.42,
+      "end": 13.68,
+      "text": "combinada con hipérbatos"
+    },
+    {
+      "start": 13.69,
+      "end": 14.64,
+      "text": "y encabalgamientos de"
+    },
+    {
+      "start": 14.65,
+      "end": 15.32,
+      "text": "raíz latina,"
+    },
+    {
+      "start": 15.6,
+      "end": 16.23,
+      "text": "igual que en"
+    },
+    {
+      "start": 16.24,
+      "end": 16.91,
+      "text": "Noche serena,"
+    },
+    {
+      "start": 17.18,
+      "end": 18.28,
+      "text": "Profecía del Tajo"
+    },
+    {
+      "start": 18.29,
+      "end": 18.57,
+      "text": "y De la"
+    },
+    {
+      "start": 18.58,
+      "end": 20.64,
+      "text": "Magdalena. Aquí Fray"
+    },
+    {
+      "start": 20.65,
+      "end": 21.41,
+      "text": "Luis retoma el"
+    },
+    {
+      "start": 21.42,
+      "end": 22.4,
+      "text": "tópico clásico del"
+    },
+    {
+      "start": 22.42,
+      "end": 23.12,
+      "text": "beatus ille de"
+    },
+    {
+      "start": 23.14,
+      "end": 24.31,
+      "text": "Horacio, el elogio"
+    },
+    {
+      "start": 24.33,
+      "end": 24.77,
+      "text": "de la vida"
+    },
+    {
+      "start": 24.78,
+      "end": 25.34,
+      "text": "en el campo,"
+    },
+    {
+      "start": 25.58,
+      "end": 26.68,
+      "text": "pero, como explica"
+    },
+    {
+      "start": 26.69,
+      "end": 27.5,
+      "text": "Celina Sabor de"
+    },
+    {
+      "start": 27.51,
+      "end": 28.64,
+      "text": "Cortázar, le da"
+    },
+    {
+      "start": 28.65,
+      "end": 29.72,
+      "text": "un sentido ascético"
+    },
+    {
+      "start": 29.74,
+      "end": 30.35,
+      "text": "y cristiano:"
+    },
+    {
+      "start": 30.6,
+      "end": 31.6,
+      "text": "retirarse del mundo"
+    },
+    {
+      "start": 31.61,
+      "end": 32.45,
+      "text": "busca alcanzar la"
+    },
+    {
+      "start": 32.46,
+      "end": 33.28,
+      "text": "paz interior para"
+    },
+    {
+      "start": 33.29,
+      "end": 33.98,
+      "text": "unir el alma"
+    },
+    {
+      "start": 33.99,
+      "end": 34.57,
+      "text": "con Dios."
+    },
+    {
+      "start": 35.41,
+      "end": 36.24,
+      "text": "¿Cómo arranca el"
+    },
+    {
+      "start": 36.25,
+      "end": 38.11,
+      "text": "poema? Elogiando a"
+    },
+    {
+      "start": 38.12,
+      "end": 38.71,
+      "text": "quien huye del"
+    },
+    {
+      "start": 38.73,
+      "end": 39.65,
+      "text": "mundanal ruido y"
+    },
+    {
+      "start": 39.66,
+      "end": 40.52,
+      "text": "sigue la escondida"
+    },
+    {
+      "start": 40.53,
+      "end": 41.14,
+      "text": "senda de los"
+    },
+    {
+      "start": 41.15,
+      "end": 41.92,
+      "text": "pocos sabios:"
+    },
+    {
+      "start": 42.18,
+      "end": 43.12,
+      "text": "el tópico clásico"
+    },
+    {
+      "start": 43.14,
+      "end": 44.19,
+      "text": "de vivir ocultamente,"
+    },
+    {
+      "start": 44.5,
+      "end": 45.28,
+      "text": "lejos del poder,"
+    },
+    {
+      "start": 45.61,
+      "end": 46.27,
+      "text": "los palacios de"
+    },
+    {
+      "start": 46.29,
+      "end": 46.87,
+      "text": "oro y la"
+    },
+    {
+      "start": 46.89,
+      "end": 47.73,
+      "text": "fama engañosa."
+    },
+    {
+      "start": 48.57,
+      "end": 49.06,
+      "text": "Porque atar la"
+    },
+    {
+      "start": 49.07,
+      "end": 49.99,
+      "text": "felicidad a bienes"
+    },
+    {
+      "start": 50.0,
+      "end": 50.72,
+      "text": "inestables y a"
+    },
+    {
+      "start": 50.73,
+      "end": 51.55,
+      "text": "la opinión ajena"
+    },
+    {
+      "start": 51.56,
+      "end": 52.33,
+      "text": "solo llena a"
+    },
+    {
+      "start": 52.34,
+      "end": 52.97,
+      "text": "la persona de"
+    },
+    {
+      "start": 52.98,
+      "end": 54.1,
+      "text": "ansiedad y desgaste."
+    },
+    {
+      "start": 54.94,
+      "end": 56.09,
+      "text": "Pero escapar físicamente"
+    },
+    {
+      "start": 56.11,
+      "end": 56.68,
+      "text": "de la ciudad"
+    },
+    {
+      "start": 56.69,
+      "end": 57.43,
+      "text": "no alcanza si"
+    },
+    {
+      "start": 57.44,
+      "end": 58.5,
+      "text": "uno sigue agitado"
+    },
+    {
+      "start": 58.51,
+      "end": 59.07,
+      "text": "por dentro."
+    },
+    {
+      "start": 59.92,
+      "end": 60.52,
+      "text": "Como un barco"
+    },
+    {
+      "start": 60.53,
+      "end": 61.27,
+      "text": "casi roto que"
+    },
+    {
+      "start": 61.29,
+      "end": 61.94,
+      "text": "huye del mar"
+    },
+    {
+      "start": 61.95,
+      "end": 63.37,
+      "text": "tempestuoso, el poeta"
+    },
+    {
+      "start": 63.38,
+      "end": 64.28,
+      "text": "pide despertar con"
+    },
+    {
+      "start": 64.29,
+      "end": 64.96,
+      "text": "los pájaros y"
+    },
+    {
+      "start": 64.98,
+      "end": 65.78,
+      "text": "suma la doctrina"
+    },
+    {
+      "start": 65.79,
+      "end": 66.71,
+      "text": "estoica de Séneca:"
+    },
+    {
+      "start": 67.03,
+      "end": 68.0,
+      "text": "Vivir quiero conmigo,"
+    },
+    {
+      "start": 68.32,
+      "end": 69.01,
+      "text": "bastarse a sí"
+    },
+    {
+      "start": 69.03,
+      "end": 69.9,
+      "text": "mismo y limpiar"
+    },
+    {
+      "start": 69.92,
+      "end": 70.36,
+      "text": "el alma de"
+    },
+    {
+      "start": 70.37,
+      "end": 71.53,
+      "text": "pasiones, como el"
+    },
+    {
+      "start": 71.54,
+      "end": 72.74,
+      "text": "amor, los celos,"
+    },
+    {
+      "start": 72.97,
+      "end": 73.43,
+      "text": "el odio,"
+    },
+    {
+      "start": 73.75,
+      "end": 74.57,
+      "text": "las esperanzas y"
+    },
+    {
+      "start": 74.58,
+      "end": 75.0,
+      "text": "el miedo,"
+    },
+    {
+      "start": 75.31,
+      "end": 75.93,
+      "text": "para que nada"
+    },
+    {
+      "start": 75.94,
+      "end": 77.09,
+      "text": "externo lo perturbe."
+    },
+    {
+      "start": 77.93,
+      "end": 78.62,
+      "text": "Una vez libre"
+    },
+    {
+      "start": 78.63,
+      "end": 79.63,
+      "text": "de esas pasiones,"
+    },
+    {
+      "start": 79.93,
+      "end": 80.93,
+      "text": "aparece el tópico"
+    },
+    {
+      "start": 80.94,
+      "end": 82.12,
+      "text": "del locus amoenus:"
+    },
+    {
+      "start": 82.34,
+      "end": 82.82,
+      "text": "el monte,"
+    },
+    {
+      "start": 83.11,
+      "end": 83.7,
+      "text": "la fuente pura"
+    },
+    {
+      "start": 83.71,
+      "end": 84.63,
+      "text": "que baja apresurada"
+    },
+    {
+      "start": 84.64,
+      "end": 85.11,
+      "text": "y el huerto"
+    },
+    {
+      "start": 85.12,
+      "end": 85.54,
+      "text": "en flor que"
+    },
+    {
+      "start": 85.55,
+      "end": 86.37,
+      "text": "Fray Luis dice"
+    },
+    {
+      "start": 86.38,
+      "end": 87.26,
+      "text": "haber plantado con"
+    },
+    {
+      "start": 87.27,
+      "end": 88.11,
+      "text": "su propia mano."
+    },
+    {
+      "start": 88.95,
+      "end": 89.81,
+      "text": "Ese huerto tiene"
+    },
+    {
+      "start": 89.82,
+      "end": 90.77,
+      "text": "un valor simbólico:"
+    },
+    {
+      "start": 91.07,
+      "end": 91.92,
+      "text": "representa el trabajo"
+    },
+    {
+      "start": 91.94,
+      "end": 92.82,
+      "text": "interior hecho sobre"
+    },
+    {
+      "start": 92.84,
+      "end": 93.45,
+      "text": "uno mismo,"
+    },
+    {
+      "start": 93.74,
+      "end": 94.3,
+      "text": "con una mesa"
+    },
+    {
+      "start": 94.31,
+      "end": 95.02,
+      "text": "humilde pero en"
+    },
+    {
+      "start": 95.04,
+      "end": 95.95,
+      "text": "paz, frente al"
+    },
+    {
+      "start": 95.96,
+      "end": 97.0,
+      "text": "mar tempestuoso donde"
+    },
+    {
+      "start": 97.01,
+      "end": 98.12,
+      "text": "naufragan gritando los"
+    },
+    {
+      "start": 98.14,
+      "end": 99.31,
+      "text": "ambiciosos que persiguen"
+    },
+    {
+      "start": 99.33,
+      "end": 101.31,
+      "text": "riquezas. Fijate en"
+    },
+    {
+      "start": 101.32,
+      "end": 102.31,
+      "text": "la progresión sonora"
+    },
+    {
+      "start": 102.32,
+      "end": 103.2,
+      "text": "que vertebra toda"
+    },
+    {
+      "start": 103.21,
+      "end": 103.61,
+      "text": "la oda:"
+    },
+    {
+      "start": 103.89,
+      "end": 104.84,
+      "text": "parte del mundanal"
+    },
+    {
+      "start": 104.86,
+      "end": 105.34,
+      "text": "ruido de la"
+    },
+    {
+      "start": 105.35,
+      "end": 106.49,
+      "text": "ciudad, pasa al"
+    },
+    {
+      "start": 106.5,
+      "end": 107.27,
+      "text": "manso ruido del"
+    },
+    {
+      "start": 107.28,
+      "end": 107.99,
+      "text": "viento entre los"
+    },
+    {
+      "start": 108.0,
+      "end": 108.85,
+      "text": "árboles del huerto,"
+    },
+    {
+      "start": 109.12,
+      "end": 109.89,
+      "text": "y culmina cuando"
+    },
+    {
+      "start": 109.9,
+      "end": 110.38,
+      "text": "el poeta,"
+    },
+    {
+      "start": 110.66,
+      "end": 111.24,
+      "text": "tendido a la"
+    },
+    {
+      "start": 111.25,
+      "end": 112.43,
+      "text": "sombra, escucha el"
+    },
+    {
+      "start": 112.44,
+      "end": 113.03,
+      "text": "son dulce,"
+    },
+    {
+      "start": 113.32,
+      "end": 114.72,
+      "text": "acordado, del plectro"
+    },
+    {
+      "start": 114.74,
+      "end": 115.91,
+      "text": "sabiamente meneado."
+    },
+    {
+      "start": 116.74,
+      "end": 117.46,
+      "text": "En esa imagen"
+    },
+    {
+      "start": 117.48,
+      "end": 118.68,
+      "text": "neoplatónica y cristiana,"
+    },
+    {
+      "start": 118.97,
+      "end": 119.8,
+      "text": "Dios aparece como"
+    },
+    {
+      "start": 119.81,
+      "end": 120.53,
+      "text": "un músico que"
+    },
+    {
+      "start": 120.54,
+      "end": 121.74,
+      "text": "gobierna con sabiduría"
+    },
+    {
+      "start": 121.75,
+      "end": 122.52,
+      "text": "la armonía del"
+    },
+    {
+      "start": 122.54,
+      "end": 124.44,
+      "text": "universo. Para cerrar"
+    },
+    {
+      "start": 124.45,
+      "end": 125.19,
+      "text": "en el examen,"
+    },
+    {
+      "start": 125.49,
+      "end": 126.8,
+      "text": "conectala directamente con"
+    },
+    {
+      "start": 126.81,
+      "end": 127.75,
+      "text": "los otros poemas"
+    },
+    {
+      "start": 127.76,
+      "end": 128.59,
+      "text": "de Fray Luis."
+    },
+    {
+      "start": 129.44,
+      "end": 130.16,
+      "text": "La búsqueda de"
+    },
+    {
+      "start": 130.17,
+      "end": 130.97,
+      "text": "esa armonía con"
+    },
+    {
+      "start": 130.99,
+      "end": 131.63,
+      "text": "Dios la une"
+    },
+    {
+      "start": 131.65,
+      "end": 132.36,
+      "text": "a Noche serena,"
+    },
+    {
+      "start": 132.6,
+      "end": 133.19,
+      "text": "donde el alma"
+    },
+    {
+      "start": 133.2,
+      "end": 134.25,
+      "text": "se eleva contemplando"
+    },
+    {
+      "start": 134.27,
+      "end": 134.81,
+      "text": "el orden del"
+    },
+    {
+      "start": 134.82,
+      "end": 135.88,
+      "text": "cielo estrellado frente"
+    },
+    {
+      "start": 135.89,
+      "end": 136.44,
+      "text": "a la bajeza"
+    },
+    {
+      "start": 136.45,
+      "end": 137.07,
+      "text": "de la tierra."
+    },
+    {
+      "start": 137.91,
+      "end": 138.68,
+      "text": "Y funciona como"
+    },
+    {
+      "start": 138.69,
+      "end": 139.76,
+      "text": "contracara de Profecía"
+    },
+    {
+      "start": 139.77,
+      "end": 140.4,
+      "text": "del Tajo y"
+    },
+    {
+      "start": 140.41,
+      "end": 141.13,
+      "text": "De la Magdalena,"
+    },
+    {
+      "start": 141.31,
+      "end": 141.88,
+      "text": "que muestran la"
+    },
+    {
+      "start": 141.89,
+      "end": 142.75,
+      "text": "ruina colectiva o"
+    },
+    {
+      "start": 142.76,
+      "end": 143.74,
+      "text": "personal que sufren"
+    },
+    {
+      "start": 143.75,
+      "end": 144.41,
+      "text": "quienes se dejan"
+    },
+    {
+      "start": 144.42,
+      "end": 145.24,
+      "text": "arrastrar por las"
+    },
+    {
+      "start": 145.25,
+      "end": 145.89,
+      "text": "pasiones."
+    }
+  ]
+}
