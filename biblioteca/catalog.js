@@ -7,6 +7,3490 @@ window.REELS_CATALOG = {
       "path": "Española",
       "folders": [
         {
+          "name": "Alfonso X - Exposición Oral",
+          "path": "Española/Alfonso X - Exposición Oral",
+          "folders": [],
+          "videos": [
+            {
+              "kind": "reel",
+              "id": "alfonso_expo_01_introduccion",
+              "title": "01 · Introducción: Mapa de la exposición",
+              "subtitle": "Exposición Oral · Alfonso X",
+              "duration": 63.552,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/01_introduccion/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/01_introduccion/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_expo_01_introduccion",
+                "title": "01 · Introducción: Mapa de la exposición",
+                "work": "Exposición Oral · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Alvar · Montoya · Snow",
+                "duration": 63.552,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.603,
+                    "text": "El tema que"
+                  },
+                  {
+                    "start": 0.615,
+                    "end": 1.456,
+                    "text": "voy a desarrollar"
+                  },
+                  {
+                    "start": 1.468,
+                    "end": 2.094,
+                    "text": "son los géneros"
+                  },
+                  {
+                    "start": 2.105,
+                    "end": 2.802,
+                    "text": "seculares de la"
+                  },
+                  {
+                    "start": 2.814,
+                    "end": 3.211,
+                    "text": "lírica"
+                  },
+                  {
+                    "start": 3.223,
+                    "end": 4.401,
+                    "text": "galaicoportuguesa y la"
+                  },
+                  {
+                    "start": 4.413,
+                    "end": 5.639,
+                    "text": "transmutación alfonsí"
+                  },
+                  {
+                    "start": 5.651,
+                    "end": 6.204,
+                    "text": "a lo divino"
+                  },
+                  {
+                    "start": 6.216,
+                    "end": 6.889,
+                    "text": "en las Cantigas"
+                  },
+                  {
+                    "start": 6.901,
+                    "end": 7.707,
+                    "text": "de Santa María."
+                  },
+                  {
+                    "start": 8.546,
+                    "end": 9.122,
+                    "text": "La idea es"
+                  },
+                  {
+                    "start": 9.135,
+                    "end": 9.807,
+                    "text": "seguir cómo un"
+                  },
+                  {
+                    "start": 9.82,
+                    "end": 10.745,
+                    "text": "sistema poético"
+                  },
+                  {
+                    "start": 10.757,
+                    "end": 11.358,
+                    "text": "cortesano,"
+                  },
+                  {
+                    "start": 11.671,
+                    "end": 12.247,
+                    "text": "que nació para"
+                  },
+                  {
+                    "start": 12.26,
+                    "end": 12.932,
+                    "text": "cantar el amor"
+                  },
+                  {
+                    "start": 12.945,
+                    "end": 13.69,
+                    "text": "mundano y la"
+                  },
+                  {
+                    "start": 13.702,
+                    "end": 14.146,
+                    "text": "vida de la"
+                  },
+                  {
+                    "start": 14.159,
+                    "end": 14.496,
+                    "text": "corte,"
+                  },
+                  {
+                    "start": 14.651,
+                    "end": 15.661,
+                    "text": "termina transformado"
+                  },
+                  {
+                    "start": 15.673,
+                    "end": 16.394,
+                    "text": "desde adentro en"
+                  },
+                  {
+                    "start": 16.406,
+                    "end": 17.2,
+                    "text": "el gran proyecto"
+                  },
+                  {
+                    "start": 17.212,
+                    "end": 18.221,
+                    "text": "mariano de Alfonso"
+                  },
+                  {
+                    "start": 18.233,
+                    "end": 19.195,
+                    "text": "décimo el Sabio."
+                  },
+                  {
+                    "start": 20.786,
+                    "end": 21.471,
+                    "text": "Para organizar la"
+                  },
+                  {
+                    "start": 21.483,
+                    "end": 22.445,
+                    "text": "exposición voy a"
+                  },
+                  {
+                    "start": 22.457,
+                    "end": 23.226,
+                    "text": "recorrer tres"
+                  },
+                  {
+                    "start": 23.238,
+                    "end": 23.875,
+                    "text": "momentos."
+                  },
+                  {
+                    "start": 24.714,
+                    "end": 25.435,
+                    "text": "En primer lugar,"
+                  },
+                  {
+                    "start": 25.772,
+                    "end": 26.373,
+                    "text": "el sistema de"
+                  },
+                  {
+                    "start": 26.385,
+                    "end": 27.371,
+                    "text": "la lírica secular"
+                  },
+                  {
+                    "start": 27.383,
+                    "end": 28.333,
+                    "text": "galaicoportuguesa:"
+                  },
+                  {
+                    "start": 28.669,
+                    "end": 29.21,
+                    "text": "su reparto"
+                  },
+                  {
+                    "start": 29.222,
+                    "end": 29.895,
+                    "text": "lingüístico,"
+                  },
+                  {
+                    "start": 30.171,
+                    "end": 31.193,
+                    "text": "su raíz occitana,"
+                  },
+                  {
+                    "start": 31.469,
+                    "end": 32.599,
+                    "text": "los oficios cortesanos"
+                  },
+                  {
+                    "start": 32.611,
+                    "end": 33.103,
+                    "text": "que el propio"
+                  },
+                  {
+                    "start": 33.116,
+                    "end": 34.281,
+                    "text": "Alfonso décimo ayudó"
+                  },
+                  {
+                    "start": 34.294,
+                    "end": 34.811,
+                    "text": "a definir y"
+                  },
+                  {
+                    "start": 34.823,
+                    "end": 35.724,
+                    "text": "la organización de"
+                  },
+                  {
+                    "start": 35.736,
+                    "end": 36.566,
+                    "text": "los tres géneros"
+                  },
+                  {
+                    "start": 36.577,
+                    "end": 37.25,
+                    "text": "seculares."
+                  },
+                  {
+                    "start": 38.092,
+                    "end": 38.861,
+                    "text": "En segundo lugar,"
+                  },
+                  {
+                    "start": 39.198,
+                    "end": 39.594,
+                    "text": "el lugar de"
+                  },
+                  {
+                    "start": 39.606,
+                    "end": 40.628,
+                    "text": "Alfonso décimo como"
+                  },
+                  {
+                    "start": 40.64,
+                    "end": 41.553,
+                    "text": "poeta secular y"
+                  },
+                  {
+                    "start": 41.565,
+                    "end": 42.226,
+                    "text": "las reglas del"
+                  },
+                  {
+                    "start": 42.238,
+                    "end": 43.019,
+                    "text": "código del amor"
+                  },
+                  {
+                    "start": 43.032,
+                    "end": 44.066,
+                    "text": "cortés que estructuran"
+                  },
+                  {
+                    "start": 44.077,
+                    "end": 44.714,
+                    "text": "la cantiga de"
+                  },
+                  {
+                    "start": 44.726,
+                    "end": 45.075,
+                    "text": "amor."
+                  },
+                  {
+                    "start": 45.904,
+                    "end": 46.661,
+                    "text": "En tercer lugar,"
+                  },
+                  {
+                    "start": 46.986,
+                    "end": 47.851,
+                    "text": "la transmutación a"
+                  },
+                  {
+                    "start": 47.863,
+                    "end": 48.404,
+                    "text": "lo divino en"
+                  },
+                  {
+                    "start": 48.416,
+                    "end": 49.125,
+                    "text": "las Cantigas de"
+                  },
+                  {
+                    "start": 49.138,
+                    "end": 49.726,
+                    "text": "Santa María,"
+                  },
+                  {
+                    "start": 49.979,
+                    "end": 50.507,
+                    "text": "donde el rey"
+                  },
+                  {
+                    "start": 50.52,
+                    "end": 51.554,
+                    "text": "invierte ese código"
+                  },
+                  {
+                    "start": 51.565,
+                    "end": 52.37,
+                    "text": "trovadoresco para"
+                  },
+                  {
+                    "start": 52.383,
+                    "end": 53.176,
+                    "text": "dirigirse a la"
+                  },
+                  {
+                    "start": 53.188,
+                    "end": 54.018,
+                    "text": "Virgen María."
+                  },
+                  {
+                    "start": 55.562,
+                    "end": 56.704,
+                    "text": "Este recorrido permite"
+                  },
+                  {
+                    "start": 56.716,
+                    "end": 57.16,
+                    "text": "ver que las"
+                  },
+                  {
+                    "start": 57.173,
+                    "end": 58.002,
+                    "text": "Cantigas de Santa"
+                  },
+                  {
+                    "start": 58.014,
+                    "end": 59.047,
+                    "text": "María nacen dentro"
+                  },
+                  {
+                    "start": 59.06,
+                    "end": 59.925,
+                    "text": "de una maquinaria"
+                  },
+                  {
+                    "start": 59.937,
+                    "end": 60.995,
+                    "text": "poética previa y"
+                  },
+                  {
+                    "start": 61.007,
+                    "end": 61.848,
+                    "text": "la reorientan por"
+                  },
+                  {
+                    "start": 61.86,
+                    "end": 62.341,
+                    "text": "completo."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Presentación del tema",
+                    "start": 0.0,
+                    "end": 20.688,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Alfonso X · Exposición Oral",
+                    "badgeSub": "Géneros seculares y transmutación «a lo divino»",
+                    "badgeAt": 1.66
+                  },
+                  {
+                    "type": "escalera",
+                    "chapter": "Los tres bloques",
+                    "start": 20.688,
+                    "end": 55.464,
+                    "title": "Recorrido en <span>tres bloques</span>",
+                    "steps": [
+                      {
+                        "img": "assets/lira_secular.png",
+                        "name": "Bloque 1 · Sistema secular",
+                        "sub": "Lengua, Occitania, oficios y tres géneros",
+                        "at": 24.17
+                      },
+                      {
+                        "img": "assets/corona_corazon.png",
+                        "name": "Bloque 2 · Alfonso y amor cortés",
+                        "sub": "Poeta secular y código de la cantiga d'amor",
+                        "at": 36.34
+                      },
+                      {
+                        "img": "assets/virgen_dorada.png",
+                        "name": "Bloque 3 · Transmutación a lo divino",
+                        "sub": "Inversión del código hacia la Virgen María",
+                        "at": 45.73,
+                        "highlightAt": 50.25
+                      }
+                    ],
+                    "footer": {
+                      "text": "Un mismo sistema poético reorientado desde adentro",
+                      "at": 51.99
+                    }
+                  },
+                  {
+                    "type": "metamorfosis",
+                    "chapter": "Tesis central",
+                    "start": 55.464,
+                    "end": 63.552,
+                    "title": "Reorientar la <span>maquinaria</span>",
+                    "from": {
+                      "img": "assets/lira_secular.png",
+                      "aura": "crimson",
+                      "title": "Lírica cortesana",
+                      "sub": "Maquinaria poética previa",
+                      "at": 56.11
+                    },
+                    "to": {
+                      "img": "assets/codice_cantigas.png",
+                      "aura": "gold",
+                      "title": "Cantigas de Santa María",
+                      "sub": "Proyecto mariano de Alfonso X"
+                    },
+                    "morphAt": 59.67,
+                    "bridgeLabel": "Transmutación «a lo divino»",
+                    "pill": {
+                      "text": "Nacen dentro del sistema previo y lo transforman",
+                      "at": 61.29
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_expo_02_terminologia_y_lenguas",
+              "title": "02 · Terminología y reparto de lenguas",
+              "subtitle": "Bloque 1 · Sistema secular",
+              "duration": 82.392,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/02_terminologia_y_lenguas/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/02_terminologia_y_lenguas/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_expo_02_terminologia_y_lenguas",
+                "title": "02 · Terminología y reparto de lenguas",
+                "work": "Bloque 1 · Sistema secular",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Montoya Martínez",
+                "duration": 82.392,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.627,
+                    "text": "Para entrar en"
+                  },
+                  {
+                    "start": 0.639,
+                    "end": 1.721,
+                    "text": "este universo conviene"
+                  },
+                  {
+                    "start": 1.733,
+                    "end": 2.61,
+                    "text": "hacer primero dos"
+                  },
+                  {
+                    "start": 2.622,
+                    "end": 3.283,
+                    "text": "precisiones de"
+                  },
+                  {
+                    "start": 3.295,
+                    "end": 4.004,
+                    "text": "vocabulario."
+                  },
+                  {
+                    "start": 4.844,
+                    "end": 5.3,
+                    "text": "En la Edad"
+                  },
+                  {
+                    "start": 5.312,
+                    "end": 5.624,
+                    "text": "Media,"
+                  },
+                  {
+                    "start": 5.974,
+                    "end": 6.779,
+                    "text": "hablar de poesía"
+                  },
+                  {
+                    "start": 6.791,
+                    "end": 7.428,
+                    "text": "lírica o de"
+                  },
+                  {
+                    "start": 7.44,
+                    "end": 8.257,
+                    "text": "poeta remite a"
+                  },
+                  {
+                    "start": 8.269,
+                    "end": 9.519,
+                    "text": "categorías modernas o"
+                  },
+                  {
+                    "start": 9.531,
+                    "end": 10.589,
+                    "text": "tardomedievales."
+                  },
+                  {
+                    "start": 12.098,
+                    "end": 12.65,
+                    "text": "En el ámbito"
+                  },
+                  {
+                    "start": 12.663,
+                    "end": 13.817,
+                    "text": "cortesano peninsular"
+                  },
+                  {
+                    "start": 13.829,
+                    "end": 14.611,
+                    "text": "del siglo trece,"
+                  },
+                  {
+                    "start": 14.887,
+                    "end": 15.896,
+                    "text": "la composición cantada"
+                  },
+                  {
+                    "start": 15.908,
+                    "end": 16.69,
+                    "text": "que unía letra"
+                  },
+                  {
+                    "start": 16.701,
+                    "end": 17.326,
+                    "text": "y música se"
+                  },
+                  {
+                    "start": 17.338,
+                    "end": 18.36,
+                    "text": "llamaba directamente"
+                  },
+                  {
+                    "start": 18.372,
+                    "end": 18.817,
+                    "text": "cantiga,"
+                  },
+                  {
+                    "start": 18.985,
+                    "end": 19.31,
+                    "text": "y quien la"
+                  },
+                  {
+                    "start": 19.322,
+                    "end": 20.283,
+                    "text": "componía era el"
+                  },
+                  {
+                    "start": 20.295,
+                    "end": 20.824,
+                    "text": "trobador."
+                  },
+                  {
+                    "start": 21.651,
+                    "end": 22.444,
+                    "text": "Del mismo modo,"
+                  },
+                  {
+                    "start": 22.625,
+                    "end": 23.322,
+                    "text": "para referirse a"
+                  },
+                  {
+                    "start": 23.334,
+                    "end": 24.115,
+                    "text": "las composiciones"
+                  },
+                  {
+                    "start": 24.127,
+                    "end": 24.932,
+                    "text": "ajenas al ámbito"
+                  },
+                  {
+                    "start": 24.945,
+                    "end": 26.17,
+                    "text": "religioso resulta más"
+                  },
+                  {
+                    "start": 26.183,
+                    "end": 26.928,
+                    "text": "preciso hablar de"
+                  },
+                  {
+                    "start": 26.94,
+                    "end": 27.985,
+                    "text": "cantigas seculares o"
+                  },
+                  {
+                    "start": 27.998,
+                    "end": 29.019,
+                    "text": "cortesanas antes que"
+                  },
+                  {
+                    "start": 29.031,
+                    "end": 30.221,
+                    "text": "de cantigas profanas,"
+                  },
+                  {
+                    "start": 30.474,
+                    "end": 31.086,
+                    "text": "porque el término"
+                  },
+                  {
+                    "start": 31.099,
+                    "end": 32.192,
+                    "text": "seculares describe de"
+                  },
+                  {
+                    "start": 32.204,
+                    "end": 33.082,
+                    "text": "manera directa su"
+                  },
+                  {
+                    "start": 33.094,
+                    "end": 34.079,
+                    "text": "carácter mundano y"
+                  },
+                  {
+                    "start": 34.091,
+                    "end": 34.8,
+                    "text": "palaciego."
+                  },
+                  {
+                    "start": 36.338,
+                    "end": 36.83,
+                    "text": "En la corte"
+                  },
+                  {
+                    "start": 36.843,
+                    "end": 37.805,
+                    "text": "de Fernando tercero"
+                  },
+                  {
+                    "start": 37.816,
+                    "end": 38.477,
+                    "text": "y sobre todo"
+                  },
+                  {
+                    "start": 38.489,
+                    "end": 38.73,
+                    "text": "en la de"
+                  },
+                  {
+                    "start": 38.742,
+                    "end": 39.655,
+                    "text": "Alfonso décimo el"
+                  },
+                  {
+                    "start": 39.667,
+                    "end": 40.653,
+                    "text": "Sabio se consolida"
+                  },
+                  {
+                    "start": 40.665,
+                    "end": 41.735,
+                    "text": "un reparto funcional"
+                  },
+                  {
+                    "start": 41.747,
+                    "end": 42.336,
+                    "text": "de las lenguas"
+                  },
+                  {
+                    "start": 42.348,
+                    "end": 43.068,
+                    "text": "que ordena toda"
+                  },
+                  {
+                    "start": 43.081,
+                    "end": 43.706,
+                    "text": "la producción"
+                  },
+                  {
+                    "start": 43.718,
+                    "end": 44.211,
+                    "text": "cultural."
+                  },
+                  {
+                    "start": 45.05,
+                    "end": 45.603,
+                    "text": "Para la prosa"
+                  },
+                  {
+                    "start": 45.615,
+                    "end": 46.216,
+                    "text": "jurídica,"
+                  },
+                  {
+                    "start": 46.42,
+                    "end": 47.31,
+                    "text": "historiográfica y"
+                  },
+                  {
+                    "start": 47.322,
+                    "end": 47.935,
+                    "text": "científica,"
+                  },
+                  {
+                    "start": 48.235,
+                    "end": 49.413,
+                    "text": "la cancillería alfonsí"
+                  },
+                  {
+                    "start": 49.425,
+                    "end": 50.531,
+                    "text": "impulsa el castellano"
+                  },
+                  {
+                    "start": 50.543,
+                    "end": 50.928,
+                    "text": "drecho,"
+                  },
+                  {
+                    "start": 51.192,
+                    "end": 51.901,
+                    "text": "que reemplaza al"
+                  },
+                  {
+                    "start": 51.913,
+                    "end": 52.802,
+                    "text": "latín como lengua"
+                  },
+                  {
+                    "start": 52.815,
+                    "end": 53.391,
+                    "text": "del saber y"
+                  },
+                  {
+                    "start": 53.403,
+                    "end": 54.053,
+                    "text": "del gobierno."
+                  },
+                  {
+                    "start": 54.894,
+                    "end": 55.567,
+                    "text": "Para la poesía"
+                  },
+                  {
+                    "start": 55.579,
+                    "end": 56.493,
+                    "text": "cantada de corte,"
+                  },
+                  {
+                    "start": 56.757,
+                    "end": 57.298,
+                    "text": "en cambio,"
+                  },
+                  {
+                    "start": 57.61,
+                    "end": 58.115,
+                    "text": "la lengua de"
+                  },
+                  {
+                    "start": 58.127,
+                    "end": 59.161,
+                    "text": "prestigio en Castilla,"
+                  },
+                  {
+                    "start": 59.461,
+                    "end": 60.279,
+                    "text": "León y Portugal"
+                  },
+                  {
+                    "start": 60.29,
+                    "end": 60.519,
+                    "text": "es el"
+                  },
+                  {
+                    "start": 60.531,
+                    "end": 61.432,
+                    "text": "galaicoportugués,"
+                  },
+                  {
+                    "start": 61.709,
+                    "end": 62.478,
+                    "text": "una única lengua"
+                  },
+                  {
+                    "start": 62.49,
+                    "end": 63.38,
+                    "text": "común que conserva"
+                  },
+                  {
+                    "start": 63.391,
+                    "end": 64.136,
+                    "text": "su unidad hasta"
+                  },
+                  {
+                    "start": 64.149,
+                    "end": 64.677,
+                    "text": "fines de la"
+                  },
+                  {
+                    "start": 64.69,
+                    "end": 65.351,
+                    "text": "Edad Media."
+                  },
+                  {
+                    "start": 66.842,
+                    "end": 67.623,
+                    "text": "Las composiciones"
+                  },
+                  {
+                    "start": 67.635,
+                    "end": 68.284,
+                    "text": "religiosas en"
+                  },
+                  {
+                    "start": 68.296,
+                    "end": 69.222,
+                    "text": "castellano de ese"
+                  },
+                  {
+                    "start": 69.234,
+                    "end": 69.895,
+                    "text": "mismo siglo,"
+                  },
+                  {
+                    "start": 70.171,
+                    "end": 70.953,
+                    "text": "como los Milagros"
+                  },
+                  {
+                    "start": 70.965,
+                    "end": 71.662,
+                    "text": "de Nuestra Señora"
+                  },
+                  {
+                    "start": 71.674,
+                    "end": 72.323,
+                    "text": "de Gonzalo de"
+                  },
+                  {
+                    "start": 72.335,
+                    "end": 72.804,
+                    "text": "Berceo,"
+                  },
+                  {
+                    "start": 73.104,
+                    "end": 73.789,
+                    "text": "pertenecen a la"
+                  },
+                  {
+                    "start": 73.801,
+                    "end": 74.919,
+                    "text": "narrativa clerical en"
+                  },
+                  {
+                    "start": 74.931,
+                    "end": 75.844,
+                    "text": "cuaderna vía del"
+                  },
+                  {
+                    "start": 75.857,
+                    "end": 76.854,
+                    "text": "mester de clerecía,"
+                  },
+                  {
+                    "start": 77.093,
+                    "end": 77.609,
+                    "text": "mientras que el"
+                  },
+                  {
+                    "start": 77.621,
+                    "end": 78.439,
+                    "text": "canto cortesano"
+                  },
+                  {
+                    "start": 78.451,
+                    "end": 79.605,
+                    "text": "pertenece por completo"
+                  },
+                  {
+                    "start": 79.617,
+                    "end": 80.194,
+                    "text": "al espacio"
+                  },
+                  {
+                    "start": 80.206,
+                    "end": 81.24,
+                    "text": "galaicoportugués."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Precisiones previas",
+                    "start": 0.0,
+                    "end": 12.0,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Bloque 1 · Precisión y lenguas",
+                    "badgeSub": "Vocabulario medieval y corte alfonsí",
+                    "badgeAt": 1.44
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "chapter": "Cantiga, trobador y secular",
+                    "start": 12.0,
+                    "end": 36.24,
+                    "title": "Vocabulario del <span>siglo XIII</span>",
+                    "origin": {
+                      "img": "assets/lira_secular.png",
+                      "aura": "gold",
+                      "title": "Cantiga y trobador",
+                      "sub": "Letra + música · Autor cortesano",
+                      "at": 13.94
+                    },
+                    "splitAt": 22.91,
+                    "left": {
+                      "img": "assets/juglar_instrumento.png",
+                      "aura": "teal",
+                      "title": "Seculares / cortesanas",
+                      "sub": "Carácter mundano y palaciego",
+                      "at": 24.6
+                    },
+                    "right": {
+                      "img": "assets/doctor_trovar.png",
+                      "aura": "night",
+                      "title": "Antes que «profanas»",
+                      "sub": "Precisión terminológica de cátedra",
+                      "at": 27.76,
+                      "dimAt": 31.39
+                    },
+                    "pill": {
+                      "text": "Cantiga = texto + melodía · Trobador = compositor",
+                      "at": 31.88
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "Reparto funcional de lenguas",
+                    "start": 36.24,
+                    "end": 66.744,
+                    "title": "Dos lenguas en la <span>corte</span>",
+                    "left": {
+                      "img": "assets/rey_alfonso_trono.png",
+                      "aura": "gold",
+                      "title": "Castellano drecho",
+                      "sub": "Prosa jurídica, historia y ciencia",
+                      "at": 43.87
+                    },
+                    "right": {
+                      "img": "assets/codice_cantigas.png",
+                      "aura": "teal",
+                      "title": "Galaicoportugués",
+                      "sub": "Lírica cortesana en Castilla, León y Portugal",
+                      "at": 54.54
+                    },
+                    "arrow": {
+                      "label": "Reparto funcional",
+                      "at": 51.49
+                    },
+                    "footer": {
+                      "text": "Una lengua común unificada hasta fines de la Edad Media",
+                      "at": 61.86
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "chapter": "Clerecía vs. canto cortesano",
+                    "start": 66.744,
+                    "end": 82.392,
+                    "title": "Berceo frente al <span>canto cortesano</span>",
+                    "verse": {
+                      "text": "Milagros de Nuestra Señora (Gonzalo de Berceo): narrativa clerical en cuaderna vía",
+                      "work": "Mester de clerecía · Siglo XIII",
+                      "at": 69.09
+                    },
+                    "left": {
+                      "img": "assets/doctor_trovar.png",
+                      "aura": "night",
+                      "title": "Castellano · Clerecía",
+                      "sub": "Verso narrativo clerical",
+                      "at": 72.22,
+                      "dimAt": 78.01
+                    },
+                    "right": {
+                      "img": "assets/lira_secular.png",
+                      "aura": "gold",
+                      "title": "Galaicoportugués",
+                      "sub": "Espacio del canto cortesano",
+                      "at": 76.92
+                    },
+                    "arrow": {
+                      "label": "Frontera de género",
+                      "at": 75.35
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_expo_03_occitania_y_albigenses",
+              "title": "03 · Occitania y cruzada albigense",
+              "subtitle": "Bloque 1 · Raíz trovadoresca",
+              "duration": 116.112,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/03_occitania_y_albigenses/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/03_occitania_y_albigenses/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_expo_03_occitania_y_albigenses",
+                "title": "03 · Occitania y cruzada albigense",
+                "work": "Bloque 1 · Raíz trovadoresca",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Alvar (1999) · Montoya Martínez (1988)",
+                "duration": 116.112,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.783,
+                    "text": "Esta tradición"
+                  },
+                  {
+                    "start": 0.795,
+                    "end": 1.865,
+                    "text": "galaicoportuguesa se"
+                  },
+                  {
+                    "start": 1.877,
+                    "end": 2.55,
+                    "text": "forma bajo la"
+                  },
+                  {
+                    "start": 2.562,
+                    "end": 3.632,
+                    "text": "irradiación directa de"
+                  },
+                  {
+                    "start": 3.644,
+                    "end": 4.822,
+                    "text": "la poesía trovadoresca"
+                  },
+                  {
+                    "start": 4.834,
+                    "end": 5.302,
+                    "text": "del sur de"
+                  },
+                  {
+                    "start": 5.314,
+                    "end": 5.723,
+                    "text": "Francia,"
+                  },
+                  {
+                    "start": 5.963,
+                    "end": 6.925,
+                    "text": "escrita en langue"
+                  },
+                  {
+                    "start": 6.937,
+                    "end": 7.334,
+                    "text": "d'oc,"
+                  },
+                  {
+                    "start": 7.584,
+                    "end": 8.474,
+                    "text": "la lengua occitana"
+                  },
+                  {
+                    "start": 8.486,
+                    "end": 9.171,
+                    "text": "que se distingue"
+                  },
+                  {
+                    "start": 9.183,
+                    "end": 9.687,
+                    "text": "de la langue"
+                  },
+                  {
+                    "start": 9.7,
+                    "end": 10.576,
+                    "text": "d'oïl del norte"
+                  },
+                  {
+                    "start": 10.589,
+                    "end": 11.37,
+                    "text": "francés por su"
+                  },
+                  {
+                    "start": 11.382,
+                    "end": 12.2,
+                    "text": "forma de decir"
+                  },
+                  {
+                    "start": 12.212,
+                    "end": 12.428,
+                    "text": "sí."
+                  },
+                  {
+                    "start": 13.922,
+                    "end": 14.703,
+                    "text": "Provenza es una"
+                  },
+                  {
+                    "start": 14.715,
+                    "end": 15.389,
+                    "text": "de las regiones"
+                  },
+                  {
+                    "start": 15.4,
+                    "end": 16.002,
+                    "text": "de Occitania,"
+                  },
+                  {
+                    "start": 16.338,
+                    "end": 16.795,
+                    "text": "junto con el"
+                  },
+                  {
+                    "start": 16.807,
+                    "end": 17.432,
+                    "text": "Limosín y el"
+                  },
+                  {
+                    "start": 17.444,
+                    "end": 17.841,
+                    "text": "Languedoc,"
+                  },
+                  {
+                    "start": 18.093,
+                    "end": 18.681,
+                    "text": "y sobre todo"
+                  },
+                  {
+                    "start": 18.694,
+                    "end": 19.631,
+                    "text": "ese territorio los"
+                  },
+                  {
+                    "start": 19.643,
+                    "end": 20.148,
+                    "text": "trovadores"
+                  },
+                  {
+                    "start": 20.16,
+                    "end": 20.965,
+                    "text": "construyeron una"
+                  },
+                  {
+                    "start": 20.977,
+                    "end": 22.12,
+                    "text": "lengua poética común"
+                  },
+                  {
+                    "start": 22.131,
+                    "end": 23.117,
+                    "text": "que neutralizaba las"
+                  },
+                  {
+                    "start": 23.129,
+                    "end": 23.67,
+                    "text": "diferencias"
+                  },
+                  {
+                    "start": 23.682,
+                    "end": 24.764,
+                    "text": "dialectales locales,"
+                  },
+                  {
+                    "start": 25.026,
+                    "end": 26.047,
+                    "text": "desde Burdeos hasta"
+                  },
+                  {
+                    "start": 26.06,
+                    "end": 26.828,
+                    "text": "Génova y desde"
+                  },
+                  {
+                    "start": 26.841,
+                    "end": 27.394,
+                    "text": "el centro de"
+                  },
+                  {
+                    "start": 27.406,
+                    "end": 28.596,
+                    "text": "Francia hasta Lérida."
+                  },
+                  {
+                    "start": 30.122,
+                    "end": 31.096,
+                    "text": "Como señala Carlos"
+                  },
+                  {
+                    "start": 31.108,
+                    "end": 31.36,
+                    "text": "Alvar,"
+                  },
+                  {
+                    "start": 31.709,
+                    "end": 32.562,
+                    "text": "esta poesía nace"
+                  },
+                  {
+                    "start": 32.574,
+                    "end": 33.271,
+                    "text": "a comienzos del"
+                  },
+                  {
+                    "start": 33.283,
+                    "end": 34.124,
+                    "text": "siglo doce en"
+                  },
+                  {
+                    "start": 34.136,
+                    "end": 35.146,
+                    "text": "un momento paralelo"
+                  },
+                  {
+                    "start": 35.158,
+                    "end": 35.555,
+                    "text": "al de la"
+                  },
+                  {
+                    "start": 35.567,
+                    "end": 36.372,
+                    "text": "épica francesa,"
+                  },
+                  {
+                    "start": 36.576,
+                    "end": 37.057,
+                    "text": "pero con una"
+                  },
+                  {
+                    "start": 37.069,
+                    "end": 37.971,
+                    "text": "escala de valores"
+                  },
+                  {
+                    "start": 37.983,
+                    "end": 38.464,
+                    "text": "opuesta."
+                  },
+                  {
+                    "start": 39.303,
+                    "end": 39.94,
+                    "text": "En la Chanson"
+                  },
+                  {
+                    "start": 39.952,
+                    "end": 40.397,
+                    "text": "de Roland,"
+                  },
+                  {
+                    "start": 40.709,
+                    "end": 41.383,
+                    "text": "el amor ocupa"
+                  },
+                  {
+                    "start": 41.394,
+                    "end": 42.272,
+                    "text": "un lugar marginal"
+                  },
+                  {
+                    "start": 42.284,
+                    "end": 42.752,
+                    "text": "y el héroe"
+                  },
+                  {
+                    "start": 42.764,
+                    "end": 43.702,
+                    "text": "muere volcado hacia"
+                  },
+                  {
+                    "start": 43.714,
+                    "end": 44.279,
+                    "text": "la guerra y"
+                  },
+                  {
+                    "start": 44.291,
+                    "end": 45.144,
+                    "text": "el honor feudal."
+                  },
+                  {
+                    "start": 45.974,
+                    "end": 46.803,
+                    "text": "Los trovadores,"
+                  },
+                  {
+                    "start": 46.971,
+                    "end": 47.5,
+                    "text": "en cambio,"
+                  },
+                  {
+                    "start": 47.776,
+                    "end": 48.485,
+                    "text": "colocan el amor"
+                  },
+                  {
+                    "start": 48.498,
+                    "end": 49.051,
+                    "text": "en el centro"
+                  },
+                  {
+                    "start": 49.062,
+                    "end": 49.808,
+                    "text": "de su universo"
+                  },
+                  {
+                    "start": 49.82,
+                    "end": 50.336,
+                    "text": "y elevan a"
+                  },
+                  {
+                    "start": 50.349,
+                    "end": 50.805,
+                    "text": "la mujer a"
+                  },
+                  {
+                    "start": 50.817,
+                    "end": 51.37,
+                    "text": "la cima del"
+                  },
+                  {
+                    "start": 51.382,
+                    "end": 52.38,
+                    "text": "sistema mediante la"
+                  },
+                  {
+                    "start": 52.392,
+                    "end": 53.101,
+                    "text": "fin'amors."
+                  },
+                  {
+                    "start": 54.674,
+                    "end": 55.251,
+                    "text": "Los trovadores"
+                  },
+                  {
+                    "start": 55.263,
+                    "end": 55.912,
+                    "text": "occitanos ya"
+                  },
+                  {
+                    "start": 55.924,
+                    "end": 56.645,
+                    "text": "frecuentaban las"
+                  },
+                  {
+                    "start": 56.657,
+                    "end": 57.703,
+                    "text": "cortes peninsulares"
+                  },
+                  {
+                    "start": 57.715,
+                    "end": 58.821,
+                    "text": "bajo Alfonso séptimo,"
+                  },
+                  {
+                    "start": 59.073,
+                    "end": 60.035,
+                    "text": "Alfonso octavo y"
+                  },
+                  {
+                    "start": 60.047,
+                    "end": 60.948,
+                    "text": "Fernando segundo,"
+                  },
+                  {
+                    "start": 61.14,
+                    "end": 61.802,
+                    "text": "pero el contacto"
+                  },
+                  {
+                    "start": 61.813,
+                    "end": 62.727,
+                    "text": "recibe un impulso"
+                  },
+                  {
+                    "start": 62.739,
+                    "end": 63.532,
+                    "text": "decisivo en el"
+                  },
+                  {
+                    "start": 63.544,
+                    "end": 64.349,
+                    "text": "siglo trece con"
+                  },
+                  {
+                    "start": 64.362,
+                    "end": 65.455,
+                    "text": "la cruzada albigense,"
+                  },
+                  {
+                    "start": 65.73,
+                    "end": 66.607,
+                    "text": "librada entre mil"
+                  },
+                  {
+                    "start": 66.619,
+                    "end": 67.533,
+                    "text": "doscientos nueve y"
+                  },
+                  {
+                    "start": 67.545,
+                    "end": 68.662,
+                    "text": "mil doscientos treinta"
+                  },
+                  {
+                    "start": 68.675,
+                    "end": 69.528,
+                    "text": "contra las cortes"
+                  },
+                  {
+                    "start": 69.54,
+                    "end": 70.009,
+                    "text": "del sur de"
+                  },
+                  {
+                    "start": 70.021,
+                    "end": 70.514,
+                    "text": "Francia."
+                  },
+                  {
+                    "start": 71.355,
+                    "end": 72.365,
+                    "text": "Como destaca Jesús"
+                  },
+                  {
+                    "start": 72.376,
+                    "end": 73.398,
+                    "text": "Montoya Martínez,"
+                  },
+                  {
+                    "start": 73.626,
+                    "end": 74.432,
+                    "text": "esa persecución"
+                  },
+                  {
+                    "start": 74.444,
+                    "end": 75.55,
+                    "text": "política y religiosa"
+                  },
+                  {
+                    "start": 75.562,
+                    "end": 76.427,
+                    "text": "produjo un doble"
+                  },
+                  {
+                    "start": 76.439,
+                    "end": 77.22,
+                    "text": "efecto sobre el"
+                  },
+                  {
+                    "start": 77.232,
+                    "end": 78.302,
+                    "text": "mundo trovadoresco."
+                  },
+                  {
+                    "start": 79.143,
+                    "end": 79.696,
+                    "text": "Por un lado,"
+                  },
+                  {
+                    "start": 79.997,
+                    "end": 81.018,
+                    "text": "provocó la dispersión"
+                  },
+                  {
+                    "start": 81.03,
+                    "end": 81.608,
+                    "text": "y el exilio"
+                  },
+                  {
+                    "start": 81.619,
+                    "end": 82.22,
+                    "text": "de numerosos"
+                  },
+                  {
+                    "start": 82.232,
+                    "end": 83.278,
+                    "text": "trovadores occitanos"
+                  },
+                  {
+                    "start": 83.29,
+                    "end": 83.891,
+                    "text": "hacia cortes"
+                  },
+                  {
+                    "start": 83.903,
+                    "end": 84.636,
+                    "text": "extranjeras,"
+                  },
+                  {
+                    "start": 84.876,
+                    "end": 85.633,
+                    "text": "entre ellas las"
+                  },
+                  {
+                    "start": 85.646,
+                    "end": 86.583,
+                    "text": "cortes castellana,"
+                  },
+                  {
+                    "start": 86.836,
+                    "end": 88.074,
+                    "text": "leonesa y aragonesa."
+                  },
+                  {
+                    "start": 88.915,
+                    "end": 89.552,
+                    "text": "Por otro lado,"
+                  },
+                  {
+                    "start": 89.876,
+                    "end": 90.357,
+                    "text": "llevó a la"
+                  },
+                  {
+                    "start": 90.369,
+                    "end": 91.391,
+                    "text": "última generación de"
+                  },
+                  {
+                    "start": 91.403,
+                    "end": 91.884,
+                    "text": "trovadores"
+                  },
+                  {
+                    "start": 91.896,
+                    "end": 92.87,
+                    "text": "provenzalizantes,"
+                  },
+                  {
+                    "start": 93.134,
+                    "end": 94.204,
+                    "text": "integrada por figuras"
+                  },
+                  {
+                    "start": 94.215,
+                    "end": 95.153,
+                    "text": "como Peire Vidal,"
+                  },
+                  {
+                    "start": 95.441,
+                    "end": 96.235,
+                    "text": "Peire Cardenal,"
+                  },
+                  {
+                    "start": 96.511,
+                    "end": 97.281,
+                    "text": "Guiraut Riquier,"
+                  },
+                  {
+                    "start": 97.617,
+                    "end": 98.651,
+                    "text": "Cerverí de Girona"
+                  },
+                  {
+                    "start": 98.663,
+                    "end": 99.203,
+                    "text": "y el propio"
+                  },
+                  {
+                    "start": 99.215,
+                    "end": 100.105,
+                    "text": "Alfonso décimo,"
+                  },
+                  {
+                    "start": 100.345,
+                    "end": 101.042,
+                    "text": "a desplazar el"
+                  },
+                  {
+                    "start": 101.054,
+                    "end": 101.715,
+                    "text": "foco desde el"
+                  },
+                  {
+                    "start": 101.727,
+                    "end": 102.725,
+                    "text": "amor mundano hacia"
+                  },
+                  {
+                    "start": 102.737,
+                    "end": 103.626,
+                    "text": "temas morales y"
+                  },
+                  {
+                    "start": 103.638,
+                    "end": 104.431,
+                    "text": "religiosos."
+                  },
+                  {
+                    "start": 105.962,
+                    "end": 106.912,
+                    "text": "Este giro histórico"
+                  },
+                  {
+                    "start": 106.924,
+                    "end": 107.837,
+                    "text": "explica al mismo"
+                  },
+                  {
+                    "start": 107.849,
+                    "end": 108.234,
+                    "text": "tiempo la"
+                  },
+                  {
+                    "start": 108.246,
+                    "end": 109.411,
+                    "text": "consolidación del arte"
+                  },
+                  {
+                    "start": 109.424,
+                    "end": 110.205,
+                    "text": "trovadoresco en la"
+                  },
+                  {
+                    "start": 110.217,
+                    "end": 110.998,
+                    "text": "península y el"
+                  },
+                  {
+                    "start": 111.01,
+                    "end": 111.851,
+                    "text": "clima cultural en"
+                  },
+                  {
+                    "start": 111.864,
+                    "end": 112.501,
+                    "text": "el que Alfonso"
+                  },
+                  {
+                    "start": 112.513,
+                    "end": 113.522,
+                    "text": "décimo heredará y"
+                  },
+                  {
+                    "start": 113.534,
+                    "end": 114.423,
+                    "text": "reorientará esa"
+                  },
+                  {
+                    "start": 114.436,
+                    "end": 115.013,
+                    "text": "tradición."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Langue d'oc y langue d'oïl",
+                    "start": 0.0,
+                    "end": 13.824,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Irradiación occitana",
+                    "badgeSub": "Langue d'oc (sur) frente a langue d'oïl (norte)",
+                    "badgeAt": 1.66
+                  },
+                  {
+                    "type": "foco",
+                    "chapter": "Lengua poética común",
+                    "start": 13.824,
+                    "end": 30.024,
+                    "title": "La <span>koine</span> occitana",
+                    "img": "assets/mapa_occitania.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Provenza, Limosín y Languedoc · De Burdeos a Génova y Lérida",
+                      "at": 17.87
+                    },
+                    "arrowAt": 22.73,
+                    "pill": {
+                      "text": "Lengua poética que neutraliza rasgos dialectales",
+                      "at": 23.87
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "Épica vs. fin'amors",
+                    "start": 30.024,
+                    "end": 54.576,
+                    "title": "Dos escalas de <span>valores</span>",
+                    "left": {
+                      "img": "assets/caballero_roland.png",
+                      "aura": "crimson",
+                      "title": "Chanson de Roland",
+                      "sub": "Guerra, honor feudal · Amor marginal",
+                      "at": 36.9,
+                      "dimAt": 45.98
+                    },
+                    "right": {
+                      "img": "assets/dama_finamors.png",
+                      "aura": "gold",
+                      "title": "Fin'amors trovadoresca",
+                      "sub": "Amor al centro · Mujer en la cima",
+                      "at": 45.25
+                    },
+                    "arrow": {
+                      "label": "Inversión (Alvar)",
+                      "at": 42.3
+                    },
+                    "footer": {
+                      "text": "Carlos Alvar: mismo siglo XII, valores opuestos",
+                      "at": 50.16
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "chapter": "Cruzada albigense (1209-1230)",
+                    "start": 54.576,
+                    "end": 105.864,
+                    "title": "Doble efecto <span>albigense</span>",
+                    "origin": {
+                      "img": "assets/cruzada_exilio.png",
+                      "aura": "crimson",
+                      "title": "Cruzada albigense",
+                      "sub": "1209–1230 · Persecución en el sur",
+                      "at": 61.76
+                    },
+                    "splitAt": 76.12,
+                    "left": {
+                      "img": "assets/mapa_occitania.png",
+                      "aura": "teal",
+                      "title": "1 · Exilio peninsular",
+                      "sub": "Cortes de Castilla, León y Aragón",
+                      "at": 79.19
+                    },
+                    "right": {
+                      "img": "assets/dama_finamors.png",
+                      "aura": "gold",
+                      "title": "2 · Giro moral y religioso",
+                      "sub": "Vidal, Cardenal, Riquier, Alfonso X",
+                      "at": 89.45
+                    },
+                    "footer": {
+                      "text": "Montoya Martínez: la última generación provenzalizante",
+                      "at": 98.68
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "chapter": "Síntesis histórica",
+                    "start": 105.864,
+                    "end": 116.112,
+                    "critic": "Jesús Montoya Martínez (1988)",
+                    "img": "assets/mapa_occitania.png",
+                    "aura": "gold",
+                    "title": "Clima de la <span>herencia</span> alfonsí",
+                    "points": [
+                      {
+                        "label": "Penetración",
+                        "text": "Consolida el arte trovadoresco en la península",
+                        "at": 107.71
+                      },
+                      {
+                        "label": "Reorientación",
+                        "text": "Prepara el paso del amor mundano al canto religioso",
+                        "at": 111.5
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_expo_04_sociologia_y_declaratio",
+              "title": "04 · Sociología y Declaratio de Alfonso X",
+              "subtitle": "Bloque 1 · Oficios cortesanos",
+              "duration": 114.6,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/04_sociologia_y_declaratio/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/04_sociologia_y_declaratio/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_expo_04_sociologia_y_declaratio",
+                "title": "04 · Sociología y Declaratio de Alfonso X",
+                "work": "Bloque 1 · Oficios cortesanos",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Carlos Alvar (1999) · Guiraut Riquier (1274)",
+                "duration": 114.6,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.675,
+                    "text": "Para comprender"
+                  },
+                  {
+                    "start": 0.687,
+                    "end": 1.648,
+                    "text": "quiénes sostenían esta"
+                  },
+                  {
+                    "start": 1.661,
+                    "end": 2.55,
+                    "text": "práctica poética"
+                  },
+                  {
+                    "start": 2.562,
+                    "end": 3.571,
+                    "text": "conviene descartar la"
+                  },
+                  {
+                    "start": 3.584,
+                    "end": 4.641,
+                    "text": "imagen romántica del"
+                  },
+                  {
+                    "start": 4.653,
+                    "end": 5.567,
+                    "text": "joven errante con"
+                  },
+                  {
+                    "start": 5.579,
+                    "end": 6.3,
+                    "text": "un laúd bajo"
+                  },
+                  {
+                    "start": 6.312,
+                    "end": 6.793,
+                    "text": "el brazo."
+                  },
+                  {
+                    "start": 8.282,
+                    "end": 9.256,
+                    "text": "Carlos Alvar muestra"
+                  },
+                  {
+                    "start": 9.268,
+                    "end": 9.76,
+                    "text": "que entre los"
+                  },
+                  {
+                    "start": 9.772,
+                    "end": 10.613,
+                    "text": "aproximadamente"
+                  },
+                  {
+                    "start": 10.626,
+                    "end": 11.516,
+                    "text": "trescientos cincuenta"
+                  },
+                  {
+                    "start": 11.527,
+                    "end": 12.537,
+                    "text": "trovadores occitanos"
+                  },
+                  {
+                    "start": 12.549,
+                    "end": 13.643,
+                    "text": "documentados figuran"
+                  },
+                  {
+                    "start": 13.655,
+                    "end": 14.399,
+                    "text": "al menos cinco"
+                  },
+                  {
+                    "start": 14.412,
+                    "end": 14.881,
+                    "text": "reyes,"
+                  },
+                  {
+                    "start": 15.121,
+                    "end": 15.71,
+                    "text": "marqueses,"
+                  },
+                  {
+                    "start": 15.938,
+                    "end": 16.6,
+                    "text": "diez condes,"
+                  },
+                  {
+                    "start": 16.936,
+                    "end": 17.813,
+                    "text": "cinco vizcondes,"
+                  },
+                  {
+                    "start": 18.078,
+                    "end": 18.666,
+                    "text": "más de veinte"
+                  },
+                  {
+                    "start": 18.679,
+                    "end": 19.833,
+                    "text": "señores de castillos,"
+                  },
+                  {
+                    "start": 20.071,
+                    "end": 21.057,
+                    "text": "clérigos de distinta"
+                  },
+                  {
+                    "start": 21.069,
+                    "end": 21.586,
+                    "text": "jerarquía,"
+                  },
+                  {
+                    "start": 21.802,
+                    "end": 22.883,
+                    "text": "mercaderes burgueses y"
+                  },
+                  {
+                    "start": 22.896,
+                    "end": 23.665,
+                    "text": "también poetas de"
+                  },
+                  {
+                    "start": 23.677,
+                    "end": 24.47,
+                    "text": "origen humilde que"
+                  },
+                  {
+                    "start": 24.482,
+                    "end": 24.999,
+                    "text": "ascendieron"
+                  },
+                  {
+                    "start": 25.011,
+                    "end": 26.177,
+                    "text": "socialmente gracias a"
+                  },
+                  {
+                    "start": 26.189,
+                    "end": 26.742,
+                    "text": "su oficio."
+                  },
+                  {
+                    "start": 27.571,
+                    "end": 28.761,
+                    "text": "La poesía trovadoresca"
+                  },
+                  {
+                    "start": 28.773,
+                    "end": 29.302,
+                    "text": "funciona,"
+                  },
+                  {
+                    "start": 29.506,
+                    "end": 30.12,
+                    "text": "ante todo,"
+                  },
+                  {
+                    "start": 30.42,
+                    "end": 31.417,
+                    "text": "como una institución"
+                  },
+                  {
+                    "start": 31.429,
+                    "end": 32.318,
+                    "text": "aristocrática y"
+                  },
+                  {
+                    "start": 32.331,
+                    "end": 32.98,
+                    "text": "cortesana."
+                  },
+                  {
+                    "start": 34.514,
+                    "end": 35.211,
+                    "text": "Hacia el siglo"
+                  },
+                  {
+                    "start": 35.223,
+                    "end": 35.548,
+                    "text": "trece,"
+                  },
+                  {
+                    "start": 35.812,
+                    "end": 36.569,
+                    "text": "la proliferación de"
+                  },
+                  {
+                    "start": 36.581,
+                    "end": 37.663,
+                    "text": "cantores e intérpretes"
+                  },
+                  {
+                    "start": 37.675,
+                    "end": 38.757,
+                    "text": "generó confusión sobre"
+                  },
+                  {
+                    "start": 38.769,
+                    "end": 39.538,
+                    "text": "los títulos y"
+                  },
+                  {
+                    "start": 39.55,
+                    "end": 40.427,
+                    "text": "las jerarquías de"
+                  },
+                  {
+                    "start": 40.44,
+                    "end": 41.233,
+                    "text": "cada oficio."
+                  },
+                  {
+                    "start": 42.06,
+                    "end": 42.818,
+                    "text": "En mil doscientos"
+                  },
+                  {
+                    "start": 42.829,
+                    "end": 43.599,
+                    "text": "setenta y cuatro,"
+                  },
+                  {
+                    "start": 43.911,
+                    "end": 44.344,
+                    "text": "uno de los"
+                  },
+                  {
+                    "start": 44.356,
+                    "end": 45.09,
+                    "text": "últimos grandes"
+                  },
+                  {
+                    "start": 45.101,
+                    "end": 46.231,
+                    "text": "trovadores occitanos,"
+                  },
+                  {
+                    "start": 46.435,
+                    "end": 47.217,
+                    "text": "Guiraut Riquier,"
+                  },
+                  {
+                    "start": 47.541,
+                    "end": 48.635,
+                    "text": "dirige una Supplicatio"
+                  },
+                  {
+                    "start": 48.647,
+                    "end": 49.488,
+                    "text": "al propio Alfonso"
+                  },
+                  {
+                    "start": 49.5,
+                    "end": 50.33,
+                    "text": "décimo el Sabio,"
+                  },
+                  {
+                    "start": 50.654,
+                    "end": 51.567,
+                    "text": "reconociéndolo como"
+                  },
+                  {
+                    "start": 51.579,
+                    "end": 52.288,
+                    "text": "autoridad en la"
+                  },
+                  {
+                    "start": 52.301,
+                    "end": 52.71,
+                    "text": "materia,"
+                  },
+                  {
+                    "start": 53.022,
+                    "end": 53.791,
+                    "text": "para pedirle que"
+                  },
+                  {
+                    "start": 53.803,
+                    "end": 55.017,
+                    "text": "delimite con claridad"
+                  },
+                  {
+                    "start": 55.029,
+                    "end": 55.978,
+                    "text": "cada categoría."
+                  },
+                  {
+                    "start": 56.82,
+                    "end": 57.649,
+                    "text": "En su Declaratio,"
+                  },
+                  {
+                    "start": 57.962,
+                    "end": 58.755,
+                    "text": "Alfonso décimo"
+                  },
+                  {
+                    "start": 58.767,
+                    "end": 59.44,
+                    "text": "responde que en"
+                  },
+                  {
+                    "start": 59.452,
+                    "end": 60.51,
+                    "text": "las cortes hispánicas"
+                  },
+                  {
+                    "start": 60.522,
+                    "end": 61.207,
+                    "text": "los nombres ya"
+                  },
+                  {
+                    "start": 61.219,
+                    "end": 62.397,
+                    "text": "están bien fijados."
+                  },
+                  {
+                    "start": 63.938,
+                    "end": 64.611,
+                    "text": "Los juglares son"
+                  },
+                  {
+                    "start": 64.623,
+                    "end": 65.272,
+                    "text": "los intérpretes"
+                  },
+                  {
+                    "start": 65.284,
+                    "end": 66.281,
+                    "text": "cortesanos que tocan"
+                  },
+                  {
+                    "start": 66.294,
+                    "end": 67.411,
+                    "text": "instrumentos y cantan"
+                  },
+                  {
+                    "start": 67.424,
+                    "end": 68.518,
+                    "text": "composiciones ajenas"
+                  },
+                  {
+                    "start": 68.529,
+                    "end": 69.275,
+                    "text": "con cortesía en"
+                  },
+                  {
+                    "start": 69.287,
+                    "end": 69.936,
+                    "text": "los palacios,"
+                  },
+                  {
+                    "start": 70.188,
+                    "end": 71.101,
+                    "text": "diferenciados de los"
+                  },
+                  {
+                    "start": 71.114,
+                    "end": 72.147,
+                    "text": "cazurros o bufones"
+                  },
+                  {
+                    "start": 72.159,
+                    "end": 72.952,
+                    "text": "callejeros y de"
+                  },
+                  {
+                    "start": 72.964,
+                    "end": 73.794,
+                    "text": "los remedadores,"
+                  },
+                  {
+                    "start": 74.056,
+                    "end": 74.886,
+                    "text": "dedicados a la"
+                  },
+                  {
+                    "start": 74.898,
+                    "end": 75.98,
+                    "text": "imitación vulgar."
+                  },
+                  {
+                    "start": 76.809,
+                    "end": 77.458,
+                    "text": "Los segreles,"
+                  },
+                  {
+                    "start": 77.722,
+                    "end": 78.648,
+                    "text": "llamados segreres en"
+                  },
+                  {
+                    "start": 78.66,
+                    "end": 79.585,
+                    "text": "galaicoportugués,"
+                  },
+                  {
+                    "start": 79.765,
+                    "end": 80.932,
+                    "text": "constituyen una figura"
+                  },
+                  {
+                    "start": 80.943,
+                    "end": 81.556,
+                    "text": "propia de las"
+                  },
+                  {
+                    "start": 81.568,
+                    "end": 82.602,
+                    "text": "cortes peninsulares"
+                  },
+                  {
+                    "start": 82.614,
+                    "end": 83.203,
+                    "text": "que reúne la"
+                  },
+                  {
+                    "start": 83.215,
+                    "end": 84.417,
+                    "text": "composición poética y"
+                  },
+                  {
+                    "start": 84.429,
+                    "end": 85.198,
+                    "text": "la interpretación"
+                  },
+                  {
+                    "start": 85.21,
+                    "end": 85.943,
+                    "text": "profesional al"
+                  },
+                  {
+                    "start": 85.955,
+                    "end": 86.652,
+                    "text": "servicio de los"
+                  },
+                  {
+                    "start": 86.665,
+                    "end": 87.242,
+                    "text": "señores."
+                  },
+                  {
+                    "start": 88.083,
+                    "end": 88.84,
+                    "text": "Los trobadores son"
+                  },
+                  {
+                    "start": 88.852,
+                    "end": 89.825,
+                    "text": "quienes componen tanto"
+                  },
+                  {
+                    "start": 89.838,
+                    "end": 90.438,
+                    "text": "la letra como"
+                  },
+                  {
+                    "start": 90.451,
+                    "end": 91.039,
+                    "text": "la música de"
+                  },
+                  {
+                    "start": 91.052,
+                    "end": 91.797,
+                    "text": "las cantigas y"
+                  },
+                  {
+                    "start": 91.809,
+                    "end": 92.806,
+                    "text": "merecen mayor honor"
+                  },
+                  {
+                    "start": 92.818,
+                    "end": 93.744,
+                    "text": "que los juglares."
+                  },
+                  {
+                    "start": 94.585,
+                    "end": 95.246,
+                    "text": "Los doctores en"
+                  },
+                  {
+                    "start": 95.258,
+                    "end": 96.051,
+                    "text": "trovar ocupan la"
+                  },
+                  {
+                    "start": 96.064,
+                    "end": 96.58,
+                    "text": "cima de la"
+                  },
+                  {
+                    "start": 96.592,
+                    "end": 97.121,
+                    "text": "jerarquía:"
+                  },
+                  {
+                    "start": 97.446,
+                    "end": 98.179,
+                    "text": "son los maestros"
+                  },
+                  {
+                    "start": 98.191,
+                    "end": 98.804,
+                    "text": "que dominan el"
+                  },
+                  {
+                    "start": 98.816,
+                    "end": 99.297,
+                    "text": "saber y el"
+                  },
+                  {
+                    "start": 99.309,
+                    "end": 100.318,
+                    "text": "sentido necesarios"
+                  },
+                  {
+                    "start": 100.33,
+                    "end": 100.967,
+                    "text": "para enseñar el"
+                  },
+                  {
+                    "start": 100.979,
+                    "end": 101.677,
+                    "text": "arte de cantar"
+                  },
+                  {
+                    "start": 101.689,
+                    "end": 102.518,
+                    "text": "el amor cortés"
+                  },
+                  {
+                    "start": 102.53,
+                    "end": 103.239,
+                    "text": "y las hazañas"
+                  },
+                  {
+                    "start": 103.251,
+                    "end": 103.768,
+                    "text": "nobles."
+                  },
+                  {
+                    "start": 104.609,
+                    "end": 105.319,
+                    "text": "Esta intervención"
+                  },
+                  {
+                    "start": 105.33,
+                    "end": 106.484,
+                    "text": "legislativa demuestra"
+                  },
+                  {
+                    "start": 106.496,
+                    "end": 107.097,
+                    "text": "hasta qué punto"
+                  },
+                  {
+                    "start": 107.109,
+                    "end": 108.408,
+                    "text": "Alfonso décimo conocía"
+                  },
+                  {
+                    "start": 108.419,
+                    "end": 109.092,
+                    "text": "desde adentro la"
+                  },
+                  {
+                    "start": 109.104,
+                    "end": 110.018,
+                    "text": "estructura social y"
+                  },
+                  {
+                    "start": 110.03,
+                    "end": 111.244,
+                    "text": "simbólica del universo"
+                  },
+                  {
+                    "start": 111.256,
+                    "end": 112.422,
+                    "text": "trovadoresco que luego"
+                  },
+                  {
+                    "start": 112.434,
+                    "end": 113.455,
+                    "text": "iba a reescribir."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Adiós al mito romántico",
+                    "start": 0.0,
+                    "end": 8.184,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Sociología cortesana",
+                    "badgeSub": "Quiénes sostenían la poesía trovadoresca",
+                    "badgeAt": 1.23
+                  },
+                  {
+                    "type": "constelacion",
+                    "chapter": "350 trovadores documentados",
+                    "start": 8.184,
+                    "end": 34.416,
+                    "title": "Institución <span>aristocrática</span>",
+                    "core": {
+                      "img": "assets/rey_alfonso_trono.png",
+                      "aura": "gold",
+                      "title": "~350 trovadores",
+                      "sub": "Carlos Alvar (1999)",
+                      "at": 10.81
+                    },
+                    "satellites": [
+                      {
+                        "label": "Alta nobleza",
+                        "sub": "5 reyes, marqueses, 10 condes, 5 vizcondes",
+                        "at": 15.0
+                      },
+                      {
+                        "label": "Señores y clérigos",
+                        "sub": "Más de 20 señores de castillos y clérigos",
+                        "at": 20.25
+                      },
+                      {
+                        "label": "Burgueses",
+                        "sub": "Mercaderes integrados a la corte",
+                        "at": 24.45
+                      },
+                      {
+                        "label": "Ascenso social",
+                        "sub": "Poetas de origen humilde por su oficio",
+                        "at": 27.6,
+                        "highlightAt": 30.74
+                      }
+                    ],
+                    "pill": {
+                      "text": "Práctica aristocrática y cortesana, nunca errante",
+                      "at": 31.27
+                    }
+                  },
+                  {
+                    "type": "dialogo",
+                    "chapter": "Supplicatio y Declaratio (1274)",
+                    "start": 34.416,
+                    "end": 63.84,
+                    "title": "El pedido de <span>1274</span>",
+                    "turns": [
+                      {
+                        "voice": "Guiraut Riquier · Supplicatio",
+                        "img": "assets/guiraut_riquier.png",
+                        "aura": "teal",
+                        "text": "Pide a Alfonso X delimitar títulos y jerarquías ante la confusión de oficios.",
+                        "note": "Lo reconoce como máxima autoridad poética",
+                        "at": 40.89
+                      },
+                      {
+                        "voice": "Alfonso X · Declaratio",
+                        "img": "assets/rey_alfonso_trono.png",
+                        "aura": "gold",
+                        "text": "Responde que en las cortes hispánicas cada categoría tiene su nombre fijado.",
+                        "note": "Legislación simbólica del oficio",
+                        "at": 54.42
+                      }
+                    ]
+                  },
+                  {
+                    "type": "clave",
+                    "chapter": "Las 4 categorías hispánicas",
+                    "start": 63.84,
+                    "end": 114.6,
+                    "critic": "Declaratio de Alfonso X (Alvar, pp. 27–29)",
+                    "img": "assets/doctor_trovar.png",
+                    "aura": "gold",
+                    "title": "Jerarquía de <span>oficios</span>",
+                    "points": [
+                      {
+                        "label": "Juglares",
+                        "text": "Intérpretes cortesanos de obras ajenas (distintos de cazurros y remedadores)",
+                        "at": 65.87
+                      },
+                      {
+                        "label": "Segreles (segreres)",
+                        "text": "Figura peninsular: composición e interpretación profesional",
+                        "at": 78.05
+                      },
+                      {
+                        "label": "Trobadores",
+                        "text": "Componen letra y música; merecen mayor honor que los juglares",
+                        "at": 89.22
+                      },
+                      {
+                        "label": "Doctores en trovar",
+                        "text": "Cima: maestros con saber y sentido del amor cortés y hazañas",
+                        "at": 98.36
+                      }
+                    ],
+                    "pill": {
+                      "text": "Alfonso X legisla desde adentro el sistema que reescribirá",
+                      "at": 107.49
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_expo_05_cancioneros_y_arte_de_trovar",
+              "title": "05 · Cancioneros, Arte de Trovar y géneros",
+              "subtitle": "Bloque 1 · Transmisión y géneros",
+              "duration": 150.216,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/05_cancioneros_y_arte_de_trovar/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Oral/05_cancioneros_y_arte_de_trovar/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_expo_05_cancioneros_y_arte_de_trovar",
+                "title": "05 · Cancioneros, Arte de Trovar y géneros",
+                "work": "Bloque 1 · Transmisión y géneros",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Montoya Martínez (1988) · Arte de Trovar",
+                "duration": 150.216,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 1.06,
+                    "text": "Toda esta producción"
+                  },
+                  {
+                    "start": 1.072,
+                    "end": 1.481,
+                    "text": "secular"
+                  },
+                  {
+                    "start": 1.492,
+                    "end": 2.393,
+                    "text": "galaicoportuguesa"
+                  },
+                  {
+                    "start": 2.406,
+                    "end": 3.404,
+                    "text": "llegó hasta nosotros"
+                  },
+                  {
+                    "start": 3.415,
+                    "end": 4.22,
+                    "text": "reunida en tres"
+                  },
+                  {
+                    "start": 4.233,
+                    "end": 5.182,
+                    "text": "grandes cancioneros"
+                  },
+                  {
+                    "start": 5.194,
+                    "end": 6.228,
+                    "text": "poliautorales."
+                  },
+                  {
+                    "start": 7.73,
+                    "end": 8.715,
+                    "text": "El Cancioneiro da"
+                  },
+                  {
+                    "start": 8.728,
+                    "end": 9.101,
+                    "text": "Ajuda,"
+                  },
+                  {
+                    "start": 9.305,
+                    "end": 9.857,
+                    "text": "copiado en la"
+                  },
+                  {
+                    "start": 9.869,
+                    "end": 10.88,
+                    "text": "península a fines"
+                  },
+                  {
+                    "start": 10.891,
+                    "end": 11.709,
+                    "text": "del siglo trece"
+                  },
+                  {
+                    "start": 11.72,
+                    "end": 12.417,
+                    "text": "o comienzos del"
+                  },
+                  {
+                    "start": 12.43,
+                    "end": 13.536,
+                    "text": "catorce y vinculado"
+                  },
+                  {
+                    "start": 13.547,
+                    "end": 14.232,
+                    "text": "al entorno del"
+                  },
+                  {
+                    "start": 14.244,
+                    "end": 15.014,
+                    "text": "taller alfonsí,"
+                  },
+                  {
+                    "start": 15.17,
+                    "end": 16.168,
+                    "text": "que conserva cantigas"
+                  },
+                  {
+                    "start": 16.18,
+                    "end": 16.576,
+                    "text": "de amor y"
+                  },
+                  {
+                    "start": 16.588,
+                    "end": 17.298,
+                    "text": "dejó espacios"
+                  },
+                  {
+                    "start": 17.309,
+                    "end": 18.066,
+                    "text": "previstos para la"
+                  },
+                  {
+                    "start": 18.079,
+                    "end": 19.076,
+                    "text": "notación musical."
+                  },
+                  {
+                    "start": 19.916,
+                    "end": 20.781,
+                    "text": "El Cancioneiro da"
+                  },
+                  {
+                    "start": 20.793,
+                    "end": 21.839,
+                    "text": "Biblioteca Nacional,"
+                  },
+                  {
+                    "start": 22.151,
+                    "end": 22.909,
+                    "text": "llamado también"
+                  },
+                  {
+                    "start": 22.92,
+                    "end": 23.845,
+                    "text": "Colocci-Brancuti,"
+                  },
+                  {
+                    "start": 24.11,
+                    "end": 24.892,
+                    "text": "y el Cancioneiro"
+                  },
+                  {
+                    "start": 24.904,
+                    "end": 25.565,
+                    "text": "da Vaticana,"
+                  },
+                  {
+                    "start": 25.841,
+                    "end": 26.947,
+                    "text": "ambos copias italianas"
+                  },
+                  {
+                    "start": 26.959,
+                    "end": 28.04,
+                    "text": "realizadas entre fines"
+                  },
+                  {
+                    "start": 28.053,
+                    "end": 28.906,
+                    "text": "del siglo quince"
+                  },
+                  {
+                    "start": 28.918,
+                    "end": 29.627,
+                    "text": "y comienzos del"
+                  },
+                  {
+                    "start": 29.639,
+                    "end": 30.504,
+                    "text": "dieciséis bajo la"
+                  },
+                  {
+                    "start": 30.517,
+                    "end": 31.117,
+                    "text": "dirección del"
+                  },
+                  {
+                    "start": 31.13,
+                    "end": 32.08,
+                    "text": "humanista Angelo"
+                  },
+                  {
+                    "start": 32.091,
+                    "end": 32.524,
+                    "text": "Colocci,"
+                  },
+                  {
+                    "start": 32.776,
+                    "end": 33.581,
+                    "text": "que transmiten el"
+                  },
+                  {
+                    "start": 33.594,
+                    "end": 34.374,
+                    "text": "grueso del corpus"
+                  },
+                  {
+                    "start": 34.387,
+                    "end": 35.048,
+                    "text": "secular y las"
+                  },
+                  {
+                    "start": 35.06,
+                    "end": 36.201,
+                    "text": "cantigas profanas del"
+                  },
+                  {
+                    "start": 36.214,
+                    "end": 37.524,
+                    "text": "propio Alfonso décimo."
+                  },
+                  {
+                    "start": 39.05,
+                    "end": 39.807,
+                    "text": "Esta transmisión"
+                  },
+                  {
+                    "start": 39.819,
+                    "end": 40.769,
+                    "text": "material marca un"
+                  },
+                  {
+                    "start": 40.781,
+                    "end": 41.851,
+                    "text": "contraste decisivo:"
+                  },
+                  {
+                    "start": 42.127,
+                    "end": 43.065,
+                    "text": "la lírica secular"
+                  },
+                  {
+                    "start": 43.077,
+                    "end": 43.593,
+                    "text": "circuló en"
+                  },
+                  {
+                    "start": 43.605,
+                    "end": 44.266,
+                    "text": "compilaciones"
+                  },
+                  {
+                    "start": 44.278,
+                    "end": 44.915,
+                    "text": "colectivas de"
+                  },
+                  {
+                    "start": 44.928,
+                    "end": 45.997,
+                    "text": "múltiples autores,"
+                  },
+                  {
+                    "start": 46.26,
+                    "end": 47.053,
+                    "text": "mientras que Alfonso"
+                  },
+                  {
+                    "start": 47.065,
+                    "end": 47.955,
+                    "text": "décimo diseñará"
+                  },
+                  {
+                    "start": 47.966,
+                    "end": 49.084,
+                    "text": "después un monumental"
+                  },
+                  {
+                    "start": 49.096,
+                    "end": 49.997,
+                    "text": "cancionero de autor"
+                  },
+                  {
+                    "start": 50.01,
+                    "end": 51.019,
+                    "text": "exclusivo para sus"
+                  },
+                  {
+                    "start": 51.031,
+                    "end": 51.932,
+                    "text": "Cantigas de Santa"
+                  },
+                  {
+                    "start": 51.945,
+                    "end": 52.354,
+                    "text": "María."
+                  },
+                  {
+                    "start": 53.906,
+                    "end": 54.543,
+                    "text": "Al comienzo del"
+                  },
+                  {
+                    "start": 54.555,
+                    "end": 55.24,
+                    "text": "Cancioneiro da"
+                  },
+                  {
+                    "start": 55.252,
+                    "end": 56.406,
+                    "text": "Biblioteca Nacional se"
+                  },
+                  {
+                    "start": 56.418,
+                    "end": 57.368,
+                    "text": "conserva un tratado"
+                  },
+                  {
+                    "start": 57.38,
+                    "end": 58.305,
+                    "text": "poético medieval"
+                  },
+                  {
+                    "start": 58.317,
+                    "end": 59.014,
+                    "text": "fragmentario,"
+                  },
+                  {
+                    "start": 59.291,
+                    "end": 59.843,
+                    "text": "el Arte de"
+                  },
+                  {
+                    "start": 59.856,
+                    "end": 60.193,
+                    "text": "Trovar,"
+                  },
+                  {
+                    "start": 60.384,
+                    "end": 61.033,
+                    "text": "que codifica el"
+                  },
+                  {
+                    "start": 61.045,
+                    "end": 61.754,
+                    "text": "sistema de los"
+                  },
+                  {
+                    "start": 61.767,
+                    "end": 62.897,
+                    "text": "tres géneros seculares"
+                  },
+                  {
+                    "start": 62.909,
+                    "end": 63.437,
+                    "text": "y omite por"
+                  },
+                  {
+                    "start": 63.449,
+                    "end": 64.567,
+                    "text": "completo las cantigas"
+                  },
+                  {
+                    "start": 64.579,
+                    "end": 65.276,
+                    "text": "religiosas,"
+                  },
+                  {
+                    "start": 65.527,
+                    "end": 66.452,
+                    "text": "incluso cuando ese"
+                  },
+                  {
+                    "start": 66.464,
+                    "end": 67.654,
+                    "text": "mismo códice incluye"
+                  },
+                  {
+                    "start": 67.666,
+                    "end": 68.856,
+                    "text": "una cantiga mariana."
+                  },
+                  {
+                    "start": 69.697,
+                    "end": 70.418,
+                    "text": "Según el Arte"
+                  },
+                  {
+                    "start": 70.431,
+                    "end": 70.875,
+                    "text": "de Trovar,"
+                  },
+                  {
+                    "start": 71.212,
+                    "end": 72.186,
+                    "text": "la lírica secular"
+                  },
+                  {
+                    "start": 72.197,
+                    "end": 72.942,
+                    "text": "se divide en"
+                  },
+                  {
+                    "start": 72.955,
+                    "end": 74.325,
+                    "text": "tres géneros precisos."
+                  },
+                  {
+                    "start": 75.866,
+                    "end": 76.479,
+                    "text": "La cantiga de"
+                  },
+                  {
+                    "start": 76.491,
+                    "end": 76.743,
+                    "text": "amor,"
+                  },
+                  {
+                    "start": 77.092,
+                    "end": 77.945,
+                    "text": "heredera directa de"
+                  },
+                  {
+                    "start": 77.957,
+                    "end": 78.919,
+                    "text": "la cansó occitana,"
+                  },
+                  {
+                    "start": 79.255,
+                    "end": 79.868,
+                    "text": "se define por"
+                  },
+                  {
+                    "start": 79.88,
+                    "end": 80.517,
+                    "text": "el sujeto que"
+                  },
+                  {
+                    "start": 80.53,
+                    "end": 81.058,
+                    "text": "habla y por"
+                  },
+                  {
+                    "start": 81.07,
+                    "end": 81.671,
+                    "text": "el objeto de"
+                  },
+                  {
+                    "start": 81.683,
+                    "end": 82.357,
+                    "text": "su discurso:"
+                  },
+                  {
+                    "start": 82.573,
+                    "end": 83.27,
+                    "text": "en ella habla"
+                  },
+                  {
+                    "start": 83.282,
+                    "end": 84.123,
+                    "text": "un yo masculino"
+                  },
+                  {
+                    "start": 84.135,
+                    "end": 84.869,
+                    "text": "sobre su señora,"
+                  },
+                  {
+                    "start": 85.191,
+                    "end": 85.648,
+                    "text": "porque en los"
+                  },
+                  {
+                    "start": 85.66,
+                    "end": 86.574,
+                    "text": "términos del tratado"
+                  },
+                  {
+                    "start": 86.585,
+                    "end": 87.114,
+                    "text": "se moue a"
+                  },
+                  {
+                    "start": 87.126,
+                    "end": 87.799,
+                    "text": "razom dela,"
+                  },
+                  {
+                    "start": 88.112,
+                    "end": 88.568,
+                    "text": "es decir,"
+                  },
+                  {
+                    "start": 88.929,
+                    "end": 89.963,
+                    "text": "el motivo poético"
+                  },
+                  {
+                    "start": 89.975,
+                    "end": 90.84,
+                    "text": "parte de ella."
+                  },
+                  {
+                    "start": 91.669,
+                    "end": 92.27,
+                    "text": "La cantiga de"
+                  },
+                  {
+                    "start": 92.282,
+                    "end": 92.631,
+                    "text": "amigo,"
+                  },
+                  {
+                    "start": 92.956,
+                    "end": 93.965,
+                    "text": "de raíz autóctona"
+                  },
+                  {
+                    "start": 93.977,
+                    "end": 94.566,
+                    "text": "peninsular,"
+                  },
+                  {
+                    "start": 94.879,
+                    "end": 95.635,
+                    "text": "invierte la voz"
+                  },
+                  {
+                    "start": 95.648,
+                    "end": 96.273,
+                    "text": "enunciativa:"
+                  },
+                  {
+                    "start": 96.585,
+                    "end": 97.198,
+                    "text": "habla una voz"
+                  },
+                  {
+                    "start": 97.21,
+                    "end": 98.147,
+                    "text": "femenina que canta"
+                  },
+                  {
+                    "start": 98.16,
+                    "end": 98.604,
+                    "text": "a su amigo"
+                  },
+                  {
+                    "start": 98.617,
+                    "end": 99.11,
+                    "text": "ausente,"
+                  },
+                  {
+                    "start": 99.386,
+                    "end": 99.902,
+                    "text": "a menudo en"
+                  },
+                  {
+                    "start": 99.915,
+                    "end": 100.515,
+                    "text": "diálogo con la"
+                  },
+                  {
+                    "start": 100.528,
+                    "end": 100.865,
+                    "text": "madre,"
+                  },
+                  {
+                    "start": 101.141,
+                    "end": 102.042,
+                    "text": "con otras amigas"
+                  },
+                  {
+                    "start": 102.054,
+                    "end": 102.775,
+                    "text": "o con elementos"
+                  },
+                  {
+                    "start": 102.787,
+                    "end": 103.605,
+                    "text": "de la naturaleza,"
+                  },
+                  {
+                    "start": 103.953,
+                    "end": 104.518,
+                    "text": "un género que"
+                  },
+                  {
+                    "start": 104.53,
+                    "end": 105.443,
+                    "text": "cultivará con gran"
+                  },
+                  {
+                    "start": 105.456,
+                    "end": 106.236,
+                    "text": "fama el nieto"
+                  },
+                  {
+                    "start": 106.249,
+                    "end": 107.187,
+                    "text": "de Alfonso décimo,"
+                  },
+                  {
+                    "start": 107.463,
+                    "end": 108.087,
+                    "text": "el rey Don"
+                  },
+                  {
+                    "start": 108.1,
+                    "end": 109.025,
+                    "text": "Denís de Portugal."
+                  },
+                  {
+                    "start": 110.546,
+                    "end": 111.087,
+                    "text": "La cantiga de"
+                  },
+                  {
+                    "start": 111.099,
+                    "end": 112.145,
+                    "text": "escarnio y maldecir,"
+                  },
+                  {
+                    "start": 112.469,
+                    "end": 113.298,
+                    "text": "emparentada con el"
+                  },
+                  {
+                    "start": 113.31,
+                    "end": 114.344,
+                    "text": "sirventés occitano,"
+                  },
+                  {
+                    "start": 114.56,
+                    "end": 115.498,
+                    "text": "abarca la sátira"
+                  },
+                  {
+                    "start": 115.51,
+                    "end": 115.895,
+                    "text": "moral,"
+                  },
+                  {
+                    "start": 116.135,
+                    "end": 116.676,
+                    "text": "política,"
+                  },
+                  {
+                    "start": 116.856,
+                    "end": 118.058,
+                    "text": "literaria y personal."
+                  },
+                  {
+                    "start": 118.898,
+                    "end": 119.402,
+                    "text": "El Arte de"
+                  },
+                  {
+                    "start": 119.414,
+                    "end": 120.231,
+                    "text": "Trovar traza una"
+                  },
+                  {
+                    "start": 120.244,
+                    "end": 121.361,
+                    "text": "frontera nítida entre"
+                  },
+                  {
+                    "start": 121.373,
+                    "end": 122.455,
+                    "text": "sus dos vertientes:"
+                  },
+                  {
+                    "start": 122.72,
+                    "end": 123.597,
+                    "text": "el escarnio ataca"
+                  },
+                  {
+                    "start": 123.609,
+                    "end": 124.439,
+                    "text": "mediante palavras"
+                  },
+                  {
+                    "start": 124.45,
+                    "end": 125.303,
+                    "text": "cubertas de doble"
+                  },
+                  {
+                    "start": 125.316,
+                    "end": 125.785,
+                    "text": "sentido,"
+                  },
+                  {
+                    "start": 126.037,
+                    "end": 126.47,
+                    "text": "un juego de"
+                  },
+                  {
+                    "start": 126.482,
+                    "end": 127.6,
+                    "text": "equivocidad que oculta"
+                  },
+                  {
+                    "start": 127.611,
+                    "end": 128.428,
+                    "text": "la intención bajo"
+                  },
+                  {
+                    "start": 128.441,
+                    "end": 129.21,
+                    "text": "una apariencia"
+                  },
+                  {
+                    "start": 129.222,
+                    "end": 129.727,
+                    "text": "inocente,"
+                  },
+                  {
+                    "start": 129.991,
+                    "end": 130.496,
+                    "text": "mientras que el"
+                  },
+                  {
+                    "start": 130.508,
+                    "end": 131.686,
+                    "text": "maldecir censura mais"
+                  },
+                  {
+                    "start": 131.698,
+                    "end": 132.527,
+                    "text": "descubertamente,"
+                  },
+                  {
+                    "start": 132.852,
+                    "end": 133.766,
+                    "text": "de manera abierta"
+                  },
+                  {
+                    "start": 133.777,
+                    "end": 134.234,
+                    "text": "y directa,"
+                  },
+                  {
+                    "start": 134.474,
+                    "end": 135.52,
+                    "text": "muchas veces nombrando"
+                  },
+                  {
+                    "start": 135.532,
+                    "end": 136.397,
+                    "text": "al destinatario de"
+                  },
+                  {
+                    "start": 136.41,
+                    "end": 136.891,
+                    "text": "la burla."
+                  },
+                  {
+                    "start": 137.732,
+                    "end": 138.344,
+                    "text": "Con este mapa"
+                  },
+                  {
+                    "start": 138.357,
+                    "end": 139.078,
+                    "text": "lingüístico,"
+                  },
+                  {
+                    "start": 139.33,
+                    "end": 140.352,
+                    "text": "social y genérico"
+                  },
+                  {
+                    "start": 140.364,
+                    "end": 141.001,
+                    "text": "establecido,"
+                  },
+                  {
+                    "start": 141.145,
+                    "end": 141.902,
+                    "text": "podemos pasar al"
+                  },
+                  {
+                    "start": 141.914,
+                    "end": 142.803,
+                    "text": "segundo bloque para"
+                  },
+                  {
+                    "start": 142.816,
+                    "end": 143.753,
+                    "text": "ver cómo participa"
+                  },
+                  {
+                    "start": 143.765,
+                    "end": 144.595,
+                    "text": "el propio Alfonso"
+                  },
+                  {
+                    "start": 144.607,
+                    "end": 145.46,
+                    "text": "décimo de estos"
+                  },
+                  {
+                    "start": 145.472,
+                    "end": 146.458,
+                    "text": "géneros seculares y"
+                  },
+                  {
+                    "start": 146.47,
+                    "end": 147.395,
+                    "text": "cómo funciona por"
+                  },
+                  {
+                    "start": 147.407,
+                    "end": 148.165,
+                    "text": "dentro el código"
+                  },
+                  {
+                    "start": 148.176,
+                    "end": 149.162,
+                    "text": "del amor cortés."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "chapter": "Tres grandes cancioneros",
+                    "start": 0.0,
+                    "end": 7.632,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Cancioneros y Arte de Trovar",
+                    "badgeSub": "Transmisión material y los tres géneros seculares",
+                    "badgeAt": 1.07
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "Ajuda vs. copias italianas",
+                    "start": 7.632,
+                    "end": 38.952,
+                    "title": "Los tres <span>cancioneros</span>",
+                    "left": {
+                      "img": "assets/codice_cantigas.png",
+                      "aura": "gold",
+                      "title": "Cancioneiro da Ajuda",
+                      "sub": "Peninsular (s. XIII-XIV) · Cantigas d'amor",
+                      "at": 10.14
+                    },
+                    "right": {
+                      "img": "assets/copista_renacentista.png",
+                      "aura": "teal",
+                      "title": "Biblioteca Nacional y Vaticana",
+                      "sub": "Copias italianas de Colocci (s. XV-XVI)",
+                      "at": 22.67
+                    },
+                    "arrow": {
+                      "label": "Dos vías de copia",
+                      "at": 20.79
+                    },
+                    "footer": {
+                      "text": "CBN y CV transmiten las cantigas profanas de Alfonso X",
+                      "at": 33.94
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "chapter": "Poliautoral vs. de autor",
+                    "start": 38.952,
+                    "end": 53.808,
+                    "title": "Contraste <span>material</span>",
+                    "verse": {
+                      "text": "Compilaciones colectivas de múltiples autores frente al monumental cancionero exclusivo mariano",
+                      "work": "Montoya Martínez (1988)",
+                      "at": 41.03
+                    },
+                    "left": {
+                      "img": "assets/copista_renacentista.png",
+                      "aura": "night",
+                      "title": "Cancioneros poliautorales",
+                      "sub": "Lírica secular colectiva",
+                      "at": 43.71,
+                      "dimAt": 49.05
+                    },
+                    "right": {
+                      "img": "assets/virgen_dorada.png",
+                      "aura": "gold",
+                      "title": "Cancionero de autor",
+                      "sub": "Cantigas de Santa María",
+                      "at": 48.16
+                    },
+                    "arrow": {
+                      "label": "Diseño alfonsí",
+                      "at": 46.97
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "chapter": "El Arte de Trovar",
+                    "start": 53.808,
+                    "end": 75.768,
+                    "title": "El tratado <span>Arte de Trovar</span>",
+                    "img": "assets/codice_cantigas.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Conservado al inicio del Cancioneiro da Biblioteca Nacional",
+                      "at": 57.76
+                    },
+                    "arrowAt": 64.35,
+                    "pill": {
+                      "text": "Codifica 3 géneros seculares y omite las religiosas",
+                      "at": 66.11
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "chapter": "Amor vs. Amigo",
+                    "start": 75.768,
+                    "end": 110.448,
+                    "title": "Cantiga d'amor y <span>d'amigo</span>",
+                    "left": {
+                      "img": "assets/corona_corazon.png",
+                      "aura": "crimson",
+                      "title": "Cantiga d'amor",
+                      "sub": "Yo masculino · «se moue a razom dela»",
+                      "at": 79.24
+                    },
+                    "right": {
+                      "img": "assets/doncella_mar.png",
+                      "aura": "teal",
+                      "title": "Cantiga d'amigo",
+                      "sub": "Voz femenina autóctona · Don Denís",
+                      "at": 93.11
+                    },
+                    "arrow": {
+                      "label": "Invierte la voz",
+                      "at": 91.03
+                    },
+                    "footer": {
+                      "text": "Cansó occitana (él) frente a raíz peninsular (ella)",
+                      "at": 104.9
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "chapter": "Escarnho e mal dizer",
+                    "start": 110.448,
+                    "end": 150.216,
+                    "title": "Sátira: <span>dos vertientes</span>",
+                    "origin": {
+                      "img": "assets/mascara_satira.png",
+                      "aura": "crimson",
+                      "title": "Escarnho e mal dizer",
+                      "sub": "Emparentada con el sirventés occitano",
+                      "at": 112.83
+                    },
+                    "splitAt": 121.58,
+                    "left": {
+                      "img": "assets/mascara_satira.png",
+                      "aura": "gold",
+                      "title": "Escarnho",
+                      "sub": "«Palavras cubertas» · Doble sentido",
+                      "at": 123.97
+                    },
+                    "right": {
+                      "img": "assets/copista_renacentista.png",
+                      "aura": "crimson",
+                      "title": "Mal dizer",
+                      "sub": "«Mais descubertamente» · Ataque directo",
+                      "at": 131.92
+                    },
+                    "pill": {
+                      "text": "Mapa listo -> Bloque 2: Alfonso secular y amor cortés",
+                      "at": 142.26
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "name": "Fray Luis de León",
           "path": "Española/Fray Luis de León",
           "folders": [],

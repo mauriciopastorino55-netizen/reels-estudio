@@ -690,6 +690,155 @@
     }
     .clave-point span { display: block; font-size: 13.5px; line-height: 1.32; color: var(--ink); }
 
+    /* Plantilla 11: Bifurcación (1 -> 2) */
+    .bif-stage { width: 100%; max-width: 348px; display: flex; flex-direction: column; align-items: center; }
+    .bif-origin {
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      opacity: 0; transform: translateY(-8px) scale(0.92);
+      transition: opacity 0.5s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+    }
+    .bif-origin.show { opacity: 1; transform: translateY(0) scale(1); }
+    .bif-origin.dimmed { opacity: 0.42; filter: saturate(0.55); transform: scale(0.92); }
+    .bif-origin .sprite-medallion { width: 102px; height: 102px; margin-bottom: 5px; }
+    .bif-origin .sprite-img { width: 88px; height: 88px; }
+    .bif-fork {
+      width: 210px; height: 48px; margin: 2px 0;
+      opacity: 0; transform: scaleY(0.4); transform-origin: top center;
+      transition: opacity 0.48s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bif-fork.show { opacity: 1; transform: scaleY(1); }
+    .bif-branches { width: 100%; display: flex; justify-content: space-between; gap: 10px; }
+    .bif-branch {
+      flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center;
+      opacity: 0; transition: opacity 0.52s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+    }
+    .bif-branch.bif-left { transform: translate(18px, -10px) scale(0.9); }
+    .bif-branch.bif-right { transform: translate(-18px, -10px) scale(0.9); }
+    .bif-branch.show { opacity: 1; transform: translate(0, 0) scale(1); }
+    .bif-branch.dimmed { opacity: 0.38; filter: saturate(0.5); }
+    .bif-branch .sprite-medallion { width: 104px; height: 104px; margin-bottom: 6px; }
+    .bif-branch .sprite-img { width: 90px; height: 90px; }
+
+    /* Plantilla 12: Revelación (Superficie -> Fondo oculto) */
+    .rev-stage {
+      position: relative; width: 100%; max-width: 340px; height: 244px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 8px;
+    }
+    .rev-layer {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      transition: opacity 0.65s ease, transform 0.72s cubic-bezier(0.22, 1, 0.36, 1), filter 0.65s ease;
+    }
+    .rev-surface { opacity: 0; transform: scale(0.94); z-index: 2; }
+    .rev-surface.show { opacity: 1; transform: scale(1); }
+    .rev-stage.revealed .rev-surface {
+      opacity: 0.36; filter: saturate(0.45);
+      transform: translate(-102px, -74px) scale(0.52);
+    }
+    .rev-depth { opacity: 0; transform: scale(0.82); z-index: 1; pointer-events: none; }
+    .rev-stage.revealed .rev-depth { opacity: 1; transform: scale(1); z-index: 3; }
+    .rev-layer .sprite-medallion { width: 152px; height: 152px; margin-bottom: 8px; }
+    .rev-layer .sprite-img { width: 136px; height: 136px; }
+    .rev-tag {
+      display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: 0.09em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 99px; margin-bottom: 6px;
+      background: rgba(255, 255, 255, 0.08); color: var(--ink-soft);
+    }
+    .rev-depth .rev-tag { background: var(--gold-soft); color: var(--gold); }
+
+    /* Plantilla 13: Constelación (Núcleo + satélites) */
+    .const-stage {
+      position: relative; width: 340px; height: 288px; max-width: 100%; margin-bottom: 8px;
+    }
+    .const-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .const-line {
+      stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 4 4; opacity: 0;
+      transition: opacity 0.55s ease;
+    }
+    .const-line.show { opacity: 0.45; }
+    .const-core {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(0.9);
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      opacity: 0; transition: opacity 0.52s ease, transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 3;
+    }
+    .const-core.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    .const-core .sprite-medallion { width: 104px; height: 104px; margin-bottom: 4px; }
+    .const-core .sprite-img { width: 90px; height: 90px; }
+    .const-sat {
+      position: absolute; width: 124px; padding: 7px 9px; border-radius: 12px;
+      background: var(--card-bg); border: 1px solid var(--border);
+      display: flex; align-items: center; gap: 7px; text-align: left; z-index: 4;
+      opacity: 0; transform: translate(-50%, -50%) scale(0.84);
+      transition: opacity 0.48s ease, transform 0.54s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+    .const-sat.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    .const-sat.highlight { border-color: var(--gold); box-shadow: 0 0 18px rgba(230, 184, 92, 0.25); }
+    .const-sat-thumb { width: 34px; height: 34px; object-fit: contain; flex-shrink: 0; }
+    .const-sat-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--teal); flex-shrink: 0; }
+    .const-sat-label { font-size: 11.5px; font-weight: 750; color: var(--ink); line-height: 1.2; }
+    .const-sat-sub { font-size: 10px; color: var(--ink-soft); line-height: 1.2; margin-top: 2px; }
+
+    /* Plantilla 14: Ciclo (Retorno circular) */
+    .cycle-stage {
+      position: relative; width: 340px; height: 288px; max-width: 100%; margin-bottom: 8px;
+    }
+    .cycle-ring { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .cycle-arc {
+      fill: none; stroke: var(--teal); stroke-width: 2; stroke-dasharray: 5 5; opacity: 0.35;
+      transition: stroke 0.55s ease, opacity 0.55s ease, stroke-dasharray 0.55s ease;
+    }
+    .cycle-stage.closed .cycle-arc { stroke: var(--gold); opacity: 0.78; stroke-dasharray: 0; }
+    .cycle-center {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      padding: 6px 12px; border-radius: 99px; background: var(--card-bg); border: 1px solid var(--border);
+      font-size: 11px; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--ink-soft); transition: color 0.45s ease, border-color 0.45s ease;
+    }
+    .cycle-stage.closed .cycle-center { color: var(--gold); border-color: var(--gold); }
+    .cycle-node {
+      position: absolute; width: 112px; display: flex; flex-direction: column;
+      align-items: center; text-align: center; z-index: 3;
+      opacity: 0; transform: translate(-50%, -50%) scale(0.84);
+      transition: opacity 0.48s ease, transform 0.54s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cycle-node.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    .cycle-node.highlight .sprite-medallion { box-shadow: 0 0 24px rgba(230, 184, 92, 0.48); }
+    .cycle-node .sprite-medallion { width: 72px; height: 72px; margin-bottom: 4px; }
+    .cycle-node .sprite-img { width: 62px; height: 62px; }
+    .cycle-label { font-size: 12px; font-weight: 750; color: var(--ink); line-height: 1.2; }
+    .cycle-sub { font-size: 10.5px; color: var(--ink-soft); line-height: 1.2; margin-top: 2px; }
+
+    /* Plantilla 15: Metamorfosis (A ~> B en el mismo lugar) */
+    .morph-stage {
+      position: relative; width: 100%; max-width: 330px; height: 236px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 6px;
+    }
+    .morph-state {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      transition: opacity 0.72s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), filter 0.72s ease;
+    }
+    .morph-from { opacity: 0; transform: scale(0.94); }
+    .morph-from.show { opacity: 1; transform: scale(1); }
+    .morph-stage.morphed .morph-from { opacity: 0; transform: scale(1.12) rotate(6deg); filter: blur(6px); pointer-events: none; }
+    .morph-to { opacity: 0; transform: scale(0.84) rotate(-6deg); filter: blur(6px); pointer-events: none; }
+    .morph-stage.morphed .morph-to { opacity: 1; transform: scale(1) rotate(0); filter: blur(0); pointer-events: auto; }
+    .morph-state .sprite-medallion { width: 164px; height: 164px; margin-bottom: 8px; }
+    .morph-state .sprite-img { width: 148px; height: 148px; }
+    .morph-bar {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 99px;
+      background: var(--card-bg); border: 1px solid var(--border);
+      font-size: 11.5px; font-weight: 700; color: var(--ink-soft); margin-bottom: 8px;
+      transition: border-color 0.45s ease;
+    }
+    .morph-bar.morphed { border-color: var(--gold); }
+    .morph-bar .m-from { color: var(--ink); transition: opacity 0.45s ease; }
+    .morph-bar.morphed .m-from { opacity: 0.45; }
+    .morph-bar .m-arrow { color: var(--gold); }
+    .morph-bar .m-to { opacity: 0.45; transition: opacity 0.45s ease, color 0.45s ease; }
+    .morph-bar.morphed .m-to { opacity: 1; color: var(--gold); }
+
     /* Marcas de capítulos en la barra de progreso */
     .scrub-ticks { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
     .scrub-tick {
@@ -1803,6 +1952,153 @@
           ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
         </section>`;
       }
+
+      if (sc.type === "bifurcacion") {
+        const orig = sc.origin || {};
+        const l = sc.left || {};
+        const r = sc.right || {};
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          <h1 class="scene-title" style="margin-bottom:10px;">${sc.title || ""}</h1>
+          <div class="bif-stage">
+            <div class="bif-origin" data-at="${orig.at ?? sc.start}" ${orig.dimAt ? `data-dim-at="${orig.dimAt}"` : ""}>
+              <div class="sprite-medallion medallion-${orig.aura || "night"}"><img class="sprite-img" draggable="false" src="${img(orig.img)}" alt="" /></div>
+              <div class="actor-title">${orig.title || ""}</div><div class="actor-sub">${orig.sub || ""}</div>
+            </div>
+            <svg class="bif-fork" viewBox="0 0 210 52" data-at="${sc.splitAt ?? (sc.start + 1.5)}">
+              <path d="M105 2 L105 16" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <path d="M105 16 Q105 28 48 44" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <path d="M105 16 Q105 28 162 44" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <polyline points="54,37 46,45 57,48" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="156,37 164,45 153,48" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="bif-branches">
+              <div class="bif-branch bif-left" data-at="${l.at ?? (sc.splitAt ?? sc.start + 1.5)}" ${l.dimAt ? `data-dim-at="${l.dimAt}"` : ""}>
+                <div class="sprite-medallion medallion-${l.aura || "gold"}"><img class="sprite-img" draggable="false" src="${img(l.img)}" alt="" /></div>
+                <div class="actor-title">${l.title || ""}</div><div class="actor-sub">${l.sub || ""}</div>
+              </div>
+              <div class="bif-branch bif-right" data-at="${r.at ?? (sc.splitAt ?? sc.start + 2)}" ${r.dimAt ? `data-dim-at="${r.dimAt}"` : ""}>
+                <div class="sprite-medallion medallion-${r.aura || "teal"}"><img class="sprite-img" draggable="false" src="${img(r.img)}" alt="" /></div>
+                <div class="actor-title">${r.title || ""}</div><div class="actor-sub">${r.sub || ""}</div>
+              </div>
+            </div>
+          </div>
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "revelacion") {
+        const surf = sc.surface || {};
+        const dep = sc.depth || {};
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          <h1 class="scene-title" style="margin-bottom:8px;">${sc.title || ""}</h1>
+          <div class="rev-stage" data-reveal-at="${sc.revealAt ?? (sc.start + 3)}">
+            <div class="rev-layer rev-surface" data-at="${surf.at ?? sc.start}">
+              ${surf.tag ? `<span class="rev-tag">${surf.tag}</span>` : ""}
+              <div class="sprite-medallion medallion-${surf.aura || "night"}"><img class="sprite-img" draggable="false" src="${img(surf.img)}" alt="" /></div>
+              <div class="actor-title">${surf.title || ""}</div><div class="actor-sub">${surf.sub || ""}</div>
+            </div>
+            <div class="rev-layer rev-depth">
+              ${dep.tag ? `<span class="rev-tag">${dep.tag}</span>` : ""}
+              <div class="sprite-medallion medallion-${dep.aura || "gold"}"><img class="sprite-img" draggable="false" src="${img(dep.img)}" alt="" /></div>
+              <div class="actor-title">${dep.title || ""}</div><div class="actor-sub">${dep.sub || ""}</div>
+            </div>
+          </div>
+          ${sc.verse ? `<div class="verse-box" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : ""}
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "constelacion") {
+        const core = sc.core || {};
+        const sats = (sc.satellites || []).slice(0, 4);
+        const coords = sats.length <= 3
+          ? [[50, 12], [20, 82], [80, 82]]
+          : [[22, 16], [78, 16], [22, 84], [78, 84]];
+        const linesHtml = sats.map((sat, i) => {
+          const [cx, cy] = coords[i];
+          return `<line class="const-line" x1="170" y1="144" x2="${(cx * 3.4).toFixed(1)}" y2="${(cy * 2.88).toFixed(1)}" data-at="${sat.at ?? sc.start}" />`;
+        }).join("");
+        const satsHtml = sats.map((sat, i) => {
+          const [cx, cy] = coords[i];
+          const media = sat.img
+            ? `<img class="const-sat-thumb" draggable="false" src="${img(sat.img)}" alt="" />`
+            : `<span class="const-sat-dot"></span>`;
+          return `<div class="const-sat" style="left:${cx}%;top:${cy}%;" data-at="${sat.at ?? sc.start}" ${sat.highlightAt ? `data-hi-at="${sat.highlightAt}"` : ""}>
+            ${media}
+            <div><div class="const-sat-label">${sat.label || ""}</div>${sat.sub ? `<div class="const-sat-sub">${sat.sub}</div>` : ""}</div>
+          </div>`;
+        }).join("");
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          <h1 class="scene-title" style="margin-bottom:6px;">${sc.title || ""}</h1>
+          <div class="const-stage">
+            <svg class="const-lines" viewBox="0 0 340 288">${linesHtml}</svg>
+            <div class="const-core" data-at="${core.at ?? sc.start}">
+              <div class="sprite-medallion medallion-${core.aura || "gold"}"><img class="sprite-img" draggable="false" src="${img(core.img)}" alt="" /></div>
+              <div class="actor-title">${core.title || ""}</div>${core.sub ? `<div class="actor-sub">${core.sub}</div>` : ""}
+            </div>
+            ${satsHtml}
+          </div>
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "ciclo") {
+        const nodes = (sc.nodes || []).slice(0, 4);
+        const coords = nodes.length <= 3
+          ? [[50, 18], [82, 76], [18, 76]]
+          : [[50, 16], [83, 50], [50, 84], [17, 50]];
+        const nodesHtml = nodes.map((nd, i) => {
+          const [cx, cy] = coords[i];
+          return `<div class="cycle-node" style="left:${cx}%;top:${cy}%;" data-at="${nd.at ?? sc.start}" ${nd.highlightAt ? `data-hi-at="${nd.highlightAt}"` : ""}>
+            <div class="sprite-medallion medallion-${nd.aura || "teal"}"><img class="sprite-img" draggable="false" src="${img(nd.img)}" alt="" /></div>
+            <div class="cycle-label">${nd.label || ""}</div>${nd.sub ? `<div class="cycle-sub">${nd.sub}</div>` : ""}
+          </div>`;
+        }).join("");
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          <h1 class="scene-title" style="margin-bottom:6px;">${sc.title || ""}</h1>
+          <div class="cycle-stage" ${sc.closeAt ? `data-close-at="${sc.closeAt}"` : ""}>
+            <svg class="cycle-ring" viewBox="0 0 340 288">
+              <circle class="cycle-arc" cx="170" cy="144" r="96" />
+              <polyline points="262,134 266,144 256,142" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+              <polyline points="78,154 74,144 84,146" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+            </svg>
+            ${sc.centerLabel ? `<div class="cycle-center">${sc.centerLabel}</div>` : ""}
+            ${nodesHtml}
+          </div>
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
+
+      if (sc.type === "metamorfosis") {
+        const fr = sc.from || {};
+        const to = sc.to || {};
+        const mAt = sc.morphAt ?? (sc.start + 3);
+        return `<section class="scene${actCls}" data-scene="${idx}">
+          <h1 class="scene-title" style="margin-bottom:6px;">${sc.title || ""}</h1>
+          <div class="morph-stage" data-morph-at="${mAt}">
+            <div class="morph-state morph-from" data-at="${fr.at ?? sc.start}">
+              <div class="sprite-medallion medallion-${fr.aura || "night"}"><img class="sprite-img" draggable="false" src="${img(fr.img)}" alt="" /></div>
+              <div class="actor-title">${fr.title || ""}</div><div class="actor-sub">${fr.sub || ""}</div>
+            </div>
+            <div class="morph-state morph-to">
+              <div class="sprite-medallion medallion-${to.aura || "gold"}"><img class="sprite-img" draggable="false" src="${img(to.img)}" alt="" /></div>
+              <div class="actor-title">${to.title || ""}</div><div class="actor-sub">${to.sub || ""}</div>
+            </div>
+          </div>
+          <div class="morph-bar" data-morph-at="${mAt}">
+            <span class="m-from">${fr.title || "Antes"}</span>
+            <span class="m-arrow">${sc.bridgeLabel ? `⇝ ${sc.bridgeLabel} ⇝` : "⇝"}</span>
+            <span class="m-to">${to.title || "Después"}</span>
+          </div>
+          ${sc.verse ? `<div class="verse-box" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : ""}
+          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
+          ${sc.footer ? `<div class="critics-footer" data-at="${sc.footer.at ?? sc.start}">${sc.footer.text}</div>` : ""}
+        </section>`;
+      }
       return "";
     }
 
@@ -1940,6 +2236,9 @@
         activeEl.querySelectorAll("[data-hi-at]").forEach(el => el.classList.toggle("highlight", t >= Number(el.dataset.hiAt)));
         activeEl.querySelectorAll("[data-ascend-at]").forEach(el => el.classList.toggle("ascend", t >= Number(el.dataset.ascendAt)));
         activeEl.querySelectorAll("[data-fade-at]").forEach(el => el.classList.toggle("fade-away", t >= Number(el.dataset.fadeAt)));
+        activeEl.querySelectorAll("[data-reveal-at]").forEach(el => el.classList.toggle("revealed", t >= Number(el.dataset.revealAt)));
+        activeEl.querySelectorAll("[data-morph-at]").forEach(el => el.classList.toggle("morphed", t >= Number(el.dataset.morphAt)));
+        activeEl.querySelectorAll("[data-close-at]").forEach(el => el.classList.toggle("closed", t >= Number(el.dataset.closeAt)));
       }
 
       const subs = reel.subtitles || [];

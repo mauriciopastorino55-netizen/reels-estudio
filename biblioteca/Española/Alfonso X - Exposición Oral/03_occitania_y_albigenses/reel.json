@@ -1,0 +1,758 @@
+{
+  "id": "alfonso_expo_03_occitania_y_albigenses",
+  "title": "03 · Occitania y cruzada albigense",
+  "work": "Bloque 1 · Raíz trovadoresca",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Alvar (1999) · Montoya Martínez (1988)",
+  "duration": 116.112,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.783,
+      "text": "Esta tradición"
+    },
+    {
+      "start": 0.795,
+      "end": 1.865,
+      "text": "galaicoportuguesa se"
+    },
+    {
+      "start": 1.877,
+      "end": 2.55,
+      "text": "forma bajo la"
+    },
+    {
+      "start": 2.562,
+      "end": 3.632,
+      "text": "irradiación directa de"
+    },
+    {
+      "start": 3.644,
+      "end": 4.822,
+      "text": "la poesía trovadoresca"
+    },
+    {
+      "start": 4.834,
+      "end": 5.302,
+      "text": "del sur de"
+    },
+    {
+      "start": 5.314,
+      "end": 5.723,
+      "text": "Francia,"
+    },
+    {
+      "start": 5.963,
+      "end": 6.925,
+      "text": "escrita en langue"
+    },
+    {
+      "start": 6.937,
+      "end": 7.334,
+      "text": "d'oc,"
+    },
+    {
+      "start": 7.584,
+      "end": 8.474,
+      "text": "la lengua occitana"
+    },
+    {
+      "start": 8.486,
+      "end": 9.171,
+      "text": "que se distingue"
+    },
+    {
+      "start": 9.183,
+      "end": 9.687,
+      "text": "de la langue"
+    },
+    {
+      "start": 9.7,
+      "end": 10.576,
+      "text": "d'oïl del norte"
+    },
+    {
+      "start": 10.589,
+      "end": 11.37,
+      "text": "francés por su"
+    },
+    {
+      "start": 11.382,
+      "end": 12.2,
+      "text": "forma de decir"
+    },
+    {
+      "start": 12.212,
+      "end": 12.428,
+      "text": "sí."
+    },
+    {
+      "start": 13.922,
+      "end": 14.703,
+      "text": "Provenza es una"
+    },
+    {
+      "start": 14.715,
+      "end": 15.389,
+      "text": "de las regiones"
+    },
+    {
+      "start": 15.4,
+      "end": 16.002,
+      "text": "de Occitania,"
+    },
+    {
+      "start": 16.338,
+      "end": 16.795,
+      "text": "junto con el"
+    },
+    {
+      "start": 16.807,
+      "end": 17.432,
+      "text": "Limosín y el"
+    },
+    {
+      "start": 17.444,
+      "end": 17.841,
+      "text": "Languedoc,"
+    },
+    {
+      "start": 18.093,
+      "end": 18.681,
+      "text": "y sobre todo"
+    },
+    {
+      "start": 18.694,
+      "end": 19.631,
+      "text": "ese territorio los"
+    },
+    {
+      "start": 19.643,
+      "end": 20.148,
+      "text": "trovadores"
+    },
+    {
+      "start": 20.16,
+      "end": 20.965,
+      "text": "construyeron una"
+    },
+    {
+      "start": 20.977,
+      "end": 22.12,
+      "text": "lengua poética común"
+    },
+    {
+      "start": 22.131,
+      "end": 23.117,
+      "text": "que neutralizaba las"
+    },
+    {
+      "start": 23.129,
+      "end": 23.67,
+      "text": "diferencias"
+    },
+    {
+      "start": 23.682,
+      "end": 24.764,
+      "text": "dialectales locales,"
+    },
+    {
+      "start": 25.026,
+      "end": 26.047,
+      "text": "desde Burdeos hasta"
+    },
+    {
+      "start": 26.06,
+      "end": 26.828,
+      "text": "Génova y desde"
+    },
+    {
+      "start": 26.841,
+      "end": 27.394,
+      "text": "el centro de"
+    },
+    {
+      "start": 27.406,
+      "end": 28.596,
+      "text": "Francia hasta Lérida."
+    },
+    {
+      "start": 30.122,
+      "end": 31.096,
+      "text": "Como señala Carlos"
+    },
+    {
+      "start": 31.108,
+      "end": 31.36,
+      "text": "Alvar,"
+    },
+    {
+      "start": 31.709,
+      "end": 32.562,
+      "text": "esta poesía nace"
+    },
+    {
+      "start": 32.574,
+      "end": 33.271,
+      "text": "a comienzos del"
+    },
+    {
+      "start": 33.283,
+      "end": 34.124,
+      "text": "siglo doce en"
+    },
+    {
+      "start": 34.136,
+      "end": 35.146,
+      "text": "un momento paralelo"
+    },
+    {
+      "start": 35.158,
+      "end": 35.555,
+      "text": "al de la"
+    },
+    {
+      "start": 35.567,
+      "end": 36.372,
+      "text": "épica francesa,"
+    },
+    {
+      "start": 36.576,
+      "end": 37.057,
+      "text": "pero con una"
+    },
+    {
+      "start": 37.069,
+      "end": 37.971,
+      "text": "escala de valores"
+    },
+    {
+      "start": 37.983,
+      "end": 38.464,
+      "text": "opuesta."
+    },
+    {
+      "start": 39.303,
+      "end": 39.94,
+      "text": "En la Chanson"
+    },
+    {
+      "start": 39.952,
+      "end": 40.397,
+      "text": "de Roland,"
+    },
+    {
+      "start": 40.709,
+      "end": 41.383,
+      "text": "el amor ocupa"
+    },
+    {
+      "start": 41.394,
+      "end": 42.272,
+      "text": "un lugar marginal"
+    },
+    {
+      "start": 42.284,
+      "end": 42.752,
+      "text": "y el héroe"
+    },
+    {
+      "start": 42.764,
+      "end": 43.702,
+      "text": "muere volcado hacia"
+    },
+    {
+      "start": 43.714,
+      "end": 44.279,
+      "text": "la guerra y"
+    },
+    {
+      "start": 44.291,
+      "end": 45.144,
+      "text": "el honor feudal."
+    },
+    {
+      "start": 45.974,
+      "end": 46.803,
+      "text": "Los trovadores,"
+    },
+    {
+      "start": 46.971,
+      "end": 47.5,
+      "text": "en cambio,"
+    },
+    {
+      "start": 47.776,
+      "end": 48.485,
+      "text": "colocan el amor"
+    },
+    {
+      "start": 48.498,
+      "end": 49.051,
+      "text": "en el centro"
+    },
+    {
+      "start": 49.062,
+      "end": 49.808,
+      "text": "de su universo"
+    },
+    {
+      "start": 49.82,
+      "end": 50.336,
+      "text": "y elevan a"
+    },
+    {
+      "start": 50.349,
+      "end": 50.805,
+      "text": "la mujer a"
+    },
+    {
+      "start": 50.817,
+      "end": 51.37,
+      "text": "la cima del"
+    },
+    {
+      "start": 51.382,
+      "end": 52.38,
+      "text": "sistema mediante la"
+    },
+    {
+      "start": 52.392,
+      "end": 53.101,
+      "text": "fin'amors."
+    },
+    {
+      "start": 54.674,
+      "end": 55.251,
+      "text": "Los trovadores"
+    },
+    {
+      "start": 55.263,
+      "end": 55.912,
+      "text": "occitanos ya"
+    },
+    {
+      "start": 55.924,
+      "end": 56.645,
+      "text": "frecuentaban las"
+    },
+    {
+      "start": 56.657,
+      "end": 57.703,
+      "text": "cortes peninsulares"
+    },
+    {
+      "start": 57.715,
+      "end": 58.821,
+      "text": "bajo Alfonso séptimo,"
+    },
+    {
+      "start": 59.073,
+      "end": 60.035,
+      "text": "Alfonso octavo y"
+    },
+    {
+      "start": 60.047,
+      "end": 60.948,
+      "text": "Fernando segundo,"
+    },
+    {
+      "start": 61.14,
+      "end": 61.802,
+      "text": "pero el contacto"
+    },
+    {
+      "start": 61.813,
+      "end": 62.727,
+      "text": "recibe un impulso"
+    },
+    {
+      "start": 62.739,
+      "end": 63.532,
+      "text": "decisivo en el"
+    },
+    {
+      "start": 63.544,
+      "end": 64.349,
+      "text": "siglo trece con"
+    },
+    {
+      "start": 64.362,
+      "end": 65.455,
+      "text": "la cruzada albigense,"
+    },
+    {
+      "start": 65.73,
+      "end": 66.607,
+      "text": "librada entre mil"
+    },
+    {
+      "start": 66.619,
+      "end": 67.533,
+      "text": "doscientos nueve y"
+    },
+    {
+      "start": 67.545,
+      "end": 68.662,
+      "text": "mil doscientos treinta"
+    },
+    {
+      "start": 68.675,
+      "end": 69.528,
+      "text": "contra las cortes"
+    },
+    {
+      "start": 69.54,
+      "end": 70.009,
+      "text": "del sur de"
+    },
+    {
+      "start": 70.021,
+      "end": 70.514,
+      "text": "Francia."
+    },
+    {
+      "start": 71.355,
+      "end": 72.365,
+      "text": "Como destaca Jesús"
+    },
+    {
+      "start": 72.376,
+      "end": 73.398,
+      "text": "Montoya Martínez,"
+    },
+    {
+      "start": 73.626,
+      "end": 74.432,
+      "text": "esa persecución"
+    },
+    {
+      "start": 74.444,
+      "end": 75.55,
+      "text": "política y religiosa"
+    },
+    {
+      "start": 75.562,
+      "end": 76.427,
+      "text": "produjo un doble"
+    },
+    {
+      "start": 76.439,
+      "end": 77.22,
+      "text": "efecto sobre el"
+    },
+    {
+      "start": 77.232,
+      "end": 78.302,
+      "text": "mundo trovadoresco."
+    },
+    {
+      "start": 79.143,
+      "end": 79.696,
+      "text": "Por un lado,"
+    },
+    {
+      "start": 79.997,
+      "end": 81.018,
+      "text": "provocó la dispersión"
+    },
+    {
+      "start": 81.03,
+      "end": 81.608,
+      "text": "y el exilio"
+    },
+    {
+      "start": 81.619,
+      "end": 82.22,
+      "text": "de numerosos"
+    },
+    {
+      "start": 82.232,
+      "end": 83.278,
+      "text": "trovadores occitanos"
+    },
+    {
+      "start": 83.29,
+      "end": 83.891,
+      "text": "hacia cortes"
+    },
+    {
+      "start": 83.903,
+      "end": 84.636,
+      "text": "extranjeras,"
+    },
+    {
+      "start": 84.876,
+      "end": 85.633,
+      "text": "entre ellas las"
+    },
+    {
+      "start": 85.646,
+      "end": 86.583,
+      "text": "cortes castellana,"
+    },
+    {
+      "start": 86.836,
+      "end": 88.074,
+      "text": "leonesa y aragonesa."
+    },
+    {
+      "start": 88.915,
+      "end": 89.552,
+      "text": "Por otro lado,"
+    },
+    {
+      "start": 89.876,
+      "end": 90.357,
+      "text": "llevó a la"
+    },
+    {
+      "start": 90.369,
+      "end": 91.391,
+      "text": "última generación de"
+    },
+    {
+      "start": 91.403,
+      "end": 91.884,
+      "text": "trovadores"
+    },
+    {
+      "start": 91.896,
+      "end": 92.87,
+      "text": "provenzalizantes,"
+    },
+    {
+      "start": 93.134,
+      "end": 94.204,
+      "text": "integrada por figuras"
+    },
+    {
+      "start": 94.215,
+      "end": 95.153,
+      "text": "como Peire Vidal,"
+    },
+    {
+      "start": 95.441,
+      "end": 96.235,
+      "text": "Peire Cardenal,"
+    },
+    {
+      "start": 96.511,
+      "end": 97.281,
+      "text": "Guiraut Riquier,"
+    },
+    {
+      "start": 97.617,
+      "end": 98.651,
+      "text": "Cerverí de Girona"
+    },
+    {
+      "start": 98.663,
+      "end": 99.203,
+      "text": "y el propio"
+    },
+    {
+      "start": 99.215,
+      "end": 100.105,
+      "text": "Alfonso décimo,"
+    },
+    {
+      "start": 100.345,
+      "end": 101.042,
+      "text": "a desplazar el"
+    },
+    {
+      "start": 101.054,
+      "end": 101.715,
+      "text": "foco desde el"
+    },
+    {
+      "start": 101.727,
+      "end": 102.725,
+      "text": "amor mundano hacia"
+    },
+    {
+      "start": 102.737,
+      "end": 103.626,
+      "text": "temas morales y"
+    },
+    {
+      "start": 103.638,
+      "end": 104.431,
+      "text": "religiosos."
+    },
+    {
+      "start": 105.962,
+      "end": 106.912,
+      "text": "Este giro histórico"
+    },
+    {
+      "start": 106.924,
+      "end": 107.837,
+      "text": "explica al mismo"
+    },
+    {
+      "start": 107.849,
+      "end": 108.234,
+      "text": "tiempo la"
+    },
+    {
+      "start": 108.246,
+      "end": 109.411,
+      "text": "consolidación del arte"
+    },
+    {
+      "start": 109.424,
+      "end": 110.205,
+      "text": "trovadoresco en la"
+    },
+    {
+      "start": 110.217,
+      "end": 110.998,
+      "text": "península y el"
+    },
+    {
+      "start": 111.01,
+      "end": 111.851,
+      "text": "clima cultural en"
+    },
+    {
+      "start": 111.864,
+      "end": 112.501,
+      "text": "el que Alfonso"
+    },
+    {
+      "start": 112.513,
+      "end": 113.522,
+      "text": "décimo heredará y"
+    },
+    {
+      "start": 113.534,
+      "end": 114.423,
+      "text": "reorientará esa"
+    },
+    {
+      "start": 114.436,
+      "end": 115.013,
+      "text": "tradición."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Langue d'oc y langue d'oïl",
+      "start": 0.0,
+      "end": 13.824,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Irradiación occitana",
+      "badgeSub": "Langue d'oc (sur) frente a langue d'oïl (norte)",
+      "badgeAt": 1.66
+    },
+    {
+      "type": "foco",
+      "chapter": "Lengua poética común",
+      "start": 13.824,
+      "end": 30.024,
+      "title": "La <span>koine</span> occitana",
+      "img": "assets/mapa_occitania.png",
+      "aura": "gold",
+      "caption": {
+        "text": "Provenza, Limosín y Languedoc · De Burdeos a Génova y Lérida",
+        "at": 17.87
+      },
+      "arrowAt": 22.73,
+      "pill": {
+        "text": "Lengua poética que neutraliza rasgos dialectales",
+        "at": 23.87
+      }
+    },
+    {
+      "type": "duelo",
+      "chapter": "Épica vs. fin'amors",
+      "start": 30.024,
+      "end": 54.576,
+      "title": "Dos escalas de <span>valores</span>",
+      "left": {
+        "img": "assets/caballero_roland.png",
+        "aura": "crimson",
+        "title": "Chanson de Roland",
+        "sub": "Guerra, honor feudal · Amor marginal",
+        "at": 36.9,
+        "dimAt": 45.98
+      },
+      "right": {
+        "img": "assets/dama_finamors.png",
+        "aura": "gold",
+        "title": "Fin'amors trovadoresca",
+        "sub": "Amor al centro · Mujer en la cima",
+        "at": 45.25
+      },
+      "arrow": {
+        "label": "Inversión (Alvar)",
+        "at": 42.3
+      },
+      "footer": {
+        "text": "Carlos Alvar: mismo siglo XII, valores opuestos",
+        "at": 50.16
+      }
+    },
+    {
+      "type": "bifurcacion",
+      "chapter": "Cruzada albigense (1209-1230)",
+      "start": 54.576,
+      "end": 105.864,
+      "title": "Doble efecto <span>albigense</span>",
+      "origin": {
+        "img": "assets/cruzada_exilio.png",
+        "aura": "crimson",
+        "title": "Cruzada albigense",
+        "sub": "1209–1230 · Persecución en el sur",
+        "at": 61.76
+      },
+      "splitAt": 76.12,
+      "left": {
+        "img": "assets/mapa_occitania.png",
+        "aura": "teal",
+        "title": "1 · Exilio peninsular",
+        "sub": "Cortes de Castilla, León y Aragón",
+        "at": 79.19
+      },
+      "right": {
+        "img": "assets/dama_finamors.png",
+        "aura": "gold",
+        "title": "2 · Giro moral y religioso",
+        "sub": "Vidal, Cardenal, Riquier, Alfonso X",
+        "at": 89.45
+      },
+      "footer": {
+        "text": "Montoya Martínez: la última generación provenzalizante",
+        "at": 98.68
+      }
+    },
+    {
+      "type": "clave",
+      "chapter": "Síntesis histórica",
+      "start": 105.864,
+      "end": 116.112,
+      "critic": "Jesús Montoya Martínez (1988)",
+      "img": "assets/mapa_occitania.png",
+      "aura": "gold",
+      "title": "Clima de la <span>herencia</span> alfonsí",
+      "points": [
+        {
+          "label": "Penetración",
+          "text": "Consolida el arte trovadoresco en la península",
+          "at": 107.71
+        },
+        {
+          "label": "Reorientación",
+          "text": "Prepara el paso del amor mundano al canto religioso",
+          "at": 111.5
+        }
+      ]
+    }
+  ]
+}

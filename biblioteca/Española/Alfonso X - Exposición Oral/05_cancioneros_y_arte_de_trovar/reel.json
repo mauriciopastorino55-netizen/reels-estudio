@@ -1,0 +1,965 @@
+{
+  "id": "alfonso_expo_05_cancioneros_y_arte_de_trovar",
+  "title": "05 · Cancioneros, Arte de Trovar y géneros",
+  "work": "Bloque 1 · Transmisión y géneros",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Montoya Martínez (1988) · Arte de Trovar",
+  "duration": 150.216,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 1.06,
+      "text": "Toda esta producción"
+    },
+    {
+      "start": 1.072,
+      "end": 1.481,
+      "text": "secular"
+    },
+    {
+      "start": 1.492,
+      "end": 2.393,
+      "text": "galaicoportuguesa"
+    },
+    {
+      "start": 2.406,
+      "end": 3.404,
+      "text": "llegó hasta nosotros"
+    },
+    {
+      "start": 3.415,
+      "end": 4.22,
+      "text": "reunida en tres"
+    },
+    {
+      "start": 4.233,
+      "end": 5.182,
+      "text": "grandes cancioneros"
+    },
+    {
+      "start": 5.194,
+      "end": 6.228,
+      "text": "poliautorales."
+    },
+    {
+      "start": 7.73,
+      "end": 8.715,
+      "text": "El Cancioneiro da"
+    },
+    {
+      "start": 8.728,
+      "end": 9.101,
+      "text": "Ajuda,"
+    },
+    {
+      "start": 9.305,
+      "end": 9.857,
+      "text": "copiado en la"
+    },
+    {
+      "start": 9.869,
+      "end": 10.88,
+      "text": "península a fines"
+    },
+    {
+      "start": 10.891,
+      "end": 11.709,
+      "text": "del siglo trece"
+    },
+    {
+      "start": 11.72,
+      "end": 12.417,
+      "text": "o comienzos del"
+    },
+    {
+      "start": 12.43,
+      "end": 13.536,
+      "text": "catorce y vinculado"
+    },
+    {
+      "start": 13.547,
+      "end": 14.232,
+      "text": "al entorno del"
+    },
+    {
+      "start": 14.244,
+      "end": 15.014,
+      "text": "taller alfonsí,"
+    },
+    {
+      "start": 15.17,
+      "end": 16.168,
+      "text": "que conserva cantigas"
+    },
+    {
+      "start": 16.18,
+      "end": 16.576,
+      "text": "de amor y"
+    },
+    {
+      "start": 16.588,
+      "end": 17.298,
+      "text": "dejó espacios"
+    },
+    {
+      "start": 17.309,
+      "end": 18.066,
+      "text": "previstos para la"
+    },
+    {
+      "start": 18.079,
+      "end": 19.076,
+      "text": "notación musical."
+    },
+    {
+      "start": 19.916,
+      "end": 20.781,
+      "text": "El Cancioneiro da"
+    },
+    {
+      "start": 20.793,
+      "end": 21.839,
+      "text": "Biblioteca Nacional,"
+    },
+    {
+      "start": 22.151,
+      "end": 22.909,
+      "text": "llamado también"
+    },
+    {
+      "start": 22.92,
+      "end": 23.845,
+      "text": "Colocci-Brancuti,"
+    },
+    {
+      "start": 24.11,
+      "end": 24.892,
+      "text": "y el Cancioneiro"
+    },
+    {
+      "start": 24.904,
+      "end": 25.565,
+      "text": "da Vaticana,"
+    },
+    {
+      "start": 25.841,
+      "end": 26.947,
+      "text": "ambos copias italianas"
+    },
+    {
+      "start": 26.959,
+      "end": 28.04,
+      "text": "realizadas entre fines"
+    },
+    {
+      "start": 28.053,
+      "end": 28.906,
+      "text": "del siglo quince"
+    },
+    {
+      "start": 28.918,
+      "end": 29.627,
+      "text": "y comienzos del"
+    },
+    {
+      "start": 29.639,
+      "end": 30.504,
+      "text": "dieciséis bajo la"
+    },
+    {
+      "start": 30.517,
+      "end": 31.117,
+      "text": "dirección del"
+    },
+    {
+      "start": 31.13,
+      "end": 32.08,
+      "text": "humanista Angelo"
+    },
+    {
+      "start": 32.091,
+      "end": 32.524,
+      "text": "Colocci,"
+    },
+    {
+      "start": 32.776,
+      "end": 33.581,
+      "text": "que transmiten el"
+    },
+    {
+      "start": 33.594,
+      "end": 34.374,
+      "text": "grueso del corpus"
+    },
+    {
+      "start": 34.387,
+      "end": 35.048,
+      "text": "secular y las"
+    },
+    {
+      "start": 35.06,
+      "end": 36.201,
+      "text": "cantigas profanas del"
+    },
+    {
+      "start": 36.214,
+      "end": 37.524,
+      "text": "propio Alfonso décimo."
+    },
+    {
+      "start": 39.05,
+      "end": 39.807,
+      "text": "Esta transmisión"
+    },
+    {
+      "start": 39.819,
+      "end": 40.769,
+      "text": "material marca un"
+    },
+    {
+      "start": 40.781,
+      "end": 41.851,
+      "text": "contraste decisivo:"
+    },
+    {
+      "start": 42.127,
+      "end": 43.065,
+      "text": "la lírica secular"
+    },
+    {
+      "start": 43.077,
+      "end": 43.593,
+      "text": "circuló en"
+    },
+    {
+      "start": 43.605,
+      "end": 44.266,
+      "text": "compilaciones"
+    },
+    {
+      "start": 44.278,
+      "end": 44.915,
+      "text": "colectivas de"
+    },
+    {
+      "start": 44.928,
+      "end": 45.997,
+      "text": "múltiples autores,"
+    },
+    {
+      "start": 46.26,
+      "end": 47.053,
+      "text": "mientras que Alfonso"
+    },
+    {
+      "start": 47.065,
+      "end": 47.955,
+      "text": "décimo diseñará"
+    },
+    {
+      "start": 47.966,
+      "end": 49.084,
+      "text": "después un monumental"
+    },
+    {
+      "start": 49.096,
+      "end": 49.997,
+      "text": "cancionero de autor"
+    },
+    {
+      "start": 50.01,
+      "end": 51.019,
+      "text": "exclusivo para sus"
+    },
+    {
+      "start": 51.031,
+      "end": 51.932,
+      "text": "Cantigas de Santa"
+    },
+    {
+      "start": 51.945,
+      "end": 52.354,
+      "text": "María."
+    },
+    {
+      "start": 53.906,
+      "end": 54.543,
+      "text": "Al comienzo del"
+    },
+    {
+      "start": 54.555,
+      "end": 55.24,
+      "text": "Cancioneiro da"
+    },
+    {
+      "start": 55.252,
+      "end": 56.406,
+      "text": "Biblioteca Nacional se"
+    },
+    {
+      "start": 56.418,
+      "end": 57.368,
+      "text": "conserva un tratado"
+    },
+    {
+      "start": 57.38,
+      "end": 58.305,
+      "text": "poético medieval"
+    },
+    {
+      "start": 58.317,
+      "end": 59.014,
+      "text": "fragmentario,"
+    },
+    {
+      "start": 59.291,
+      "end": 59.843,
+      "text": "el Arte de"
+    },
+    {
+      "start": 59.856,
+      "end": 60.193,
+      "text": "Trovar,"
+    },
+    {
+      "start": 60.384,
+      "end": 61.033,
+      "text": "que codifica el"
+    },
+    {
+      "start": 61.045,
+      "end": 61.754,
+      "text": "sistema de los"
+    },
+    {
+      "start": 61.767,
+      "end": 62.897,
+      "text": "tres géneros seculares"
+    },
+    {
+      "start": 62.909,
+      "end": 63.437,
+      "text": "y omite por"
+    },
+    {
+      "start": 63.449,
+      "end": 64.567,
+      "text": "completo las cantigas"
+    },
+    {
+      "start": 64.579,
+      "end": 65.276,
+      "text": "religiosas,"
+    },
+    {
+      "start": 65.527,
+      "end": 66.452,
+      "text": "incluso cuando ese"
+    },
+    {
+      "start": 66.464,
+      "end": 67.654,
+      "text": "mismo códice incluye"
+    },
+    {
+      "start": 67.666,
+      "end": 68.856,
+      "text": "una cantiga mariana."
+    },
+    {
+      "start": 69.697,
+      "end": 70.418,
+      "text": "Según el Arte"
+    },
+    {
+      "start": 70.431,
+      "end": 70.875,
+      "text": "de Trovar,"
+    },
+    {
+      "start": 71.212,
+      "end": 72.186,
+      "text": "la lírica secular"
+    },
+    {
+      "start": 72.197,
+      "end": 72.942,
+      "text": "se divide en"
+    },
+    {
+      "start": 72.955,
+      "end": 74.325,
+      "text": "tres géneros precisos."
+    },
+    {
+      "start": 75.866,
+      "end": 76.479,
+      "text": "La cantiga de"
+    },
+    {
+      "start": 76.491,
+      "end": 76.743,
+      "text": "amor,"
+    },
+    {
+      "start": 77.092,
+      "end": 77.945,
+      "text": "heredera directa de"
+    },
+    {
+      "start": 77.957,
+      "end": 78.919,
+      "text": "la cansó occitana,"
+    },
+    {
+      "start": 79.255,
+      "end": 79.868,
+      "text": "se define por"
+    },
+    {
+      "start": 79.88,
+      "end": 80.517,
+      "text": "el sujeto que"
+    },
+    {
+      "start": 80.53,
+      "end": 81.058,
+      "text": "habla y por"
+    },
+    {
+      "start": 81.07,
+      "end": 81.671,
+      "text": "el objeto de"
+    },
+    {
+      "start": 81.683,
+      "end": 82.357,
+      "text": "su discurso:"
+    },
+    {
+      "start": 82.573,
+      "end": 83.27,
+      "text": "en ella habla"
+    },
+    {
+      "start": 83.282,
+      "end": 84.123,
+      "text": "un yo masculino"
+    },
+    {
+      "start": 84.135,
+      "end": 84.869,
+      "text": "sobre su señora,"
+    },
+    {
+      "start": 85.191,
+      "end": 85.648,
+      "text": "porque en los"
+    },
+    {
+      "start": 85.66,
+      "end": 86.574,
+      "text": "términos del tratado"
+    },
+    {
+      "start": 86.585,
+      "end": 87.114,
+      "text": "se moue a"
+    },
+    {
+      "start": 87.126,
+      "end": 87.799,
+      "text": "razom dela,"
+    },
+    {
+      "start": 88.112,
+      "end": 88.568,
+      "text": "es decir,"
+    },
+    {
+      "start": 88.929,
+      "end": 89.963,
+      "text": "el motivo poético"
+    },
+    {
+      "start": 89.975,
+      "end": 90.84,
+      "text": "parte de ella."
+    },
+    {
+      "start": 91.669,
+      "end": 92.27,
+      "text": "La cantiga de"
+    },
+    {
+      "start": 92.282,
+      "end": 92.631,
+      "text": "amigo,"
+    },
+    {
+      "start": 92.956,
+      "end": 93.965,
+      "text": "de raíz autóctona"
+    },
+    {
+      "start": 93.977,
+      "end": 94.566,
+      "text": "peninsular,"
+    },
+    {
+      "start": 94.879,
+      "end": 95.635,
+      "text": "invierte la voz"
+    },
+    {
+      "start": 95.648,
+      "end": 96.273,
+      "text": "enunciativa:"
+    },
+    {
+      "start": 96.585,
+      "end": 97.198,
+      "text": "habla una voz"
+    },
+    {
+      "start": 97.21,
+      "end": 98.147,
+      "text": "femenina que canta"
+    },
+    {
+      "start": 98.16,
+      "end": 98.604,
+      "text": "a su amigo"
+    },
+    {
+      "start": 98.617,
+      "end": 99.11,
+      "text": "ausente,"
+    },
+    {
+      "start": 99.386,
+      "end": 99.902,
+      "text": "a menudo en"
+    },
+    {
+      "start": 99.915,
+      "end": 100.515,
+      "text": "diálogo con la"
+    },
+    {
+      "start": 100.528,
+      "end": 100.865,
+      "text": "madre,"
+    },
+    {
+      "start": 101.141,
+      "end": 102.042,
+      "text": "con otras amigas"
+    },
+    {
+      "start": 102.054,
+      "end": 102.775,
+      "text": "o con elementos"
+    },
+    {
+      "start": 102.787,
+      "end": 103.605,
+      "text": "de la naturaleza,"
+    },
+    {
+      "start": 103.953,
+      "end": 104.518,
+      "text": "un género que"
+    },
+    {
+      "start": 104.53,
+      "end": 105.443,
+      "text": "cultivará con gran"
+    },
+    {
+      "start": 105.456,
+      "end": 106.236,
+      "text": "fama el nieto"
+    },
+    {
+      "start": 106.249,
+      "end": 107.187,
+      "text": "de Alfonso décimo,"
+    },
+    {
+      "start": 107.463,
+      "end": 108.087,
+      "text": "el rey Don"
+    },
+    {
+      "start": 108.1,
+      "end": 109.025,
+      "text": "Denís de Portugal."
+    },
+    {
+      "start": 110.546,
+      "end": 111.087,
+      "text": "La cantiga de"
+    },
+    {
+      "start": 111.099,
+      "end": 112.145,
+      "text": "escarnio y maldecir,"
+    },
+    {
+      "start": 112.469,
+      "end": 113.298,
+      "text": "emparentada con el"
+    },
+    {
+      "start": 113.31,
+      "end": 114.344,
+      "text": "sirventés occitano,"
+    },
+    {
+      "start": 114.56,
+      "end": 115.498,
+      "text": "abarca la sátira"
+    },
+    {
+      "start": 115.51,
+      "end": 115.895,
+      "text": "moral,"
+    },
+    {
+      "start": 116.135,
+      "end": 116.676,
+      "text": "política,"
+    },
+    {
+      "start": 116.856,
+      "end": 118.058,
+      "text": "literaria y personal."
+    },
+    {
+      "start": 118.898,
+      "end": 119.402,
+      "text": "El Arte de"
+    },
+    {
+      "start": 119.414,
+      "end": 120.231,
+      "text": "Trovar traza una"
+    },
+    {
+      "start": 120.244,
+      "end": 121.361,
+      "text": "frontera nítida entre"
+    },
+    {
+      "start": 121.373,
+      "end": 122.455,
+      "text": "sus dos vertientes:"
+    },
+    {
+      "start": 122.72,
+      "end": 123.597,
+      "text": "el escarnio ataca"
+    },
+    {
+      "start": 123.609,
+      "end": 124.439,
+      "text": "mediante palavras"
+    },
+    {
+      "start": 124.45,
+      "end": 125.303,
+      "text": "cubertas de doble"
+    },
+    {
+      "start": 125.316,
+      "end": 125.785,
+      "text": "sentido,"
+    },
+    {
+      "start": 126.037,
+      "end": 126.47,
+      "text": "un juego de"
+    },
+    {
+      "start": 126.482,
+      "end": 127.6,
+      "text": "equivocidad que oculta"
+    },
+    {
+      "start": 127.611,
+      "end": 128.428,
+      "text": "la intención bajo"
+    },
+    {
+      "start": 128.441,
+      "end": 129.21,
+      "text": "una apariencia"
+    },
+    {
+      "start": 129.222,
+      "end": 129.727,
+      "text": "inocente,"
+    },
+    {
+      "start": 129.991,
+      "end": 130.496,
+      "text": "mientras que el"
+    },
+    {
+      "start": 130.508,
+      "end": 131.686,
+      "text": "maldecir censura mais"
+    },
+    {
+      "start": 131.698,
+      "end": 132.527,
+      "text": "descubertamente,"
+    },
+    {
+      "start": 132.852,
+      "end": 133.766,
+      "text": "de manera abierta"
+    },
+    {
+      "start": 133.777,
+      "end": 134.234,
+      "text": "y directa,"
+    },
+    {
+      "start": 134.474,
+      "end": 135.52,
+      "text": "muchas veces nombrando"
+    },
+    {
+      "start": 135.532,
+      "end": 136.397,
+      "text": "al destinatario de"
+    },
+    {
+      "start": 136.41,
+      "end": 136.891,
+      "text": "la burla."
+    },
+    {
+      "start": 137.732,
+      "end": 138.344,
+      "text": "Con este mapa"
+    },
+    {
+      "start": 138.357,
+      "end": 139.078,
+      "text": "lingüístico,"
+    },
+    {
+      "start": 139.33,
+      "end": 140.352,
+      "text": "social y genérico"
+    },
+    {
+      "start": 140.364,
+      "end": 141.001,
+      "text": "establecido,"
+    },
+    {
+      "start": 141.145,
+      "end": 141.902,
+      "text": "podemos pasar al"
+    },
+    {
+      "start": 141.914,
+      "end": 142.803,
+      "text": "segundo bloque para"
+    },
+    {
+      "start": 142.816,
+      "end": 143.753,
+      "text": "ver cómo participa"
+    },
+    {
+      "start": 143.765,
+      "end": 144.595,
+      "text": "el propio Alfonso"
+    },
+    {
+      "start": 144.607,
+      "end": 145.46,
+      "text": "décimo de estos"
+    },
+    {
+      "start": 145.472,
+      "end": 146.458,
+      "text": "géneros seculares y"
+    },
+    {
+      "start": 146.47,
+      "end": 147.395,
+      "text": "cómo funciona por"
+    },
+    {
+      "start": 147.407,
+      "end": 148.165,
+      "text": "dentro el código"
+    },
+    {
+      "start": 148.176,
+      "end": 149.162,
+      "text": "del amor cortés."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Tres grandes cancioneros",
+      "start": 0.0,
+      "end": 7.632,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Cancioneros y Arte de Trovar",
+      "badgeSub": "Transmisión material y los tres géneros seculares",
+      "badgeAt": 1.07
+    },
+    {
+      "type": "duelo",
+      "chapter": "Ajuda vs. copias italianas",
+      "start": 7.632,
+      "end": 38.952,
+      "title": "Los tres <span>cancioneros</span>",
+      "left": {
+        "img": "assets/codice_cantigas.png",
+        "aura": "gold",
+        "title": "Cancioneiro da Ajuda",
+        "sub": "Peninsular (s. XIII-XIV) · Cantigas d'amor",
+        "at": 10.14
+      },
+      "right": {
+        "img": "assets/copista_renacentista.png",
+        "aura": "teal",
+        "title": "Biblioteca Nacional y Vaticana",
+        "sub": "Copias italianas de Colocci (s. XV-XVI)",
+        "at": 22.67
+      },
+      "arrow": {
+        "label": "Dos vías de copia",
+        "at": 20.79
+      },
+      "footer": {
+        "text": "CBN y CV transmiten las cantigas profanas de Alfonso X",
+        "at": 33.94
+      }
+    },
+    {
+      "type": "contraste",
+      "chapter": "Poliautoral vs. de autor",
+      "start": 38.952,
+      "end": 53.808,
+      "title": "Contraste <span>material</span>",
+      "verse": {
+        "text": "Compilaciones colectivas de múltiples autores frente al monumental cancionero exclusivo mariano",
+        "work": "Montoya Martínez (1988)",
+        "at": 41.03
+      },
+      "left": {
+        "img": "assets/copista_renacentista.png",
+        "aura": "night",
+        "title": "Cancioneros poliautorales",
+        "sub": "Lírica secular colectiva",
+        "at": 43.71,
+        "dimAt": 49.05
+      },
+      "right": {
+        "img": "assets/virgen_dorada.png",
+        "aura": "gold",
+        "title": "Cancionero de autor",
+        "sub": "Cantigas de Santa María",
+        "at": 48.16
+      },
+      "arrow": {
+        "label": "Diseño alfonsí",
+        "at": 46.97
+      }
+    },
+    {
+      "type": "foco",
+      "chapter": "El Arte de Trovar",
+      "start": 53.808,
+      "end": 75.768,
+      "title": "El tratado <span>Arte de Trovar</span>",
+      "img": "assets/codice_cantigas.png",
+      "aura": "gold",
+      "caption": {
+        "text": "Conservado al inicio del Cancioneiro da Biblioteca Nacional",
+        "at": 57.76
+      },
+      "arrowAt": 64.35,
+      "pill": {
+        "text": "Codifica 3 géneros seculares y omite las religiosas",
+        "at": 66.11
+      }
+    },
+    {
+      "type": "duelo",
+      "chapter": "Amor vs. Amigo",
+      "start": 75.768,
+      "end": 110.448,
+      "title": "Cantiga d'amor y <span>d'amigo</span>",
+      "left": {
+        "img": "assets/corona_corazon.png",
+        "aura": "crimson",
+        "title": "Cantiga d'amor",
+        "sub": "Yo masculino · «se moue a razom dela»",
+        "at": 79.24
+      },
+      "right": {
+        "img": "assets/doncella_mar.png",
+        "aura": "teal",
+        "title": "Cantiga d'amigo",
+        "sub": "Voz femenina autóctona · Don Denís",
+        "at": 93.11
+      },
+      "arrow": {
+        "label": "Invierte la voz",
+        "at": 91.03
+      },
+      "footer": {
+        "text": "Cansó occitana (él) frente a raíz peninsular (ella)",
+        "at": 104.9
+      }
+    },
+    {
+      "type": "bifurcacion",
+      "chapter": "Escarnho e mal dizer",
+      "start": 110.448,
+      "end": 150.216,
+      "title": "Sátira: <span>dos vertientes</span>",
+      "origin": {
+        "img": "assets/mascara_satira.png",
+        "aura": "crimson",
+        "title": "Escarnho e mal dizer",
+        "sub": "Emparentada con el sirventés occitano",
+        "at": 112.83
+      },
+      "splitAt": 121.58,
+      "left": {
+        "img": "assets/mascara_satira.png",
+        "aura": "gold",
+        "title": "Escarnho",
+        "sub": "«Palavras cubertas» · Doble sentido",
+        "at": 123.97
+      },
+      "right": {
+        "img": "assets/copista_renacentista.png",
+        "aura": "crimson",
+        "title": "Mal dizer",
+        "sub": "«Mais descubertamente» · Ataque directo",
+        "at": 131.92
+      },
+      "pill": {
+        "text": "Mapa listo -> Bloque 2: Alfonso secular y amor cortés",
+        "at": 142.26
+      }
+    }
+  ]
+}

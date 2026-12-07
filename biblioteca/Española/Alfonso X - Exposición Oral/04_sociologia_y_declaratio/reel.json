@@ -1,0 +1,717 @@
+{
+  "id": "alfonso_expo_04_sociologia_y_declaratio",
+  "title": "04 · Sociología y Declaratio de Alfonso X",
+  "work": "Bloque 1 · Oficios cortesanos",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Carlos Alvar (1999) · Guiraut Riquier (1274)",
+  "duration": 114.6,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.675,
+      "text": "Para comprender"
+    },
+    {
+      "start": 0.687,
+      "end": 1.648,
+      "text": "quiénes sostenían esta"
+    },
+    {
+      "start": 1.661,
+      "end": 2.55,
+      "text": "práctica poética"
+    },
+    {
+      "start": 2.562,
+      "end": 3.571,
+      "text": "conviene descartar la"
+    },
+    {
+      "start": 3.584,
+      "end": 4.641,
+      "text": "imagen romántica del"
+    },
+    {
+      "start": 4.653,
+      "end": 5.567,
+      "text": "joven errante con"
+    },
+    {
+      "start": 5.579,
+      "end": 6.3,
+      "text": "un laúd bajo"
+    },
+    {
+      "start": 6.312,
+      "end": 6.793,
+      "text": "el brazo."
+    },
+    {
+      "start": 8.282,
+      "end": 9.256,
+      "text": "Carlos Alvar muestra"
+    },
+    {
+      "start": 9.268,
+      "end": 9.76,
+      "text": "que entre los"
+    },
+    {
+      "start": 9.772,
+      "end": 10.613,
+      "text": "aproximadamente"
+    },
+    {
+      "start": 10.626,
+      "end": 11.516,
+      "text": "trescientos cincuenta"
+    },
+    {
+      "start": 11.527,
+      "end": 12.537,
+      "text": "trovadores occitanos"
+    },
+    {
+      "start": 12.549,
+      "end": 13.643,
+      "text": "documentados figuran"
+    },
+    {
+      "start": 13.655,
+      "end": 14.399,
+      "text": "al menos cinco"
+    },
+    {
+      "start": 14.412,
+      "end": 14.881,
+      "text": "reyes,"
+    },
+    {
+      "start": 15.121,
+      "end": 15.71,
+      "text": "marqueses,"
+    },
+    {
+      "start": 15.938,
+      "end": 16.6,
+      "text": "diez condes,"
+    },
+    {
+      "start": 16.936,
+      "end": 17.813,
+      "text": "cinco vizcondes,"
+    },
+    {
+      "start": 18.078,
+      "end": 18.666,
+      "text": "más de veinte"
+    },
+    {
+      "start": 18.679,
+      "end": 19.833,
+      "text": "señores de castillos,"
+    },
+    {
+      "start": 20.071,
+      "end": 21.057,
+      "text": "clérigos de distinta"
+    },
+    {
+      "start": 21.069,
+      "end": 21.586,
+      "text": "jerarquía,"
+    },
+    {
+      "start": 21.802,
+      "end": 22.883,
+      "text": "mercaderes burgueses y"
+    },
+    {
+      "start": 22.896,
+      "end": 23.665,
+      "text": "también poetas de"
+    },
+    {
+      "start": 23.677,
+      "end": 24.47,
+      "text": "origen humilde que"
+    },
+    {
+      "start": 24.482,
+      "end": 24.999,
+      "text": "ascendieron"
+    },
+    {
+      "start": 25.011,
+      "end": 26.177,
+      "text": "socialmente gracias a"
+    },
+    {
+      "start": 26.189,
+      "end": 26.742,
+      "text": "su oficio."
+    },
+    {
+      "start": 27.571,
+      "end": 28.761,
+      "text": "La poesía trovadoresca"
+    },
+    {
+      "start": 28.773,
+      "end": 29.302,
+      "text": "funciona,"
+    },
+    {
+      "start": 29.506,
+      "end": 30.12,
+      "text": "ante todo,"
+    },
+    {
+      "start": 30.42,
+      "end": 31.417,
+      "text": "como una institución"
+    },
+    {
+      "start": 31.429,
+      "end": 32.318,
+      "text": "aristocrática y"
+    },
+    {
+      "start": 32.331,
+      "end": 32.98,
+      "text": "cortesana."
+    },
+    {
+      "start": 34.514,
+      "end": 35.211,
+      "text": "Hacia el siglo"
+    },
+    {
+      "start": 35.223,
+      "end": 35.548,
+      "text": "trece,"
+    },
+    {
+      "start": 35.812,
+      "end": 36.569,
+      "text": "la proliferación de"
+    },
+    {
+      "start": 36.581,
+      "end": 37.663,
+      "text": "cantores e intérpretes"
+    },
+    {
+      "start": 37.675,
+      "end": 38.757,
+      "text": "generó confusión sobre"
+    },
+    {
+      "start": 38.769,
+      "end": 39.538,
+      "text": "los títulos y"
+    },
+    {
+      "start": 39.55,
+      "end": 40.427,
+      "text": "las jerarquías de"
+    },
+    {
+      "start": 40.44,
+      "end": 41.233,
+      "text": "cada oficio."
+    },
+    {
+      "start": 42.06,
+      "end": 42.818,
+      "text": "En mil doscientos"
+    },
+    {
+      "start": 42.829,
+      "end": 43.599,
+      "text": "setenta y cuatro,"
+    },
+    {
+      "start": 43.911,
+      "end": 44.344,
+      "text": "uno de los"
+    },
+    {
+      "start": 44.356,
+      "end": 45.09,
+      "text": "últimos grandes"
+    },
+    {
+      "start": 45.101,
+      "end": 46.231,
+      "text": "trovadores occitanos,"
+    },
+    {
+      "start": 46.435,
+      "end": 47.217,
+      "text": "Guiraut Riquier,"
+    },
+    {
+      "start": 47.541,
+      "end": 48.635,
+      "text": "dirige una Supplicatio"
+    },
+    {
+      "start": 48.647,
+      "end": 49.488,
+      "text": "al propio Alfonso"
+    },
+    {
+      "start": 49.5,
+      "end": 50.33,
+      "text": "décimo el Sabio,"
+    },
+    {
+      "start": 50.654,
+      "end": 51.567,
+      "text": "reconociéndolo como"
+    },
+    {
+      "start": 51.579,
+      "end": 52.288,
+      "text": "autoridad en la"
+    },
+    {
+      "start": 52.301,
+      "end": 52.71,
+      "text": "materia,"
+    },
+    {
+      "start": 53.022,
+      "end": 53.791,
+      "text": "para pedirle que"
+    },
+    {
+      "start": 53.803,
+      "end": 55.017,
+      "text": "delimite con claridad"
+    },
+    {
+      "start": 55.029,
+      "end": 55.978,
+      "text": "cada categoría."
+    },
+    {
+      "start": 56.82,
+      "end": 57.649,
+      "text": "En su Declaratio,"
+    },
+    {
+      "start": 57.962,
+      "end": 58.755,
+      "text": "Alfonso décimo"
+    },
+    {
+      "start": 58.767,
+      "end": 59.44,
+      "text": "responde que en"
+    },
+    {
+      "start": 59.452,
+      "end": 60.51,
+      "text": "las cortes hispánicas"
+    },
+    {
+      "start": 60.522,
+      "end": 61.207,
+      "text": "los nombres ya"
+    },
+    {
+      "start": 61.219,
+      "end": 62.397,
+      "text": "están bien fijados."
+    },
+    {
+      "start": 63.938,
+      "end": 64.611,
+      "text": "Los juglares son"
+    },
+    {
+      "start": 64.623,
+      "end": 65.272,
+      "text": "los intérpretes"
+    },
+    {
+      "start": 65.284,
+      "end": 66.281,
+      "text": "cortesanos que tocan"
+    },
+    {
+      "start": 66.294,
+      "end": 67.411,
+      "text": "instrumentos y cantan"
+    },
+    {
+      "start": 67.424,
+      "end": 68.518,
+      "text": "composiciones ajenas"
+    },
+    {
+      "start": 68.529,
+      "end": 69.275,
+      "text": "con cortesía en"
+    },
+    {
+      "start": 69.287,
+      "end": 69.936,
+      "text": "los palacios,"
+    },
+    {
+      "start": 70.188,
+      "end": 71.101,
+      "text": "diferenciados de los"
+    },
+    {
+      "start": 71.114,
+      "end": 72.147,
+      "text": "cazurros o bufones"
+    },
+    {
+      "start": 72.159,
+      "end": 72.952,
+      "text": "callejeros y de"
+    },
+    {
+      "start": 72.964,
+      "end": 73.794,
+      "text": "los remedadores,"
+    },
+    {
+      "start": 74.056,
+      "end": 74.886,
+      "text": "dedicados a la"
+    },
+    {
+      "start": 74.898,
+      "end": 75.98,
+      "text": "imitación vulgar."
+    },
+    {
+      "start": 76.809,
+      "end": 77.458,
+      "text": "Los segreles,"
+    },
+    {
+      "start": 77.722,
+      "end": 78.648,
+      "text": "llamados segreres en"
+    },
+    {
+      "start": 78.66,
+      "end": 79.585,
+      "text": "galaicoportugués,"
+    },
+    {
+      "start": 79.765,
+      "end": 80.932,
+      "text": "constituyen una figura"
+    },
+    {
+      "start": 80.943,
+      "end": 81.556,
+      "text": "propia de las"
+    },
+    {
+      "start": 81.568,
+      "end": 82.602,
+      "text": "cortes peninsulares"
+    },
+    {
+      "start": 82.614,
+      "end": 83.203,
+      "text": "que reúne la"
+    },
+    {
+      "start": 83.215,
+      "end": 84.417,
+      "text": "composición poética y"
+    },
+    {
+      "start": 84.429,
+      "end": 85.198,
+      "text": "la interpretación"
+    },
+    {
+      "start": 85.21,
+      "end": 85.943,
+      "text": "profesional al"
+    },
+    {
+      "start": 85.955,
+      "end": 86.652,
+      "text": "servicio de los"
+    },
+    {
+      "start": 86.665,
+      "end": 87.242,
+      "text": "señores."
+    },
+    {
+      "start": 88.083,
+      "end": 88.84,
+      "text": "Los trobadores son"
+    },
+    {
+      "start": 88.852,
+      "end": 89.825,
+      "text": "quienes componen tanto"
+    },
+    {
+      "start": 89.838,
+      "end": 90.438,
+      "text": "la letra como"
+    },
+    {
+      "start": 90.451,
+      "end": 91.039,
+      "text": "la música de"
+    },
+    {
+      "start": 91.052,
+      "end": 91.797,
+      "text": "las cantigas y"
+    },
+    {
+      "start": 91.809,
+      "end": 92.806,
+      "text": "merecen mayor honor"
+    },
+    {
+      "start": 92.818,
+      "end": 93.744,
+      "text": "que los juglares."
+    },
+    {
+      "start": 94.585,
+      "end": 95.246,
+      "text": "Los doctores en"
+    },
+    {
+      "start": 95.258,
+      "end": 96.051,
+      "text": "trovar ocupan la"
+    },
+    {
+      "start": 96.064,
+      "end": 96.58,
+      "text": "cima de la"
+    },
+    {
+      "start": 96.592,
+      "end": 97.121,
+      "text": "jerarquía:"
+    },
+    {
+      "start": 97.446,
+      "end": 98.179,
+      "text": "son los maestros"
+    },
+    {
+      "start": 98.191,
+      "end": 98.804,
+      "text": "que dominan el"
+    },
+    {
+      "start": 98.816,
+      "end": 99.297,
+      "text": "saber y el"
+    },
+    {
+      "start": 99.309,
+      "end": 100.318,
+      "text": "sentido necesarios"
+    },
+    {
+      "start": 100.33,
+      "end": 100.967,
+      "text": "para enseñar el"
+    },
+    {
+      "start": 100.979,
+      "end": 101.677,
+      "text": "arte de cantar"
+    },
+    {
+      "start": 101.689,
+      "end": 102.518,
+      "text": "el amor cortés"
+    },
+    {
+      "start": 102.53,
+      "end": 103.239,
+      "text": "y las hazañas"
+    },
+    {
+      "start": 103.251,
+      "end": 103.768,
+      "text": "nobles."
+    },
+    {
+      "start": 104.609,
+      "end": 105.319,
+      "text": "Esta intervención"
+    },
+    {
+      "start": 105.33,
+      "end": 106.484,
+      "text": "legislativa demuestra"
+    },
+    {
+      "start": 106.496,
+      "end": 107.097,
+      "text": "hasta qué punto"
+    },
+    {
+      "start": 107.109,
+      "end": 108.408,
+      "text": "Alfonso décimo conocía"
+    },
+    {
+      "start": 108.419,
+      "end": 109.092,
+      "text": "desde adentro la"
+    },
+    {
+      "start": 109.104,
+      "end": 110.018,
+      "text": "estructura social y"
+    },
+    {
+      "start": 110.03,
+      "end": 111.244,
+      "text": "simbólica del universo"
+    },
+    {
+      "start": 111.256,
+      "end": 112.422,
+      "text": "trovadoresco que luego"
+    },
+    {
+      "start": 112.434,
+      "end": 113.455,
+      "text": "iba a reescribir."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Adiós al mito romántico",
+      "start": 0.0,
+      "end": 8.184,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Sociología cortesana",
+      "badgeSub": "Quiénes sostenían la poesía trovadoresca",
+      "badgeAt": 1.23
+    },
+    {
+      "type": "constelacion",
+      "chapter": "350 trovadores documentados",
+      "start": 8.184,
+      "end": 34.416,
+      "title": "Institución <span>aristocrática</span>",
+      "core": {
+        "img": "assets/rey_alfonso_trono.png",
+        "aura": "gold",
+        "title": "~350 trovadores",
+        "sub": "Carlos Alvar (1999)",
+        "at": 10.81
+      },
+      "satellites": [
+        {
+          "label": "Alta nobleza",
+          "sub": "5 reyes, marqueses, 10 condes, 5 vizcondes",
+          "at": 15.0
+        },
+        {
+          "label": "Señores y clérigos",
+          "sub": "Más de 20 señores de castillos y clérigos",
+          "at": 20.25
+        },
+        {
+          "label": "Burgueses",
+          "sub": "Mercaderes integrados a la corte",
+          "at": 24.45
+        },
+        {
+          "label": "Ascenso social",
+          "sub": "Poetas de origen humilde por su oficio",
+          "at": 27.6,
+          "highlightAt": 30.74
+        }
+      ],
+      "pill": {
+        "text": "Práctica aristocrática y cortesana, nunca errante",
+        "at": 31.27
+      }
+    },
+    {
+      "type": "dialogo",
+      "chapter": "Supplicatio y Declaratio (1274)",
+      "start": 34.416,
+      "end": 63.84,
+      "title": "El pedido de <span>1274</span>",
+      "turns": [
+        {
+          "voice": "Guiraut Riquier · Supplicatio",
+          "img": "assets/guiraut_riquier.png",
+          "aura": "teal",
+          "text": "Pide a Alfonso X delimitar títulos y jerarquías ante la confusión de oficios.",
+          "note": "Lo reconoce como máxima autoridad poética",
+          "at": 40.89
+        },
+        {
+          "voice": "Alfonso X · Declaratio",
+          "img": "assets/rey_alfonso_trono.png",
+          "aura": "gold",
+          "text": "Responde que en las cortes hispánicas cada categoría tiene su nombre fijado.",
+          "note": "Legislación simbólica del oficio",
+          "at": 54.42
+        }
+      ]
+    },
+    {
+      "type": "clave",
+      "chapter": "Las 4 categorías hispánicas",
+      "start": 63.84,
+      "end": 114.6,
+      "critic": "Declaratio de Alfonso X (Alvar, pp. 27–29)",
+      "img": "assets/doctor_trovar.png",
+      "aura": "gold",
+      "title": "Jerarquía de <span>oficios</span>",
+      "points": [
+        {
+          "label": "Juglares",
+          "text": "Intérpretes cortesanos de obras ajenas (distintos de cazurros y remedadores)",
+          "at": 65.87
+        },
+        {
+          "label": "Segreles (segreres)",
+          "text": "Figura peninsular: composición e interpretación profesional",
+          "at": 78.05
+        },
+        {
+          "label": "Trobadores",
+          "text": "Componen letra y música; merecen mayor honor que los juglares",
+          "at": 89.22
+        },
+        {
+          "label": "Doctores en trovar",
+          "text": "Cima: maestros con saber y sentido del amor cortés y hazañas",
+          "at": 98.36
+        }
+      ],
+      "pill": {
+        "text": "Alfonso X legisla desde adentro el sistema que reescribirá",
+        "at": 107.49
+      }
+    }
+  ]
+}

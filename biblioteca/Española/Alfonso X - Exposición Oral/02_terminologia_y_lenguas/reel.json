@@ -1,0 +1,564 @@
+{
+  "id": "alfonso_expo_02_terminologia_y_lenguas",
+  "title": "02 · Terminología y reparto de lenguas",
+  "work": "Bloque 1 · Sistema secular",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Disalvo (Clase 6) · Montoya Martínez",
+  "duration": 82.392,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.627,
+      "text": "Para entrar en"
+    },
+    {
+      "start": 0.639,
+      "end": 1.721,
+      "text": "este universo conviene"
+    },
+    {
+      "start": 1.733,
+      "end": 2.61,
+      "text": "hacer primero dos"
+    },
+    {
+      "start": 2.622,
+      "end": 3.283,
+      "text": "precisiones de"
+    },
+    {
+      "start": 3.295,
+      "end": 4.004,
+      "text": "vocabulario."
+    },
+    {
+      "start": 4.844,
+      "end": 5.3,
+      "text": "En la Edad"
+    },
+    {
+      "start": 5.312,
+      "end": 5.624,
+      "text": "Media,"
+    },
+    {
+      "start": 5.974,
+      "end": 6.779,
+      "text": "hablar de poesía"
+    },
+    {
+      "start": 6.791,
+      "end": 7.428,
+      "text": "lírica o de"
+    },
+    {
+      "start": 7.44,
+      "end": 8.257,
+      "text": "poeta remite a"
+    },
+    {
+      "start": 8.269,
+      "end": 9.519,
+      "text": "categorías modernas o"
+    },
+    {
+      "start": 9.531,
+      "end": 10.589,
+      "text": "tardomedievales."
+    },
+    {
+      "start": 12.098,
+      "end": 12.65,
+      "text": "En el ámbito"
+    },
+    {
+      "start": 12.663,
+      "end": 13.817,
+      "text": "cortesano peninsular"
+    },
+    {
+      "start": 13.829,
+      "end": 14.611,
+      "text": "del siglo trece,"
+    },
+    {
+      "start": 14.887,
+      "end": 15.896,
+      "text": "la composición cantada"
+    },
+    {
+      "start": 15.908,
+      "end": 16.69,
+      "text": "que unía letra"
+    },
+    {
+      "start": 16.701,
+      "end": 17.326,
+      "text": "y música se"
+    },
+    {
+      "start": 17.338,
+      "end": 18.36,
+      "text": "llamaba directamente"
+    },
+    {
+      "start": 18.372,
+      "end": 18.817,
+      "text": "cantiga,"
+    },
+    {
+      "start": 18.985,
+      "end": 19.31,
+      "text": "y quien la"
+    },
+    {
+      "start": 19.322,
+      "end": 20.283,
+      "text": "componía era el"
+    },
+    {
+      "start": 20.295,
+      "end": 20.824,
+      "text": "trobador."
+    },
+    {
+      "start": 21.651,
+      "end": 22.444,
+      "text": "Del mismo modo,"
+    },
+    {
+      "start": 22.625,
+      "end": 23.322,
+      "text": "para referirse a"
+    },
+    {
+      "start": 23.334,
+      "end": 24.115,
+      "text": "las composiciones"
+    },
+    {
+      "start": 24.127,
+      "end": 24.932,
+      "text": "ajenas al ámbito"
+    },
+    {
+      "start": 24.945,
+      "end": 26.17,
+      "text": "religioso resulta más"
+    },
+    {
+      "start": 26.183,
+      "end": 26.928,
+      "text": "preciso hablar de"
+    },
+    {
+      "start": 26.94,
+      "end": 27.985,
+      "text": "cantigas seculares o"
+    },
+    {
+      "start": 27.998,
+      "end": 29.019,
+      "text": "cortesanas antes que"
+    },
+    {
+      "start": 29.031,
+      "end": 30.221,
+      "text": "de cantigas profanas,"
+    },
+    {
+      "start": 30.474,
+      "end": 31.086,
+      "text": "porque el término"
+    },
+    {
+      "start": 31.099,
+      "end": 32.192,
+      "text": "seculares describe de"
+    },
+    {
+      "start": 32.204,
+      "end": 33.082,
+      "text": "manera directa su"
+    },
+    {
+      "start": 33.094,
+      "end": 34.079,
+      "text": "carácter mundano y"
+    },
+    {
+      "start": 34.091,
+      "end": 34.8,
+      "text": "palaciego."
+    },
+    {
+      "start": 36.338,
+      "end": 36.83,
+      "text": "En la corte"
+    },
+    {
+      "start": 36.843,
+      "end": 37.805,
+      "text": "de Fernando tercero"
+    },
+    {
+      "start": 37.816,
+      "end": 38.477,
+      "text": "y sobre todo"
+    },
+    {
+      "start": 38.489,
+      "end": 38.73,
+      "text": "en la de"
+    },
+    {
+      "start": 38.742,
+      "end": 39.655,
+      "text": "Alfonso décimo el"
+    },
+    {
+      "start": 39.667,
+      "end": 40.653,
+      "text": "Sabio se consolida"
+    },
+    {
+      "start": 40.665,
+      "end": 41.735,
+      "text": "un reparto funcional"
+    },
+    {
+      "start": 41.747,
+      "end": 42.336,
+      "text": "de las lenguas"
+    },
+    {
+      "start": 42.348,
+      "end": 43.068,
+      "text": "que ordena toda"
+    },
+    {
+      "start": 43.081,
+      "end": 43.706,
+      "text": "la producción"
+    },
+    {
+      "start": 43.718,
+      "end": 44.211,
+      "text": "cultural."
+    },
+    {
+      "start": 45.05,
+      "end": 45.603,
+      "text": "Para la prosa"
+    },
+    {
+      "start": 45.615,
+      "end": 46.216,
+      "text": "jurídica,"
+    },
+    {
+      "start": 46.42,
+      "end": 47.31,
+      "text": "historiográfica y"
+    },
+    {
+      "start": 47.322,
+      "end": 47.935,
+      "text": "científica,"
+    },
+    {
+      "start": 48.235,
+      "end": 49.413,
+      "text": "la cancillería alfonsí"
+    },
+    {
+      "start": 49.425,
+      "end": 50.531,
+      "text": "impulsa el castellano"
+    },
+    {
+      "start": 50.543,
+      "end": 50.928,
+      "text": "drecho,"
+    },
+    {
+      "start": 51.192,
+      "end": 51.901,
+      "text": "que reemplaza al"
+    },
+    {
+      "start": 51.913,
+      "end": 52.802,
+      "text": "latín como lengua"
+    },
+    {
+      "start": 52.815,
+      "end": 53.391,
+      "text": "del saber y"
+    },
+    {
+      "start": 53.403,
+      "end": 54.053,
+      "text": "del gobierno."
+    },
+    {
+      "start": 54.894,
+      "end": 55.567,
+      "text": "Para la poesía"
+    },
+    {
+      "start": 55.579,
+      "end": 56.493,
+      "text": "cantada de corte,"
+    },
+    {
+      "start": 56.757,
+      "end": 57.298,
+      "text": "en cambio,"
+    },
+    {
+      "start": 57.61,
+      "end": 58.115,
+      "text": "la lengua de"
+    },
+    {
+      "start": 58.127,
+      "end": 59.161,
+      "text": "prestigio en Castilla,"
+    },
+    {
+      "start": 59.461,
+      "end": 60.279,
+      "text": "León y Portugal"
+    },
+    {
+      "start": 60.29,
+      "end": 60.519,
+      "text": "es el"
+    },
+    {
+      "start": 60.531,
+      "end": 61.432,
+      "text": "galaicoportugués,"
+    },
+    {
+      "start": 61.709,
+      "end": 62.478,
+      "text": "una única lengua"
+    },
+    {
+      "start": 62.49,
+      "end": 63.38,
+      "text": "común que conserva"
+    },
+    {
+      "start": 63.391,
+      "end": 64.136,
+      "text": "su unidad hasta"
+    },
+    {
+      "start": 64.149,
+      "end": 64.677,
+      "text": "fines de la"
+    },
+    {
+      "start": 64.69,
+      "end": 65.351,
+      "text": "Edad Media."
+    },
+    {
+      "start": 66.842,
+      "end": 67.623,
+      "text": "Las composiciones"
+    },
+    {
+      "start": 67.635,
+      "end": 68.284,
+      "text": "religiosas en"
+    },
+    {
+      "start": 68.296,
+      "end": 69.222,
+      "text": "castellano de ese"
+    },
+    {
+      "start": 69.234,
+      "end": 69.895,
+      "text": "mismo siglo,"
+    },
+    {
+      "start": 70.171,
+      "end": 70.953,
+      "text": "como los Milagros"
+    },
+    {
+      "start": 70.965,
+      "end": 71.662,
+      "text": "de Nuestra Señora"
+    },
+    {
+      "start": 71.674,
+      "end": 72.323,
+      "text": "de Gonzalo de"
+    },
+    {
+      "start": 72.335,
+      "end": 72.804,
+      "text": "Berceo,"
+    },
+    {
+      "start": 73.104,
+      "end": 73.789,
+      "text": "pertenecen a la"
+    },
+    {
+      "start": 73.801,
+      "end": 74.919,
+      "text": "narrativa clerical en"
+    },
+    {
+      "start": 74.931,
+      "end": 75.844,
+      "text": "cuaderna vía del"
+    },
+    {
+      "start": 75.857,
+      "end": 76.854,
+      "text": "mester de clerecía,"
+    },
+    {
+      "start": 77.093,
+      "end": 77.609,
+      "text": "mientras que el"
+    },
+    {
+      "start": 77.621,
+      "end": 78.439,
+      "text": "canto cortesano"
+    },
+    {
+      "start": 78.451,
+      "end": 79.605,
+      "text": "pertenece por completo"
+    },
+    {
+      "start": 79.617,
+      "end": 80.194,
+      "text": "al espacio"
+    },
+    {
+      "start": 80.206,
+      "end": 81.24,
+      "text": "galaicoportugués."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "chapter": "Precisiones previas",
+      "start": 0.0,
+      "end": 12.0,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Bloque 1 · Precisión y lenguas",
+      "badgeSub": "Vocabulario medieval y corte alfonsí",
+      "badgeAt": 1.44
+    },
+    {
+      "type": "bifurcacion",
+      "chapter": "Cantiga, trobador y secular",
+      "start": 12.0,
+      "end": 36.24,
+      "title": "Vocabulario del <span>siglo XIII</span>",
+      "origin": {
+        "img": "assets/lira_secular.png",
+        "aura": "gold",
+        "title": "Cantiga y trobador",
+        "sub": "Letra + música · Autor cortesano",
+        "at": 13.94
+      },
+      "splitAt": 22.91,
+      "left": {
+        "img": "assets/juglar_instrumento.png",
+        "aura": "teal",
+        "title": "Seculares / cortesanas",
+        "sub": "Carácter mundano y palaciego",
+        "at": 24.6
+      },
+      "right": {
+        "img": "assets/doctor_trovar.png",
+        "aura": "night",
+        "title": "Antes que «profanas»",
+        "sub": "Precisión terminológica de cátedra",
+        "at": 27.76,
+        "dimAt": 31.39
+      },
+      "pill": {
+        "text": "Cantiga = texto + melodía · Trobador = compositor",
+        "at": 31.88
+      }
+    },
+    {
+      "type": "duelo",
+      "chapter": "Reparto funcional de lenguas",
+      "start": 36.24,
+      "end": 66.744,
+      "title": "Dos lenguas en la <span>corte</span>",
+      "left": {
+        "img": "assets/rey_alfonso_trono.png",
+        "aura": "gold",
+        "title": "Castellano drecho",
+        "sub": "Prosa jurídica, historia y ciencia",
+        "at": 43.87
+      },
+      "right": {
+        "img": "assets/codice_cantigas.png",
+        "aura": "teal",
+        "title": "Galaicoportugués",
+        "sub": "Lírica cortesana en Castilla, León y Portugal",
+        "at": 54.54
+      },
+      "arrow": {
+        "label": "Reparto funcional",
+        "at": 51.49
+      },
+      "footer": {
+        "text": "Una lengua común unificada hasta fines de la Edad Media",
+        "at": 61.86
+      }
+    },
+    {
+      "type": "contraste",
+      "chapter": "Clerecía vs. canto cortesano",
+      "start": 66.744,
+      "end": 82.392,
+      "title": "Berceo frente al <span>canto cortesano</span>",
+      "verse": {
+        "text": "Milagros de Nuestra Señora (Gonzalo de Berceo): narrativa clerical en cuaderna vía",
+        "work": "Mester de clerecía · Siglo XIII",
+        "at": 69.09
+      },
+      "left": {
+        "img": "assets/doctor_trovar.png",
+        "aura": "night",
+        "title": "Castellano · Clerecía",
+        "sub": "Verso narrativo clerical",
+        "at": 72.22,
+        "dimAt": 78.01
+      },
+      "right": {
+        "img": "assets/lira_secular.png",
+        "aura": "gold",
+        "title": "Galaicoportugués",
+        "sub": "Espacio del canto cortesano",
+        "at": 76.92
+      },
+      "arrow": {
+        "label": "Frontera de género",
+        "at": 75.35
+      }
+    }
+  ]
+}
