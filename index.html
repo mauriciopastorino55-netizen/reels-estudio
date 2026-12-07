@@ -505,7 +505,8 @@
     .scene-title span { color: var(--gold); }
 
     .poster-wrap {
-      position: relative; width: 90%; aspect-ratio: 3 / 4; border-radius: 10px;
+      position: relative; width: calc(100% + 12px); max-width: calc(100vw - 8px);
+      aspect-ratio: 3 / 4; max-height: 100%; border-radius: 12px;
       box-shadow: -3px -3px 0 0 rgba(98, 184, 168, 0.52), 3px 3px 0 0 rgba(230, 184, 92, 0.52), 0 20px 50px rgba(0, 0, 0, 0.52);
       overflow: hidden; background: #0a0f18;
     }
@@ -514,12 +515,12 @@
     .poster-badge {
       position: absolute; top: 14px; left: 50%; transform: translateX(-50%) translateY(-8px);
       background: rgba(12, 16, 24, 0.86); border: 1px solid rgba(230, 184, 92, 0.45); color: #f2eee6;
-      padding: 8px 16px; border-radius: 99px; text-align: center; white-space: nowrap;
+      padding: 8px 16px; border-radius: 99px; text-align: center; white-space: nowrap; max-width: 94%;
       box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45); opacity: 0; transition: opacity 0.55s ease, transform 0.55s ease;
     }
     .poster-badge.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-    .poster-badge strong { display: block; font-family: Georgia, serif; font-size: 17px; color: #e6b85c; }
-    .poster-badge small { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #b7c2d4; }
+    .poster-badge strong { display: block; font-family: Georgia, serif; font-size: 19px; color: #e6b85c; }
+    .poster-badge small { font-size: 12px; letter-spacing: 0.07em; text-transform: uppercase; color: #c7d2e4; }
 
     .duo-stage { width: 100%; display: grid; grid-template-columns: 1fr 42px 1fr; align-items: center; gap: 4px; margin: 6px 0 16px; }
     .actor {
@@ -964,8 +965,8 @@
 
       .poster-wrap {
         width: auto;
-        height: min(56dvh, 450px);
-        max-width: 90%;
+        height: min(68dvh, 580px);
+        max-width: 94%;
       }
 
       .poster-badge strong { font-size: 20px; }

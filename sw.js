@@ -1,4 +1,4 @@
-const CACHE_NAME = "reels-estudio-v16";
+const CACHE_NAME = "reels-estudio-v17";
 const CORE_ASSETS = [
   "./",
   "./index.html",
