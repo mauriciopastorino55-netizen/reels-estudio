@@ -904,6 +904,149 @@
     .seg-group { display: inline-flex; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 3px; gap: 3px; }
     .seg-btn { border: none; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 650; padding: 6px 10px; border-radius: 7px; cursor: pointer; }
     .seg-btn.active { background: var(--gold-soft); color: var(--gold); }
+
+    .desktop-only { display: none !important; }
+
+    /* =========================================================
+       MODO ESCRITORIO / PC (>= 860px): APROVECHAR TODO EL ANCHO
+       ========================================================= */
+    @media (min-width: 860px) {
+      .desktop-only { display: inline-flex !important; }
+
+      /* Vista Inicio en grilla multi-columna */
+      .home-view {
+        max-width: min(1180px, 94vw);
+        padding: 24px 28px 20px;
+        gap: 16px;
+      }
+      .home-title { font-size: 28px; }
+      .deck-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+        align-content: start;
+        gap: 12px;
+      }
+      .empty-state { grid-column: 1 / -1; }
+
+      /* Reproductor expandido a pantalla ancha */
+      .reel-shell {
+        width: min(96vw, 1280px);
+        height: min(94dvh, 860px);
+        border-radius: 22px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      html[data-theme="light"] .reel-shell { border-color: var(--border); }
+
+      .feed-hud-top { top: 16px; left: 22px; right: 22px; }
+      .hud-author { max-width: 360px; font-size: 12.5px; padding: 6px 14px; }
+
+      .desktop-nav-rail {
+        position: absolute;
+        right: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 45;
+        display: flex !important;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .desktop-nav-rail .hud-btn {
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        font-size: 13px;
+      }
+
+      /* Escenas expandidas y escaladas */
+      .scene { padding: 72px 74px 148px; }
+      .scene-title { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 22px; }
+
+      .poster-wrap {
+        width: auto;
+        height: min(56dvh, 450px);
+        max-width: 90%;
+      }
+
+      .duo-stage {
+        max-width: 820px;
+        grid-template-columns: 1fr 74px 1fr;
+        gap: 18px;
+        margin: 8px 0 20px;
+      }
+      .sprite-medallion { width: 176px; height: 176px; margin-bottom: 12px; }
+      .sprite-img { width: 156px; height: 156px; }
+      .sprite-medallion.large { width: 230px; height: 230px; }
+      .sprite-medallion.large .sprite-img { width: 205px; height: 205px; }
+      .actor-title { font-size: 17px; }
+      .actor-sub { font-size: 13.5px; }
+      .bridge-arrow svg { width: 58px; height: 26px; }
+      .bridge-label { font-size: 11px; }
+
+      .foco-caption { font-size: 19px; }
+
+      .ladder { max-width: 600px; gap: 10px; }
+      .ladder-step { padding: 12px 18px; gap: 16px; }
+      .ladder-thumb { width: 62px; height: 62px; }
+      .ladder-name { font-size: 16.5px; }
+      .ladder-sub { font-size: 13.5px; }
+
+      .chase-stage { max-width: 720px; height: 340px; }
+
+      .verse-box { max-width: 780px; padding: 16px 22px; margin-bottom: 14px; }
+      .verse-box p { font-size: 18px; }
+      .verse-box small { font-size: 12px; }
+
+      .tag-pill { font-size: 14px; padding: 8px 18px; }
+      .critics-footer { font-size: 13px; padding: 7px 16px; }
+
+      .dialogue-stack { max-width: 700px; gap: 12px; }
+      .dialogue-turn { padding: 13px 16px; gap: 16px; }
+      .dialogue-thumb-wrap { width: 78px; height: 78px; }
+      .dialogue-thumb { width: 68px; height: 68px; }
+      .dialogue-text { font-size: 16.5px; }
+      .dialogue-note { font-size: 12.5px; }
+
+      .clave-head { max-width: 720px; gap: 18px; }
+      .clave-points { max-width: 720px; gap: 10px; }
+      .clave-point { padding: 12px 16px; }
+      .clave-point strong { font-size: 13px; }
+      .clave-point span { font-size: 15px; }
+
+      .bif-stage { max-width: 740px; }
+      .bif-fork { width: 320px; height: 56px; }
+      .bif-origin .sprite-medallion { width: 124px; height: 124px; }
+      .bif-origin .sprite-img { width: 108px; height: 108px; }
+      .bif-branch .sprite-medallion { width: 132px; height: 132px; }
+      .bif-branch .sprite-img { width: 114px; height: 114px; }
+
+      .rev-stage { max-width: 640px; height: 280px; }
+      .rev-layer .sprite-medallion { width: 178px; height: 178px; }
+      .rev-layer .sprite-img { width: 158px; height: 158px; }
+
+      .const-stage { width: 600px; height: 350px; }
+      .const-core .sprite-medallion { width: 124px; height: 124px; }
+      .const-core .sprite-img { width: 108px; height: 108px; }
+      .const-sat { width: 176px; padding: 10px 12px; gap: 9px; }
+      .const-sat-thumb { width: 42px; height: 42px; }
+      .const-sat-label { font-size: 13px; }
+      .const-sat-sub { font-size: 11.5px; }
+
+      .cycle-stage { width: 600px; height: 350px; }
+      .cycle-node { width: 148px; }
+      .cycle-node .sprite-medallion { width: 88px; height: 88px; }
+      .cycle-node .sprite-img { width: 76px; height: 76px; }
+      .cycle-label { font-size: 13.5px; }
+      .cycle-sub { font-size: 11.5px; }
+
+      .morph-stage { max-width: 620px; height: 270px; }
+      .morph-state .sprite-medallion { width: 186px; height: 186px; }
+      .morph-state .sprite-img { width: 168px; height: 168px; }
+
+      .subtitle-zone { bottom: 50px; }
+      .subtitle-pill { max-width: min(82%, 820px); padding: 10px 22px; }
+      .scrub-zone { padding: 0 24px 12px; }
+      .time-mini { right: 26px; bottom: 22px; font-size: 11.5px; }
+    }
   </style>
 </head>
 <body>
@@ -955,6 +1098,7 @@
     <div class="reel-shell" id="reelShell">
       <div class="feed-hud-top">
         <div class="hud-group">
+          <button class="hud-btn desktop-only" id="btnBackDesktop" type="button" title="Volver al inicio (Esc)">← Inicio</button>
           <span class="hud-author" id="hudAuthor">Carpeta</span>
           <span class="hud-btn" id="hudCounter" style="pointer-events:none;font-variant-numeric:tabular-nums;">1 / 3</span>
         </div>
@@ -969,6 +1113,11 @@
       </div>
 
       <div class="status-pill" id="statusPill">⏸ En pausa</div>
+
+      <div class="desktop-nav-rail desktop-only">
+        <button class="hud-btn" id="btnPrevDesktop" type="button" title="Video anterior (↑)">▲</button>
+        <button class="hud-btn" id="btnNextDesktop" type="button" title="Siguiente video (↓)">▼</button>
+      </div>
 
       <div class="reel-card-layer" id="reelCurrent">
         <div class="grain-layer"></div>
@@ -2565,6 +2714,10 @@
         else showHomeView(true);
       }
     });
+
+    document.getElementById("btnBackDesktop")?.addEventListener("click", () => showHomeView(true));
+    document.getElementById("btnPrevDesktop")?.addEventListener("click", () => animateReelStep(-1));
+    document.getElementById("btnNextDesktop")?.addEventListener("click", () => animateReelStep(1));
 
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       navigator.serviceWorker.register("./sw.js").then((reg) => {
