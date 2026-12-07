@@ -957,9 +957,9 @@
         font-size: 13px;
       }
 
-      /* Escenas expandidas y escaladas */
-      .scene { padding: 72px 74px 148px; }
-      .scene-title { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 22px; }
+      /* Escenas expandidas y escaladas: más letra, menos relleno muerto */
+      .scene { padding: 76px 76px 136px; justify-content: center; overflow-y: auto; }
+      .scene-title { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 16px; flex-shrink: 0; }
 
       .poster-wrap {
         width: auto;
@@ -968,79 +968,83 @@
       }
 
       .duo-stage {
-        max-width: 820px;
-        grid-template-columns: 1fr 74px 1fr;
-        gap: 18px;
-        margin: 8px 0 20px;
+        max-width: 920px;
+        grid-template-columns: 1fr 78px 1fr;
+        gap: 16px;
+        margin: 4px 0 14px;
       }
-      .sprite-medallion { width: 176px; height: 176px; margin-bottom: 12px; }
-      .sprite-img { width: 156px; height: 156px; }
-      .sprite-medallion.large { width: 230px; height: 230px; }
-      .sprite-medallion.large .sprite-img { width: 205px; height: 205px; }
-      .actor-title { font-size: 17px; }
-      .actor-sub { font-size: 13.5px; }
-      .bridge-arrow svg { width: 58px; height: 26px; }
-      .bridge-label { font-size: 11px; }
+      .sprite-medallion { width: 160px; height: 160px; margin-bottom: 10px; }
+      .sprite-img { width: 142px; height: 142px; }
+      .sprite-medallion.large { width: 215px; height: 215px; }
+      .sprite-medallion.large .sprite-img { width: 192px; height: 192px; }
+      .actor-title { font-size: 20px; }
+      .actor-sub { font-size: 16px; line-height: 1.3; }
+      .bridge-arrow svg { width: 62px; height: 26px; }
+      .bridge-label { font-size: 12.5px; }
 
-      .foco-caption { font-size: 19px; }
+      .foco-caption { font-size: 22px; margin-bottom: 8px; }
 
-      .ladder { max-width: 600px; gap: 10px; }
-      .ladder-step { padding: 12px 18px; gap: 16px; }
-      .ladder-thumb { width: 62px; height: 62px; }
-      .ladder-name { font-size: 16.5px; }
-      .ladder-sub { font-size: 13.5px; }
+      .ladder { max-width: 860px; gap: 6px; }
+      .ladder-step { padding: 9px 16px; gap: 14px; }
+      .ladder-thumb { width: 54px; height: 54px; }
+      .ladder-name { font-size: 21px; line-height: 1.22; }
+      .ladder-sub { font-size: 16.5px; line-height: 1.28; margin-top: 2px; }
+      .ladder-arrow { font-size: 13px; }
 
-      .chase-stage { max-width: 720px; height: 340px; }
+      .chase-stage { max-width: 780px; height: 340px; }
 
-      .verse-box { max-width: 780px; padding: 16px 22px; margin-bottom: 14px; }
-      .verse-box p { font-size: 18px; }
-      .verse-box small { font-size: 12px; }
+      .verse-box { max-width: 880px; padding: 12px 20px; margin-bottom: 10px; }
+      .verse-box p { font-size: 20px; line-height: 1.38; }
+      .verse-box small { font-size: 13px; }
 
-      .tag-pill { font-size: 14px; padding: 8px 18px; }
-      .critics-footer { font-size: 13px; padding: 7px 16px; }
+      .tag-pill { font-size: 15.5px; padding: 7px 18px; }
+      .critics-footer { font-size: 14.5px; padding: 6px 16px; }
 
-      .dialogue-stack { max-width: 700px; gap: 12px; }
-      .dialogue-turn { padding: 13px 16px; gap: 16px; }
-      .dialogue-thumb-wrap { width: 78px; height: 78px; }
-      .dialogue-thumb { width: 68px; height: 68px; }
-      .dialogue-text { font-size: 16.5px; }
-      .dialogue-note { font-size: 12.5px; }
+      .dialogue-stack { max-width: 860px; gap: 8px; }
+      .dialogue-turn { padding: 10px 15px; gap: 14px; }
+      .dialogue-thumb-wrap { width: 62px; height: 62px; }
+      .dialogue-thumb { width: 54px; height: 54px; }
+      .voice-tag { font-size: 11.5px; margin-bottom: 3px; }
+      .dialogue-text { font-size: 19px; line-height: 1.32; }
+      .dialogue-note { font-size: 14.5px; line-height: 1.28; }
 
-      .clave-head { max-width: 720px; gap: 18px; }
-      .clave-points { max-width: 720px; gap: 10px; }
-      .clave-point { padding: 12px 16px; }
-      .clave-point strong { font-size: 13px; }
-      .clave-point span { font-size: 15px; }
+      .clave-head { max-width: 860px; gap: 16px; margin-bottom: 10px; }
+      .clave-medallion { width: 84px; height: 84px; }
+      .clave-medallion .sprite-img { width: 74px; height: 74px; }
+      .clave-points { max-width: 860px; gap: 7px; }
+      .clave-point { padding: 9px 15px; }
+      .clave-point strong { font-size: 14px; }
+      .clave-point span { font-size: 17.5px; line-height: 1.32; }
 
-      .bif-stage { max-width: 740px; }
-      .bif-fork { width: 320px; height: 56px; }
-      .bif-origin .sprite-medallion { width: 124px; height: 124px; }
-      .bif-origin .sprite-img { width: 108px; height: 108px; }
-      .bif-branch .sprite-medallion { width: 132px; height: 132px; }
-      .bif-branch .sprite-img { width: 114px; height: 114px; }
+      .bif-stage { max-width: 860px; }
+      .bif-fork { width: 340px; height: 52px; }
+      .bif-origin .sprite-medallion { width: 112px; height: 112px; }
+      .bif-origin .sprite-img { width: 96px; height: 96px; }
+      .bif-branch .sprite-medallion { width: 120px; height: 120px; }
+      .bif-branch .sprite-img { width: 104px; height: 104px; }
 
-      .rev-stage { max-width: 640px; height: 280px; }
-      .rev-layer .sprite-medallion { width: 178px; height: 178px; }
-      .rev-layer .sprite-img { width: 158px; height: 158px; }
+      .rev-stage { max-width: 700px; height: 270px; }
+      .rev-layer .sprite-medallion { width: 166px; height: 166px; }
+      .rev-layer .sprite-img { width: 148px; height: 148px; }
 
-      .const-stage { width: 600px; height: 350px; }
-      .const-core .sprite-medallion { width: 124px; height: 124px; }
-      .const-core .sprite-img { width: 108px; height: 108px; }
-      .const-sat { width: 176px; padding: 10px 12px; gap: 9px; }
-      .const-sat-thumb { width: 42px; height: 42px; }
-      .const-sat-label { font-size: 13px; }
-      .const-sat-sub { font-size: 11.5px; }
+      .const-stage { width: 780px; height: 390px; }
+      .const-core .sprite-medallion { width: 116px; height: 116px; }
+      .const-core .sprite-img { width: 100px; height: 100px; }
+      .const-sat { width: 230px; padding: 9px 12px; gap: 9px; }
+      .const-sat-thumb { width: 40px; height: 40px; }
+      .const-sat-label { font-size: 15.5px; }
+      .const-sat-sub { font-size: 13px; }
 
-      .cycle-stage { width: 600px; height: 350px; }
-      .cycle-node { width: 148px; }
-      .cycle-node .sprite-medallion { width: 88px; height: 88px; }
-      .cycle-node .sprite-img { width: 76px; height: 76px; }
-      .cycle-label { font-size: 13.5px; }
-      .cycle-sub { font-size: 11.5px; }
+      .cycle-stage { width: 760px; height: 390px; }
+      .cycle-node { width: 185px; }
+      .cycle-node .sprite-medallion { width: 82px; height: 82px; }
+      .cycle-node .sprite-img { width: 70px; height: 70px; }
+      .cycle-label { font-size: 15.5px; }
+      .cycle-sub { font-size: 13px; }
 
-      .morph-stage { max-width: 620px; height: 270px; }
-      .morph-state .sprite-medallion { width: 186px; height: 186px; }
-      .morph-state .sprite-img { width: 168px; height: 168px; }
+      .morph-stage { max-width: 680px; height: 265px; }
+      .morph-state .sprite-medallion { width: 174px; height: 174px; }
+      .morph-state .sprite-img { width: 156px; height: 156px; }
 
       .subtitle-zone { bottom: 50px; }
       .subtitle-pill { max-width: min(82%, 820px); padding: 10px 22px; }
@@ -1100,7 +1104,7 @@
         <div class="hud-group">
           <button class="hud-btn desktop-only" id="btnBackDesktop" type="button" title="Volver al inicio (Esc)">← Inicio</button>
           <span class="hud-author" id="hudAuthor">Carpeta</span>
-          <span class="hud-btn" id="hudCounter" style="pointer-events:none;font-variant-numeric:tabular-nums;">1 / 3</span>
+          <span class="hud-btn" id="hudCounter" style="pointer-events:none;font-variant-numeric:tabular-nums;white-space:nowrap;flex-shrink:0;">1 / 3</span>
         </div>
         <div class="hud-group">
           <div class="hud-btn hud-speed-pill" role="group" aria-label="Velocidad">
@@ -2720,6 +2724,14 @@
     document.getElementById("btnNextDesktop")?.addEventListener("click", () => animateReelStep(1));
 
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let swReloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (hadController && !swReloading) {
+          swReloading = true;
+          location.reload();
+        }
+      });
       navigator.serviceWorker.register("./sw.js").then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
