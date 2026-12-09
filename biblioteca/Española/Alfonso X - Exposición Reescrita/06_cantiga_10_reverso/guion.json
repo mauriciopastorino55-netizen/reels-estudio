@@ -1,0 +1,26 @@
+{
+  "voice": "es-MX-DaliaNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "id": "01_apertura",
+      "text": "La inversión anunciada en el prólogo se concreta al cierre de la primera decena, en la Cantiga 10, primera pieza decenal de loor. En el plano métrico, Alfonso X incorpora al canto culto el zéjel hispanoárabe, con estribillo inicial, tres versos de mudanza y un cuarto verso de vuelta.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "02_simbologia_titulos",
+      "text": "Desde el estribillo, el poema une la simbología floral mariana con los títulos jerárquicos del amor cortés al llamar a la Virgen rosa de las rosas, flor de las flores, Dona de las dueñas y Sennor de las señoras, conservando el vocablo feudal Sennor.",
+      "pause_after": 0.45
+    },
+    {
+      "id": "03_inversion_dama",
+      "text": "La primera estrofa invierte punto por punto la figura femenina de sus cantigas de amor: frente a la dama mundana que provocaba coita e insomnio, María es dueña sumamente piadosa y señora dedicada a quitar coitas y dolores.",
+      "pause_after": 0.45
+    },
+    {
+      "id": "04_miniatura_demonio",
+      "text": "En la estrofa final, Alfonso se declara su trovador y entrega al demonio todos los otros amores. Como destaca Disalvo, el miniaturista del Códice Rico lo pintó literalmente: el rey arrodillado ante María despide con la mano a las damas de la corte, llevadas por un demonio.",
+      "pause_after": 0.4
+    }
+  ]
+}

@@ -3493,7 +3493,47 @@ window.REELS_CATALOG = {
         {
           "name": "Alfonso X - Exposición Reescrita",
           "path": "Española/Alfonso X - Exposición Reescrita",
-          "folders": [],
+          "folders": [
+            {
+              "name": "04_cancionero_y_segundo_protagonista",
+              "path": "Española/Alfonso X - Exposición Reescrita/04_cancionero_y_segundo_protagonista",
+              "folders": [
+                {
+                  "name": "assets",
+                  "path": "Española/Alfonso X - Exposición Reescrita/04_cancionero_y_segundo_protagonista/assets",
+                  "folders": [],
+                  "videos": []
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "05_prologo_b_pacto",
+              "path": "Española/Alfonso X - Exposición Reescrita/05_prologo_b_pacto",
+              "folders": [
+                {
+                  "name": "assets",
+                  "path": "Española/Alfonso X - Exposición Reescrita/05_prologo_b_pacto/assets",
+                  "folders": [],
+                  "videos": []
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "06_cantiga_10_reverso",
+              "path": "Española/Alfonso X - Exposición Reescrita/06_cantiga_10_reverso",
+              "folders": [
+                {
+                  "name": "assets",
+                  "path": "Española/Alfonso X - Exposición Reescrita/06_cantiga_10_reverso/assets",
+                  "folders": [],
+                  "videos": []
+                }
+              ],
+              "videos": []
+            }
+          ],
           "videos": [
             {
               "kind": "reel",

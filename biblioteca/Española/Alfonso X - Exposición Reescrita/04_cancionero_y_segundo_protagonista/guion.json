@@ -1,0 +1,26 @@
+{
+  "voice": "es-MX-DaliaNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "id": "01_apertura",
+      "text": "Frente a las compilaciones colectivas de la lírica secular, las Cantigas de Santa María forman un cancionero de autor exclusivo, conservado en cuatro códices reales.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "02_constelacion",
+      "text": "Estos manuscritos, célebres en el Códice Rico y en el Códice de los Músicos, reúnen tres lenguajes artísticos: la poesía en galaicoportugués, la notación musical de cada pieza y las miniaturas iluminadas con oro y color.",
+      "pause_after": 0.45
+    },
+    {
+      "id": "03_estructura_decenas",
+      "text": "En su versión más amplia, el cuerpo principal reúne cuatrocientas composiciones organizadas por decenas: nueve cantigas narrativas que relatan milagros de la Virgen y, en cada múltiplo de diez, una cantiga lírica de loor dedicada a la alabanza y la oración.",
+      "pause_after": 0.45
+    },
+    {
+      "id": "04_snow_protagonista",
+      "text": "Joseph Snow destaca la gran novedad frente a los mariales europeos previos, donde solo la Virgen era constante. Alfonso X introduce un segundo protagonista: un yo trovadoresco que abre, recorre y cierra el libro entregando sus cantares como servicio a María para merecer la salvación.",
+      "pause_after": 0.4
+    }
+  ]
+}
