@@ -1,0 +1,400 @@
+{
+  "id": "alfonso_reescrita_04_cancionero",
+  "title": "04 · El cancionero y el segundo protagonista",
+  "work": "Exposición Reescrita · Alfonso X",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Disalvo (Clase 6) · Montoya · Snow",
+  "duration": 56.904,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.519,
+      "text": "Frente a las"
+    },
+    {
+      "start": 0.531,
+      "end": 1.132,
+      "text": "compilaciones"
+    },
+    {
+      "start": 1.144,
+      "end": 1.889,
+      "text": "colectivas de la"
+    },
+    {
+      "start": 1.901,
+      "end": 2.707,
+      "text": "lírica secular,"
+    },
+    {
+      "start": 3.007,
+      "end": 3.608,
+      "text": "las Cantigas de"
+    },
+    {
+      "start": 3.62,
+      "end": 4.606,
+      "text": "Santa María forman"
+    },
+    {
+      "start": 4.617,
+      "end": 5.35,
+      "text": "un cancionero de"
+    },
+    {
+      "start": 5.362,
+      "end": 6.276,
+      "text": "autor exclusivo,"
+    },
+    {
+      "start": 6.504,
+      "end": 7.587,
+      "text": "conservado en cuatro"
+    },
+    {
+      "start": 7.598,
+      "end": 8.632,
+      "text": "códices reales."
+    },
+    {
+      "start": 10.13,
+      "end": 11.08,
+      "text": "Estos manuscritos,"
+    },
+    {
+      "start": 11.404,
+      "end": 12.065,
+      "text": "célebres en el"
+    },
+    {
+      "start": 12.077,
+      "end": 12.942,
+      "text": "Códice Rico y"
+    },
+    {
+      "start": 12.955,
+      "end": 13.556,
+      "text": "en el Códice"
+    },
+    {
+      "start": 13.568,
+      "end": 14.337,
+      "text": "de los Músicos,"
+    },
+    {
+      "start": 14.637,
+      "end": 15.815,
+      "text": "reúnen tres lenguajes"
+    },
+    {
+      "start": 15.827,
+      "end": 16.56,
+      "text": "artísticos:"
+    },
+    {
+      "start": 16.837,
+      "end": 17.51,
+      "text": "la poesía en"
+    },
+    {
+      "start": 17.522,
+      "end": 18.472,
+      "text": "galaicoportugués,"
+    },
+    {
+      "start": 18.734,
+      "end": 19.708,
+      "text": "la notación musical"
+    },
+    {
+      "start": 19.72,
+      "end": 20.501,
+      "text": "de cada pieza"
+    },
+    {
+      "start": 20.513,
+      "end": 21.318,
+      "text": "y las miniaturas"
+    },
+    {
+      "start": 21.33,
+      "end": 22.351,
+      "text": "iluminadas con oro"
+    },
+    {
+      "start": 22.364,
+      "end": 22.869,
+      "text": "y color."
+    },
+    {
+      "start": 24.314,
+      "end": 24.903,
+      "text": "En su versión"
+    },
+    {
+      "start": 24.915,
+      "end": 25.48,
+      "text": "más amplia,"
+    },
+    {
+      "start": 25.756,
+      "end": 26.646,
+      "text": "el cuerpo principal"
+    },
+    {
+      "start": 26.658,
+      "end": 27.607,
+      "text": "reúne cuatrocientas"
+    },
+    {
+      "start": 27.619,
+      "end": 28.28,
+      "text": "composiciones"
+    },
+    {
+      "start": 28.292,
+      "end": 29.061,
+      "text": "organizadas por"
+    },
+    {
+      "start": 29.074,
+      "end": 29.603,
+      "text": "decenas:"
+    },
+    {
+      "start": 29.879,
+      "end": 30.552,
+      "text": "nueve cantigas"
+    },
+    {
+      "start": 30.564,
+      "end": 31.67,
+      "text": "narrativas que relatan"
+    },
+    {
+      "start": 31.682,
+      "end": 32.295,
+      "text": "milagros de la"
+    },
+    {
+      "start": 32.307,
+      "end": 32.74,
+      "text": "Virgen y,"
+    },
+    {
+      "start": 32.956,
+      "end": 33.846,
+      "text": "en cada múltiplo"
+    },
+    {
+      "start": 33.857,
+      "end": 34.35,
+      "text": "de diez,"
+    },
+    {
+      "start": 34.613,
+      "end": 35.635,
+      "text": "una cantiga lírica"
+    },
+    {
+      "start": 35.646,
+      "end": 36.692,
+      "text": "de loor dedicada"
+    },
+    {
+      "start": 36.704,
+      "end": 37.473,
+      "text": "a la alabanza"
+    },
+    {
+      "start": 37.485,
+      "end": 38.183,
+      "text": "y la oración."
+    },
+    {
+      "start": 39.626,
+      "end": 40.696,
+      "text": "Joseph Snow destaca"
+    },
+    {
+      "start": 40.708,
+      "end": 41.453,
+      "text": "la gran novedad"
+    },
+    {
+      "start": 41.465,
+      "end": 41.933,
+      "text": "frente a los"
+    },
+    {
+      "start": 41.946,
+      "end": 42.956,
+      "text": "mariales europeos"
+    },
+    {
+      "start": 42.967,
+      "end": 43.424,
+      "text": "previos,"
+    },
+    {
+      "start": 43.737,
+      "end": 44.434,
+      "text": "donde solo la"
+    },
+    {
+      "start": 44.446,
+      "end": 45.708,
+      "text": "Virgen era constante."
+    },
+    {
+      "start": 46.547,
+      "end": 47.978,
+      "text": "Alfonso X introduce"
+    },
+    {
+      "start": 47.99,
+      "end": 48.555,
+      "text": "un segundo"
+    },
+    {
+      "start": 48.566,
+      "end": 49.239,
+      "text": "protagonista:"
+    },
+    {
+      "start": 49.576,
+      "end": 50.441,
+      "text": "un yo trovadoresco"
+    },
+    {
+      "start": 50.453,
+      "end": 50.79,
+      "text": "que abre,"
+    },
+    {
+      "start": 51.054,
+      "end": 51.92,
+      "text": "recorre y cierra"
+    },
+    {
+      "start": 51.932,
+      "end": 52.629,
+      "text": "el libro entregando"
+    },
+    {
+      "start": 52.641,
+      "end": 53.482,
+      "text": "sus cantares como"
+    },
+    {
+      "start": 53.494,
+      "end": 54.408,
+      "text": "servicio a María"
+    },
+    {
+      "start": 54.42,
+      "end": 55.177,
+      "text": "para merecer la"
+    },
+    {
+      "start": 55.189,
+      "end": 55.778,
+      "text": "salvación."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 10.032,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Cancionero <span>mariano</span>",
+      "badgeSub": "Autor exclusivo · 4 códices reales",
+      "badgeAt": 0.5
+    },
+    {
+      "type": "constelacion",
+      "start": 10.032,
+      "end": 24.216,
+      "title": "<span>Tres lenguajes</span> en los códices",
+      "core": {
+        "img": "assets/codice_tres_lenguajes.png",
+        "aura": "gold",
+        "title": "Códices reales",
+        "sub": "Códice Rico y de los Músicos",
+        "at": 10.6
+      },
+      "satellites": [
+        {
+          "label": "Poesía",
+          "sub": "Galaicoportugués",
+          "at": 15.5
+        },
+        {
+          "label": "Música",
+          "sub": "Notación de cada pieza",
+          "at": 18.2
+        },
+        {
+          "label": "Miniaturas",
+          "sub": "Iluminadas con oro y color",
+          "at": 21.0,
+          "highlightAt": 22.0
+        }
+      ],
+      "pill": {
+        "text": "Obra total: texto, melodía e imagen",
+        "at": 22.5
+      }
+    },
+    {
+      "type": "foco",
+      "start": 24.216,
+      "end": 39.528,
+      "title": "<span>400 cantigas</span> por decenas",
+      "img": "assets/rosario_decenas.png",
+      "aura": "gold",
+      "caption": {
+        "text": "9 narrativas (milagros) + 1 lírica de loor",
+        "at": 28.5
+      },
+      "arrowAt": 34.0,
+      "pill": {
+        "text": "Cada múltiplo de 10: alabanza y oración",
+        "at": 35.5
+      }
+    },
+    {
+      "type": "duelo",
+      "start": 39.528,
+      "end": 56.904,
+      "title": "El <span>segundo protagonista</span>",
+      "left": {
+        "img": "assets/marial_antiguo.png",
+        "aura": "night",
+        "title": "Mariales previos",
+        "sub": "Solo la Virgen es constante",
+        "at": 40.5,
+        "dimAt": 46.5
+      },
+      "right": {
+        "img": "assets/yo_trovador.png",
+        "aura": "gold",
+        "title": "Alfonso X (Snow)",
+        "sub": "Yo trovadoresco en todo el libro",
+        "at": 46.5
+      },
+      "arrow": {
+        "label": "novedad",
+        "at": 45.8
+      },
+      "pill": {
+        "text": "Servicio a María para la salvación",
+        "at": 52.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "id": "alfonso_reescrita_06_cantiga_10",
+  "title": "06 · La Cantiga 10 y el reverso de la dama",
+  "work": "Exposición Reescrita · Alfonso X",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Disalvo (Clase 6) · Montoya (csm_10)",
+  "duration": 62.04,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 1.108,
+      "text": "La inversión anunciada"
+    },
+    {
+      "start": 1.12,
+      "end": 1.709,
+      "text": "en el prólogo"
+    },
+    {
+      "start": 1.721,
+      "end": 2.406,
+      "text": "se concreta al"
+    },
+    {
+      "start": 2.418,
+      "end": 2.946,
+      "text": "cierre de la"
+    },
+    {
+      "start": 2.959,
+      "end": 3.704,
+      "text": "primera decena,"
+    },
+    {
+      "start": 3.944,
+      "end": 4.558,
+      "text": "en la Cantiga"
+    },
+    {
+      "start": 4.569,
+      "end": 4.942,
+      "text": "10,"
+    },
+    {
+      "start": 5.086,
+      "end": 6.3,
+      "text": "primera pieza decenal"
+    },
+    {
+      "start": 6.312,
+      "end": 6.757,
+      "text": "de loor."
+    },
+    {
+      "start": 7.596,
+      "end": 8.101,
+      "text": "En el plano"
+    },
+    {
+      "start": 8.113,
+      "end": 8.594,
+      "text": "métrico,"
+    },
+    {
+      "start": 8.882,
+      "end": 10.253,
+      "text": "Alfonso X incorpora"
+    },
+    {
+      "start": 10.264,
+      "end": 11.021,
+      "text": "al canto culto"
+    },
+    {
+      "start": 11.034,
+      "end": 12.127,
+      "text": "el zéjel hispanoárabe,"
+    },
+    {
+      "start": 12.344,
+      "end": 12.969,
+      "text": "con estribillo"
+    },
+    {
+      "start": 12.981,
+      "end": 13.462,
+      "text": "inicial,"
+    },
+    {
+      "start": 13.678,
+      "end": 14.315,
+      "text": "tres versos de"
+    },
+    {
+      "start": 14.327,
+      "end": 15.084,
+      "text": "mudanza y un"
+    },
+    {
+      "start": 15.096,
+      "end": 15.841,
+      "text": "cuarto verso de"
+    },
+    {
+      "start": 15.853,
+      "end": 16.274,
+      "text": "vuelta."
+    },
+    {
+      "start": 17.786,
+      "end": 18.64,
+      "text": "Desde el estribillo,"
+    },
+    {
+      "start": 18.94,
+      "end": 19.553,
+      "text": "el poema une"
+    },
+    {
+      "start": 19.565,
+      "end": 20.587,
+      "text": "la simbología floral"
+    },
+    {
+      "start": 20.599,
+      "end": 21.319,
+      "text": "mariana con los"
+    },
+    {
+      "start": 21.332,
+      "end": 22.281,
+      "text": "títulos jerárquicos"
+    },
+    {
+      "start": 22.293,
+      "end": 23.063,
+      "text": "del amor cortés"
+    },
+    {
+      "start": 23.075,
+      "end": 23.519,
+      "text": "al llamar a"
+    },
+    {
+      "start": 23.531,
+      "end": 24.324,
+      "text": "la Virgen rosa"
+    },
+    {
+      "start": 24.337,
+      "end": 24.986,
+      "text": "de las rosas,"
+    },
+    {
+      "start": 25.298,
+      "end": 25.791,
+      "text": "flor de las"
+    },
+    {
+      "start": 25.803,
+      "end": 26.188,
+      "text": "flores,"
+    },
+    {
+      "start": 26.5,
+      "end": 27.017,
+      "text": "Dona de las"
+    },
+    {
+      "start": 27.029,
+      "end": 27.786,
+      "text": "dueñas y Sennor"
+    },
+    {
+      "start": 27.798,
+      "end": 28.592,
+      "text": "de las señoras,"
+    },
+    {
+      "start": 28.854,
+      "end": 29.924,
+      "text": "conservando el vocablo"
+    },
+    {
+      "start": 29.936,
+      "end": 30.801,
+      "text": "feudal Sennor."
+    },
+    {
+      "start": 32.258,
+      "end": 32.992,
+      "text": "La primera estrofa"
+    },
+    {
+      "start": 33.003,
+      "end": 33.856,
+      "text": "invierte punto por"
+    },
+    {
+      "start": 33.869,
+      "end": 34.626,
+      "text": "punto la figura"
+    },
+    {
+      "start": 34.638,
+      "end": 35.431,
+      "text": "femenina de sus"
+    },
+    {
+      "start": 35.443,
+      "end": 36.296,
+      "text": "cantigas de amor:"
+    },
+    {
+      "start": 36.633,
+      "end": 37.018,
+      "text": "frente a la"
+    },
+    {
+      "start": 37.03,
+      "end": 37.871,
+      "text": "dama mundana que"
+    },
+    {
+      "start": 37.883,
+      "end": 38.965,
+      "text": "provocaba coita e"
+    },
+    {
+      "start": 38.977,
+      "end": 39.482,
+      "text": "insomnio,"
+    },
+    {
+      "start": 39.708,
+      "end": 40.465,
+      "text": "María es dueña"
+    },
+    {
+      "start": 40.477,
+      "end": 41.559,
+      "text": "sumamente piadosa y"
+    },
+    {
+      "start": 41.571,
+      "end": 42.581,
+      "text": "señora dedicada a"
+    },
+    {
+      "start": 42.593,
+      "end": 43.446,
+      "text": "quitar coitas y"
+    },
+    {
+      "start": 43.458,
+      "end": 44.059,
+      "text": "dolores."
+    },
+    {
+      "start": 45.506,
+      "end": 45.987,
+      "text": "En la estrofa"
+    },
+    {
+      "start": 45.999,
+      "end": 46.324,
+      "text": "final,"
+    },
+    {
+      "start": 46.672,
+      "end": 47.622,
+      "text": "Alfonso se declara"
+    },
+    {
+      "start": 47.633,
+      "end": 48.258,
+      "text": "su trovador y"
+    },
+    {
+      "start": 48.27,
+      "end": 49.172,
+      "text": "entrega al demonio"
+    },
+    {
+      "start": 49.184,
+      "end": 50.025,
+      "text": "todos los otros"
+    },
+    {
+      "start": 50.037,
+      "end": 50.554,
+      "text": "amores."
+    },
+    {
+      "start": 51.394,
+      "end": 52.512,
+      "text": "Como destaca Disalvo,"
+    },
+    {
+      "start": 52.824,
+      "end": 53.761,
+      "text": "el miniaturista del"
+    },
+    {
+      "start": 53.773,
+      "end": 54.603,
+      "text": "Códice Rico lo"
+    },
+    {
+      "start": 54.615,
+      "end": 55.636,
+      "text": "pintó literalmente:"
+    },
+    {
+      "start": 55.901,
+      "end": 56.814,
+      "text": "el rey arrodillado"
+    },
+    {
+      "start": 56.826,
+      "end": 57.812,
+      "text": "ante María despide"
+    },
+    {
+      "start": 57.824,
+      "end": 58.376,
+      "text": "con la mano"
+    },
+    {
+      "start": 58.389,
+      "end": 58.905,
+      "text": "a las damas"
+    },
+    {
+      "start": 58.918,
+      "end": 59.423,
+      "text": "de la corte,"
+    },
+    {
+      "start": 59.675,
+      "end": 60.444,
+      "text": "llevadas por un"
+    },
+    {
+      "start": 60.456,
+      "end": 60.913,
+      "text": "demonio."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 17.688,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "<span>Cantiga 10</span> · Zéjel",
+      "badgeSub": "1.ª decenal de loor · estribillo, mudanza y vuelta",
+      "badgeAt": 0.5
+    },
+    {
+      "type": "foco",
+      "start": 17.688,
+      "end": 32.16,
+      "title": "<span>Rosa</span> de las rosas y <span>Sennor</span>",
+      "img": "assets/rosa_sennor.png",
+      "aura": "gold",
+      "caption": {
+        "text": "Simbología floral mariana + jerarquía cortés",
+        "at": 20.5
+      },
+      "arrowAt": 25.5,
+      "pill": {
+        "text": "Dona de las dueñas · Sennor de las señoras",
+        "at": 27.5
+      }
+    },
+    {
+      "type": "duelo",
+      "start": 32.16,
+      "end": 45.408,
+      "title": "El <span>reverso</span> de la dama",
+      "left": {
+        "img": "assets/dama_cruel.png",
+        "aura": "night",
+        "title": "Dama mundana",
+        "sub": "Provoca coita e insomnio",
+        "at": 34.5,
+        "dimAt": 40.5
+      },
+      "right": {
+        "img": "assets/maria_piadosa.png",
+        "aura": "gold",
+        "title": "Virgen María",
+        "sub": "Dueña piadosa · quita dolores",
+        "at": 39.8
+      },
+      "arrow": {
+        "label": "inversión",
+        "at": 39.0
+      },
+      "pill": {
+        "text": "Inversión punto por punto de la cantiga de amor",
+        "at": 42.8
+      }
+    },
+    {
+      "type": "revelacion",
+      "start": 45.408,
+      "end": 62.04,
+      "title": "Códice Rico: <span>despedida</span>",
+      "surface": {
+        "img": "assets/maria_piadosa.png",
+        "aura": "gold",
+        "tag": "Súplica",
+        "title": "Trovador de María",
+        "sub": "Entrega al demonio otros amores",
+        "at": 46.2
+      },
+      "depth": {
+        "img": "assets/despedida_demonio.png",
+        "aura": "crimson",
+        "tag": "Miniatura (Disalvo)",
+        "title": "Rechazo del galanteo",
+        "sub": "Damas llevadas por un demonio"
+      },
+      "revealAt": 52.5,
+      "pill": {
+        "text": "El rey arrodillado despide a las damas",
+        "at": 57.5
+      }
+    }
+  ]
+}

@@ -3493,47 +3493,7 @@
         {
           "name": "Alfonso X - Exposición Reescrita",
           "path": "Española/Alfonso X - Exposición Reescrita",
-          "folders": [
-            {
-              "name": "04_cancionero_y_segundo_protagonista",
-              "path": "Española/Alfonso X - Exposición Reescrita/04_cancionero_y_segundo_protagonista",
-              "folders": [
-                {
-                  "name": "assets",
-                  "path": "Española/Alfonso X - Exposición Reescrita/04_cancionero_y_segundo_protagonista/assets",
-                  "folders": [],
-                  "videos": []
-                }
-              ],
-              "videos": []
-            },
-            {
-              "name": "05_prologo_b_pacto",
-              "path": "Española/Alfonso X - Exposición Reescrita/05_prologo_b_pacto",
-              "folders": [
-                {
-                  "name": "assets",
-                  "path": "Española/Alfonso X - Exposición Reescrita/05_prologo_b_pacto/assets",
-                  "folders": [],
-                  "videos": []
-                }
-              ],
-              "videos": []
-            },
-            {
-              "name": "06_cantiga_10_reverso",
-              "path": "Española/Alfonso X - Exposición Reescrita/06_cantiga_10_reverso",
-              "folders": [
-                {
-                  "name": "assets",
-                  "path": "Española/Alfonso X - Exposición Reescrita/06_cantiga_10_reverso/assets",
-                  "folders": [],
-                  "videos": []
-                }
-              ],
-              "videos": []
-            }
-          ],
+          "folders": [],
           "videos": [
             {
               "kind": "reel",
@@ -4913,6 +4873,1328 @@
                     "pill": {
                       "text": "Señora terrenal que permanece distante",
                       "at": 63.5
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_04_cancionero",
+              "title": "04 · El cancionero y el segundo protagonista",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 56.904,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/04_cancionero_y_segundo_protagonista/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/04_cancionero_y_segundo_protagonista/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_04_cancionero",
+                "title": "04 · El cancionero y el segundo protagonista",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Montoya · Snow",
+                "duration": 56.904,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.519,
+                    "text": "Frente a las"
+                  },
+                  {
+                    "start": 0.531,
+                    "end": 1.132,
+                    "text": "compilaciones"
+                  },
+                  {
+                    "start": 1.144,
+                    "end": 1.889,
+                    "text": "colectivas de la"
+                  },
+                  {
+                    "start": 1.901,
+                    "end": 2.707,
+                    "text": "lírica secular,"
+                  },
+                  {
+                    "start": 3.007,
+                    "end": 3.608,
+                    "text": "las Cantigas de"
+                  },
+                  {
+                    "start": 3.62,
+                    "end": 4.606,
+                    "text": "Santa María forman"
+                  },
+                  {
+                    "start": 4.617,
+                    "end": 5.35,
+                    "text": "un cancionero de"
+                  },
+                  {
+                    "start": 5.362,
+                    "end": 6.276,
+                    "text": "autor exclusivo,"
+                  },
+                  {
+                    "start": 6.504,
+                    "end": 7.587,
+                    "text": "conservado en cuatro"
+                  },
+                  {
+                    "start": 7.598,
+                    "end": 8.632,
+                    "text": "códices reales."
+                  },
+                  {
+                    "start": 10.13,
+                    "end": 11.08,
+                    "text": "Estos manuscritos,"
+                  },
+                  {
+                    "start": 11.404,
+                    "end": 12.065,
+                    "text": "célebres en el"
+                  },
+                  {
+                    "start": 12.077,
+                    "end": 12.942,
+                    "text": "Códice Rico y"
+                  },
+                  {
+                    "start": 12.955,
+                    "end": 13.556,
+                    "text": "en el Códice"
+                  },
+                  {
+                    "start": 13.568,
+                    "end": 14.337,
+                    "text": "de los Músicos,"
+                  },
+                  {
+                    "start": 14.637,
+                    "end": 15.815,
+                    "text": "reúnen tres lenguajes"
+                  },
+                  {
+                    "start": 15.827,
+                    "end": 16.56,
+                    "text": "artísticos:"
+                  },
+                  {
+                    "start": 16.837,
+                    "end": 17.51,
+                    "text": "la poesía en"
+                  },
+                  {
+                    "start": 17.522,
+                    "end": 18.472,
+                    "text": "galaicoportugués,"
+                  },
+                  {
+                    "start": 18.734,
+                    "end": 19.708,
+                    "text": "la notación musical"
+                  },
+                  {
+                    "start": 19.72,
+                    "end": 20.501,
+                    "text": "de cada pieza"
+                  },
+                  {
+                    "start": 20.513,
+                    "end": 21.318,
+                    "text": "y las miniaturas"
+                  },
+                  {
+                    "start": 21.33,
+                    "end": 22.351,
+                    "text": "iluminadas con oro"
+                  },
+                  {
+                    "start": 22.364,
+                    "end": 22.869,
+                    "text": "y color."
+                  },
+                  {
+                    "start": 24.314,
+                    "end": 24.903,
+                    "text": "En su versión"
+                  },
+                  {
+                    "start": 24.915,
+                    "end": 25.48,
+                    "text": "más amplia,"
+                  },
+                  {
+                    "start": 25.756,
+                    "end": 26.646,
+                    "text": "el cuerpo principal"
+                  },
+                  {
+                    "start": 26.658,
+                    "end": 27.607,
+                    "text": "reúne cuatrocientas"
+                  },
+                  {
+                    "start": 27.619,
+                    "end": 28.28,
+                    "text": "composiciones"
+                  },
+                  {
+                    "start": 28.292,
+                    "end": 29.061,
+                    "text": "organizadas por"
+                  },
+                  {
+                    "start": 29.074,
+                    "end": 29.603,
+                    "text": "decenas:"
+                  },
+                  {
+                    "start": 29.879,
+                    "end": 30.552,
+                    "text": "nueve cantigas"
+                  },
+                  {
+                    "start": 30.564,
+                    "end": 31.67,
+                    "text": "narrativas que relatan"
+                  },
+                  {
+                    "start": 31.682,
+                    "end": 32.295,
+                    "text": "milagros de la"
+                  },
+                  {
+                    "start": 32.307,
+                    "end": 32.74,
+                    "text": "Virgen y,"
+                  },
+                  {
+                    "start": 32.956,
+                    "end": 33.846,
+                    "text": "en cada múltiplo"
+                  },
+                  {
+                    "start": 33.857,
+                    "end": 34.35,
+                    "text": "de diez,"
+                  },
+                  {
+                    "start": 34.613,
+                    "end": 35.635,
+                    "text": "una cantiga lírica"
+                  },
+                  {
+                    "start": 35.646,
+                    "end": 36.692,
+                    "text": "de loor dedicada"
+                  },
+                  {
+                    "start": 36.704,
+                    "end": 37.473,
+                    "text": "a la alabanza"
+                  },
+                  {
+                    "start": 37.485,
+                    "end": 38.183,
+                    "text": "y la oración."
+                  },
+                  {
+                    "start": 39.626,
+                    "end": 40.696,
+                    "text": "Joseph Snow destaca"
+                  },
+                  {
+                    "start": 40.708,
+                    "end": 41.453,
+                    "text": "la gran novedad"
+                  },
+                  {
+                    "start": 41.465,
+                    "end": 41.933,
+                    "text": "frente a los"
+                  },
+                  {
+                    "start": 41.946,
+                    "end": 42.956,
+                    "text": "mariales europeos"
+                  },
+                  {
+                    "start": 42.967,
+                    "end": 43.424,
+                    "text": "previos,"
+                  },
+                  {
+                    "start": 43.737,
+                    "end": 44.434,
+                    "text": "donde solo la"
+                  },
+                  {
+                    "start": 44.446,
+                    "end": 45.708,
+                    "text": "Virgen era constante."
+                  },
+                  {
+                    "start": 46.547,
+                    "end": 47.978,
+                    "text": "Alfonso X introduce"
+                  },
+                  {
+                    "start": 47.99,
+                    "end": 48.555,
+                    "text": "un segundo"
+                  },
+                  {
+                    "start": 48.566,
+                    "end": 49.239,
+                    "text": "protagonista:"
+                  },
+                  {
+                    "start": 49.576,
+                    "end": 50.441,
+                    "text": "un yo trovadoresco"
+                  },
+                  {
+                    "start": 50.453,
+                    "end": 50.79,
+                    "text": "que abre,"
+                  },
+                  {
+                    "start": 51.054,
+                    "end": 51.92,
+                    "text": "recorre y cierra"
+                  },
+                  {
+                    "start": 51.932,
+                    "end": 52.629,
+                    "text": "el libro entregando"
+                  },
+                  {
+                    "start": 52.641,
+                    "end": 53.482,
+                    "text": "sus cantares como"
+                  },
+                  {
+                    "start": 53.494,
+                    "end": 54.408,
+                    "text": "servicio a María"
+                  },
+                  {
+                    "start": 54.42,
+                    "end": 55.177,
+                    "text": "para merecer la"
+                  },
+                  {
+                    "start": 55.189,
+                    "end": 55.778,
+                    "text": "salvación."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 10.032,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Cancionero <span>mariano</span>",
+                    "badgeSub": "Autor exclusivo · 4 códices reales",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "constelacion",
+                    "start": 10.032,
+                    "end": 24.216,
+                    "title": "<span>Tres lenguajes</span> en los códices",
+                    "core": {
+                      "img": "assets/codice_tres_lenguajes.png",
+                      "aura": "gold",
+                      "title": "Códices reales",
+                      "sub": "Códice Rico y de los Músicos",
+                      "at": 10.6
+                    },
+                    "satellites": [
+                      {
+                        "label": "Poesía",
+                        "sub": "Galaicoportugués",
+                        "at": 15.5
+                      },
+                      {
+                        "label": "Música",
+                        "sub": "Notación de cada pieza",
+                        "at": 18.2
+                      },
+                      {
+                        "label": "Miniaturas",
+                        "sub": "Iluminadas con oro y color",
+                        "at": 21.0,
+                        "highlightAt": 22.0
+                      }
+                    ],
+                    "pill": {
+                      "text": "Obra total: texto, melodía e imagen",
+                      "at": 22.5
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "start": 24.216,
+                    "end": 39.528,
+                    "title": "<span>400 cantigas</span> por decenas",
+                    "img": "assets/rosario_decenas.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "9 narrativas (milagros) + 1 lírica de loor",
+                      "at": 28.5
+                    },
+                    "arrowAt": 34.0,
+                    "pill": {
+                      "text": "Cada múltiplo de 10: alabanza y oración",
+                      "at": 35.5
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 39.528,
+                    "end": 56.904,
+                    "title": "El <span>segundo protagonista</span>",
+                    "left": {
+                      "img": "assets/marial_antiguo.png",
+                      "aura": "night",
+                      "title": "Mariales previos",
+                      "sub": "Solo la Virgen es constante",
+                      "at": 40.5,
+                      "dimAt": 46.5
+                    },
+                    "right": {
+                      "img": "assets/yo_trovador.png",
+                      "aura": "gold",
+                      "title": "Alfonso X (Snow)",
+                      "sub": "Yo trovadoresco en todo el libro",
+                      "at": 46.5
+                    },
+                    "arrow": {
+                      "label": "novedad",
+                      "at": 45.8
+                    },
+                    "pill": {
+                      "text": "Servicio a María para la salvación",
+                      "at": 52.5
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_05_prologo_b",
+              "title": "05 · El Prólogo B y el nuevo pacto",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 68.208,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/05_prologo_b_pacto/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/05_prologo_b_pacto/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_05_prologo_b",
+                "title": "05 · El Prólogo B y el nuevo pacto",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Montoya · Snow",
+                "duration": 68.208,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.747,
+                    "text": "Tras una breve"
+                  },
+                  {
+                    "start": 0.759,
+                    "end": 1.444,
+                    "text": "presentación en"
+                  },
+                  {
+                    "start": 1.456,
+                    "end": 2.345,
+                    "text": "tercera persona con"
+                  },
+                  {
+                    "start": 2.358,
+                    "end": 3.079,
+                    "text": "los títulos del"
+                  },
+                  {
+                    "start": 3.091,
+                    "end": 3.283,
+                    "text": "rey,"
+                  },
+                  {
+                    "start": 3.608,
+                    "end": 4.184,
+                    "text": "el Prólogo B"
+                  },
+                  {
+                    "start": 4.197,
+                    "end": 5.074,
+                    "text": "adopta la primera"
+                  },
+                  {
+                    "start": 5.086,
+                    "end": 6.036,
+                    "text": "persona del poeta,"
+                  },
+                  {
+                    "start": 6.312,
+                    "end": 7.141,
+                    "text": "acompañado en el"
+                  },
+                  {
+                    "start": 7.153,
+                    "end": 7.85,
+                    "text": "códice por una"
+                  },
+                  {
+                    "start": 7.862,
+                    "end": 8.631,
+                    "text": "miniatura donde"
+                  },
+                  {
+                    "start": 8.644,
+                    "end": 9.569,
+                    "text": "Alfonso dicta el"
+                  },
+                  {
+                    "start": 9.581,
+                    "end": 10.146,
+                    "text": "texto a sus"
+                  },
+                  {
+                    "start": 10.158,
+                    "end": 10.807,
+                    "text": "escribas."
+                  },
+                  {
+                    "start": 12.314,
+                    "end": 13.276,
+                    "text": "Escrito en cantiga"
+                  },
+                  {
+                    "start": 13.288,
+                    "end": 13.901,
+                    "text": "de maestría,"
+                  },
+                  {
+                    "start": 14.213,
+                    "end": 15.102,
+                    "text": "sin estribillo y"
+                  },
+                  {
+                    "start": 15.115,
+                    "end": 16.209,
+                    "text": "con encabalgamientos,"
+                  },
+                  {
+                    "start": 16.473,
+                    "end": 17.59,
+                    "text": "funda la transmutación"
+                  },
+                  {
+                    "start": 17.603,
+                    "end": 18.18,
+                    "text": "a lo divino"
+                  },
+                  {
+                    "start": 18.192,
+                    "end": 19.417,
+                    "text": "con tres movimientos."
+                  },
+                  {
+                    "start": 20.257,
+                    "end": 20.654,
+                    "text": "Primero,"
+                  },
+                  {
+                    "start": 20.978,
+                    "end": 22.024,
+                    "text": "reemplaza la pérdida"
+                  },
+                  {
+                    "start": 22.036,
+                    "end": 22.745,
+                    "text": "del juicio por"
+                  },
+                  {
+                    "start": 22.757,
+                    "end": 23.634,
+                    "text": "el entendimento y"
+                  },
+                  {
+                    "start": 23.646,
+                    "end": 24.199,
+                    "text": "la razón."
+                  },
+                  {
+                    "start": 25.041,
+                    "end": 26.122,
+                    "text": "Como señala Disalvo,"
+                  },
+                  {
+                    "start": 26.399,
+                    "end": 26.916,
+                    "text": "en la escala"
+                  },
+                  {
+                    "start": 26.928,
+                    "end": 27.672,
+                    "text": "provenzal de los"
+                  },
+                  {
+                    "start": 27.685,
+                    "end": 28.454,
+                    "text": "cuatro grados del"
+                  },
+                  {
+                    "start": 28.466,
+                    "end": 29.019,
+                    "text": "enamorado,"
+                  },
+                  {
+                    "start": 29.319,
+                    "end": 30.064,
+                    "text": "el entendedor es"
+                  },
+                  {
+                    "start": 30.077,
+                    "end": 30.81,
+                    "text": "el aceptado de"
+                  },
+                  {
+                    "start": 30.822,
+                    "end": 31.531,
+                    "text": "palabra por su"
+                  },
+                  {
+                    "start": 31.543,
+                    "end": 31.916,
+                    "text": "señora,"
+                  },
+                  {
+                    "start": 32.192,
+                    "end": 33.046,
+                    "text": "título que Alfonso"
+                  },
+                  {
+                    "start": 33.057,
+                    "end": 33.718,
+                    "text": "reclama en la"
+                  },
+                  {
+                    "start": 33.73,
+                    "end": 34.98,
+                    "text": "Cantiga 130."
+                  },
+                  {
+                    "start": 36.434,
+                    "end": 36.903,
+                    "text": "Segundo,"
+                  },
+                  {
+                    "start": 37.239,
+                    "end": 37.984,
+                    "text": "resignifica la"
+                  },
+                  {
+                    "start": 37.997,
+                    "end": 38.85,
+                    "text": "hipérbole de Bien"
+                  },
+                  {
+                    "start": 38.862,
+                    "end": 39.247,
+                    "text": "sabía,"
+                  },
+                  {
+                    "start": 39.583,
+                    "end": 40.196,
+                    "text": "señora mía:"
+                  },
+                  {
+                    "start": 40.509,
+                    "end": 41.157,
+                    "text": "llamar a María"
+                  },
+                  {
+                    "start": 41.17,
+                    "end": 42.035,
+                    "text": "la mejor criatura"
+                  },
+                  {
+                    "start": 42.047,
+                    "end": 42.756,
+                    "text": "que Dios creó"
+                  },
+                  {
+                    "start": 42.768,
+                    "end": 43.417,
+                    "text": "se vuelve una"
+                  },
+                  {
+                    "start": 43.429,
+                    "end": 44.331,
+                    "text": "verdad teológica"
+                  },
+                  {
+                    "start": 44.343,
+                    "end": 44.824,
+                    "text": "literal."
+                  },
+                  {
+                    "start": 45.663,
+                    "end": 46.132,
+                    "text": "Tercero,"
+                  },
+                  {
+                    "start": 46.42,
+                    "end": 47.117,
+                    "text": "pronuncia lo que"
+                  },
+                  {
+                    "start": 47.129,
+                    "end": 48.078,
+                    "text": "Joseph Snow llama"
+                  },
+                  {
+                    "start": 48.091,
+                    "end": 49.197,
+                    "text": "la palinodia alfonsí:"
+                  },
+                  {
+                    "start": 49.473,
+                    "end": 50.183,
+                    "text": "deja de cantar"
+                  },
+                  {
+                    "start": 50.194,
+                    "end": 50.927,
+                    "text": "por otras damas"
+                  },
+                  {
+                    "start": 50.939,
+                    "end": 51.757,
+                    "text": "para ser trovador"
+                  },
+                  {
+                    "start": 51.769,
+                    "end": 52.442,
+                    "text": "de la Virgen."
+                  },
+                  {
+                    "start": 53.882,
+                    "end": 54.375,
+                    "text": "En la estrofa"
+                  },
+                  {
+                    "start": 54.387,
+                    "end": 55.18,
+                    "text": "final completa el"
+                  },
+                  {
+                    "start": 55.192,
+                    "end": 55.998,
+                    "text": "vínculo feudal"
+                  },
+                  {
+                    "start": 56.009,
+                    "end": 57.151,
+                    "text": "pidiéndole el galardón"
+                  },
+                  {
+                    "start": 57.163,
+                    "end": 57.608,
+                    "text": "que da a"
+                  },
+                  {
+                    "start": 57.62,
+                    "end": 58.461,
+                    "text": "quienes la aman."
+                  },
+                  {
+                    "start": 59.301,
+                    "end": 59.986,
+                    "text": "Con el Prólogo"
+                  },
+                  {
+                    "start": 59.998,
+                    "end": 60.816,
+                    "text": "B queda cerrado"
+                  },
+                  {
+                    "start": 60.827,
+                    "end": 61.272,
+                    "text": "el pacto:"
+                  },
+                  {
+                    "start": 61.56,
+                    "end": 62.57,
+                    "text": "conserva el oficio"
+                  },
+                  {
+                    "start": 62.582,
+                    "end": 63.339,
+                    "text": "y el vasallaje"
+                  },
+                  {
+                    "start": 63.351,
+                    "end": 64.048,
+                    "text": "trovadoresco,"
+                  },
+                  {
+                    "start": 64.181,
+                    "end": 64.757,
+                    "text": "pero cambia de"
+                  },
+                  {
+                    "start": 64.77,
+                    "end": 65.72,
+                    "text": "señora para buscar"
+                  },
+                  {
+                    "start": 65.731,
+                    "end": 67.077,
+                    "text": "una recompensa segura."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 12.216,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "El <span>Prólogo B</span>",
+                    "badgeSub": "De la 3.ª persona al yo del poeta",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "clave",
+                    "start": 12.216,
+                    "end": 36.336,
+                    "critic": "Disalvo (Clase 6)",
+                    "img": "assets/entendedor_razon.png",
+                    "aura": "gold",
+                    "title": "<span>Maestría</span> y entendimento",
+                    "points": [
+                      {
+                        "label": "Forma",
+                        "text": "Cantiga de maestría: sin estribillo y con encabalgamiento",
+                        "at": 13.0
+                      },
+                      {
+                        "label": "Juicio",
+                        "text": "Entendimento y razón frente a la locura secular",
+                        "at": 19.5
+                      },
+                      {
+                        "label": "Grado",
+                        "text": "Entendedor: aceptado de palabra (Cantiga 130)",
+                        "at": 27.5
+                      }
+                    ],
+                    "pill": {
+                      "text": "Escala provenzal: fenhedor, pregador, entendedor, drudo",
+                      "at": 32.0
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 36.336,
+                    "end": 53.784,
+                    "title": "<span>Hipérbole</span> y <span>palinodia</span>",
+                    "left": {
+                      "img": "assets/hiperbole_estrella.png",
+                      "aura": "gold",
+                      "title": "Hipérbole verdadera",
+                      "sub": "La mejor criatura de Dios",
+                      "at": 37.0
+                    },
+                    "right": {
+                      "img": "assets/palinodia_lira.png",
+                      "aura": "crimson",
+                      "title": "Palinodia (Snow)",
+                      "sub": "Deja las damas por María",
+                      "at": 45.5
+                    },
+                    "arrow": {
+                      "label": "giro",
+                      "at": 44.5
+                    },
+                    "pill": {
+                      "text": "Retractación poética hacia el servicio mariano",
+                      "at": 50.0
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "start": 53.784,
+                    "end": 68.208,
+                    "title": "El pacto del <span>galardón</span>",
+                    "img": "assets/galardon_corona.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Mantiene el vasallaje, pero cambia de señora",
+                      "at": 57.5
+                    },
+                    "arrowAt": 61.5,
+                    "pill": {
+                      "text": "Busca una recompensa segura en María",
+                      "at": 64.0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_06_cantiga_10",
+              "title": "06 · La Cantiga 10 y el reverso de la dama",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 62.04,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/06_cantiga_10_reverso/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/06_cantiga_10_reverso/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_06_cantiga_10",
+                "title": "06 · La Cantiga 10 y el reverso de la dama",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Montoya (csm_10)",
+                "duration": 62.04,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 1.108,
+                    "text": "La inversión anunciada"
+                  },
+                  {
+                    "start": 1.12,
+                    "end": 1.709,
+                    "text": "en el prólogo"
+                  },
+                  {
+                    "start": 1.721,
+                    "end": 2.406,
+                    "text": "se concreta al"
+                  },
+                  {
+                    "start": 2.418,
+                    "end": 2.946,
+                    "text": "cierre de la"
+                  },
+                  {
+                    "start": 2.959,
+                    "end": 3.704,
+                    "text": "primera decena,"
+                  },
+                  {
+                    "start": 3.944,
+                    "end": 4.558,
+                    "text": "en la Cantiga"
+                  },
+                  {
+                    "start": 4.569,
+                    "end": 4.942,
+                    "text": "10,"
+                  },
+                  {
+                    "start": 5.086,
+                    "end": 6.3,
+                    "text": "primera pieza decenal"
+                  },
+                  {
+                    "start": 6.312,
+                    "end": 6.757,
+                    "text": "de loor."
+                  },
+                  {
+                    "start": 7.596,
+                    "end": 8.101,
+                    "text": "En el plano"
+                  },
+                  {
+                    "start": 8.113,
+                    "end": 8.594,
+                    "text": "métrico,"
+                  },
+                  {
+                    "start": 8.882,
+                    "end": 10.253,
+                    "text": "Alfonso X incorpora"
+                  },
+                  {
+                    "start": 10.264,
+                    "end": 11.021,
+                    "text": "al canto culto"
+                  },
+                  {
+                    "start": 11.034,
+                    "end": 12.127,
+                    "text": "el zéjel hispanoárabe,"
+                  },
+                  {
+                    "start": 12.344,
+                    "end": 12.969,
+                    "text": "con estribillo"
+                  },
+                  {
+                    "start": 12.981,
+                    "end": 13.462,
+                    "text": "inicial,"
+                  },
+                  {
+                    "start": 13.678,
+                    "end": 14.315,
+                    "text": "tres versos de"
+                  },
+                  {
+                    "start": 14.327,
+                    "end": 15.084,
+                    "text": "mudanza y un"
+                  },
+                  {
+                    "start": 15.096,
+                    "end": 15.841,
+                    "text": "cuarto verso de"
+                  },
+                  {
+                    "start": 15.853,
+                    "end": 16.274,
+                    "text": "vuelta."
+                  },
+                  {
+                    "start": 17.786,
+                    "end": 18.64,
+                    "text": "Desde el estribillo,"
+                  },
+                  {
+                    "start": 18.94,
+                    "end": 19.553,
+                    "text": "el poema une"
+                  },
+                  {
+                    "start": 19.565,
+                    "end": 20.587,
+                    "text": "la simbología floral"
+                  },
+                  {
+                    "start": 20.599,
+                    "end": 21.319,
+                    "text": "mariana con los"
+                  },
+                  {
+                    "start": 21.332,
+                    "end": 22.281,
+                    "text": "títulos jerárquicos"
+                  },
+                  {
+                    "start": 22.293,
+                    "end": 23.063,
+                    "text": "del amor cortés"
+                  },
+                  {
+                    "start": 23.075,
+                    "end": 23.519,
+                    "text": "al llamar a"
+                  },
+                  {
+                    "start": 23.531,
+                    "end": 24.324,
+                    "text": "la Virgen rosa"
+                  },
+                  {
+                    "start": 24.337,
+                    "end": 24.986,
+                    "text": "de las rosas,"
+                  },
+                  {
+                    "start": 25.298,
+                    "end": 25.791,
+                    "text": "flor de las"
+                  },
+                  {
+                    "start": 25.803,
+                    "end": 26.188,
+                    "text": "flores,"
+                  },
+                  {
+                    "start": 26.5,
+                    "end": 27.017,
+                    "text": "Dona de las"
+                  },
+                  {
+                    "start": 27.029,
+                    "end": 27.786,
+                    "text": "dueñas y Sennor"
+                  },
+                  {
+                    "start": 27.798,
+                    "end": 28.592,
+                    "text": "de las señoras,"
+                  },
+                  {
+                    "start": 28.854,
+                    "end": 29.924,
+                    "text": "conservando el vocablo"
+                  },
+                  {
+                    "start": 29.936,
+                    "end": 30.801,
+                    "text": "feudal Sennor."
+                  },
+                  {
+                    "start": 32.258,
+                    "end": 32.992,
+                    "text": "La primera estrofa"
+                  },
+                  {
+                    "start": 33.003,
+                    "end": 33.856,
+                    "text": "invierte punto por"
+                  },
+                  {
+                    "start": 33.869,
+                    "end": 34.626,
+                    "text": "punto la figura"
+                  },
+                  {
+                    "start": 34.638,
+                    "end": 35.431,
+                    "text": "femenina de sus"
+                  },
+                  {
+                    "start": 35.443,
+                    "end": 36.296,
+                    "text": "cantigas de amor:"
+                  },
+                  {
+                    "start": 36.633,
+                    "end": 37.018,
+                    "text": "frente a la"
+                  },
+                  {
+                    "start": 37.03,
+                    "end": 37.871,
+                    "text": "dama mundana que"
+                  },
+                  {
+                    "start": 37.883,
+                    "end": 38.965,
+                    "text": "provocaba coita e"
+                  },
+                  {
+                    "start": 38.977,
+                    "end": 39.482,
+                    "text": "insomnio,"
+                  },
+                  {
+                    "start": 39.708,
+                    "end": 40.465,
+                    "text": "María es dueña"
+                  },
+                  {
+                    "start": 40.477,
+                    "end": 41.559,
+                    "text": "sumamente piadosa y"
+                  },
+                  {
+                    "start": 41.571,
+                    "end": 42.581,
+                    "text": "señora dedicada a"
+                  },
+                  {
+                    "start": 42.593,
+                    "end": 43.446,
+                    "text": "quitar coitas y"
+                  },
+                  {
+                    "start": 43.458,
+                    "end": 44.059,
+                    "text": "dolores."
+                  },
+                  {
+                    "start": 45.506,
+                    "end": 45.987,
+                    "text": "En la estrofa"
+                  },
+                  {
+                    "start": 45.999,
+                    "end": 46.324,
+                    "text": "final,"
+                  },
+                  {
+                    "start": 46.672,
+                    "end": 47.622,
+                    "text": "Alfonso se declara"
+                  },
+                  {
+                    "start": 47.633,
+                    "end": 48.258,
+                    "text": "su trovador y"
+                  },
+                  {
+                    "start": 48.27,
+                    "end": 49.172,
+                    "text": "entrega al demonio"
+                  },
+                  {
+                    "start": 49.184,
+                    "end": 50.025,
+                    "text": "todos los otros"
+                  },
+                  {
+                    "start": 50.037,
+                    "end": 50.554,
+                    "text": "amores."
+                  },
+                  {
+                    "start": 51.394,
+                    "end": 52.512,
+                    "text": "Como destaca Disalvo,"
+                  },
+                  {
+                    "start": 52.824,
+                    "end": 53.761,
+                    "text": "el miniaturista del"
+                  },
+                  {
+                    "start": 53.773,
+                    "end": 54.603,
+                    "text": "Códice Rico lo"
+                  },
+                  {
+                    "start": 54.615,
+                    "end": 55.636,
+                    "text": "pintó literalmente:"
+                  },
+                  {
+                    "start": 55.901,
+                    "end": 56.814,
+                    "text": "el rey arrodillado"
+                  },
+                  {
+                    "start": 56.826,
+                    "end": 57.812,
+                    "text": "ante María despide"
+                  },
+                  {
+                    "start": 57.824,
+                    "end": 58.376,
+                    "text": "con la mano"
+                  },
+                  {
+                    "start": 58.389,
+                    "end": 58.905,
+                    "text": "a las damas"
+                  },
+                  {
+                    "start": 58.918,
+                    "end": 59.423,
+                    "text": "de la corte,"
+                  },
+                  {
+                    "start": 59.675,
+                    "end": 60.444,
+                    "text": "llevadas por un"
+                  },
+                  {
+                    "start": 60.456,
+                    "end": 60.913,
+                    "text": "demonio."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 17.688,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "<span>Cantiga 10</span> · Zéjel",
+                    "badgeSub": "1.ª decenal de loor · estribillo, mudanza y vuelta",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "foco",
+                    "start": 17.688,
+                    "end": 32.16,
+                    "title": "<span>Rosa</span> de las rosas y <span>Sennor</span>",
+                    "img": "assets/rosa_sennor.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Simbología floral mariana + jerarquía cortés",
+                      "at": 20.5
+                    },
+                    "arrowAt": 25.5,
+                    "pill": {
+                      "text": "Dona de las dueñas · Sennor de las señoras",
+                      "at": 27.5
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 32.16,
+                    "end": 45.408,
+                    "title": "El <span>reverso</span> de la dama",
+                    "left": {
+                      "img": "assets/dama_cruel.png",
+                      "aura": "night",
+                      "title": "Dama mundana",
+                      "sub": "Provoca coita e insomnio",
+                      "at": 34.5,
+                      "dimAt": 40.5
+                    },
+                    "right": {
+                      "img": "assets/maria_piadosa.png",
+                      "aura": "gold",
+                      "title": "Virgen María",
+                      "sub": "Dueña piadosa · quita dolores",
+                      "at": 39.8
+                    },
+                    "arrow": {
+                      "label": "inversión",
+                      "at": 39.0
+                    },
+                    "pill": {
+                      "text": "Inversión punto por punto de la cantiga de amor",
+                      "at": 42.8
+                    }
+                  },
+                  {
+                    "type": "revelacion",
+                    "start": 45.408,
+                    "end": 62.04,
+                    "title": "Códice Rico: <span>despedida</span>",
+                    "surface": {
+                      "img": "assets/maria_piadosa.png",
+                      "aura": "gold",
+                      "tag": "Súplica",
+                      "title": "Trovador de María",
+                      "sub": "Entrega al demonio otros amores",
+                      "at": 46.2
+                    },
+                    "depth": {
+                      "img": "assets/despedida_demonio.png",
+                      "aura": "crimson",
+                      "tag": "Miniatura (Disalvo)",
+                      "title": "Rechazo del galanteo",
+                      "sub": "Damas llevadas por un demonio"
+                    },
+                    "revealAt": 52.5,
+                    "pill": {
+                      "text": "El rey arrodillado despide a las damas",
+                      "at": 57.5
                     }
                   }
                 ]
