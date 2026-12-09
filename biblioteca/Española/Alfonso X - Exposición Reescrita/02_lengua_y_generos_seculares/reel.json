@@ -1,0 +1,450 @@
+{
+  "id": "alfonso_reescrita_02_lengua_y_generos",
+  "title": "02 · Lengua poética y géneros seculares",
+  "work": "Exposición Reescrita · Alfonso X",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Disalvo (Clase 6) · Alvar · Montoya Martínez",
+  "duration": 60.168,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.687,
+      "text": "En las cortes"
+    },
+    {
+      "start": 0.699,
+      "end": 1.816,
+      "text": "peninsulares del siglo"
+    },
+    {
+      "start": 1.829,
+      "end": 2.129,
+      "text": "trece,"
+    },
+    {
+      "start": 2.382,
+      "end": 3.139,
+      "text": "la pieza creada"
+    },
+    {
+      "start": 3.151,
+      "end": 3.68,
+      "text": "con letra y"
+    },
+    {
+      "start": 3.692,
+      "end": 4.521,
+      "text": "música para ser"
+    },
+    {
+      "start": 4.533,
+      "end": 5.459,
+      "text": "cantada en palacio"
+    },
+    {
+      "start": 5.471,
+      "end": 6.541,
+      "text": "se llamaba cantiga."
+    },
+    {
+      "start": 8.066,
+      "end": 8.883,
+      "text": "Quien componía los"
+    },
+    {
+      "start": 8.895,
+      "end": 9.436,
+      "text": "versos y la"
+    },
+    {
+      "start": 9.448,
+      "end": 10.253,
+      "text": "melodía era el"
+    },
+    {
+      "start": 10.266,
+      "end": 10.675,
+      "text": "trobador,"
+    },
+    {
+      "start": 10.963,
+      "end": 11.756,
+      "text": "muchas veces un"
+    },
+    {
+      "start": 11.768,
+      "end": 12.393,
+      "text": "noble o un"
+    },
+    {
+      "start": 12.405,
+      "end": 12.645,
+      "text": "rey."
+    },
+    {
+      "start": 13.473,
+      "end": 13.99,
+      "text": "En cambio,"
+    },
+    {
+      "start": 14.242,
+      "end": 14.831,
+      "text": "el juglar era"
+    },
+    {
+      "start": 14.843,
+      "end": 15.384,
+      "text": "el intérprete"
+    },
+    {
+      "start": 15.396,
+      "end": 16.478,
+      "text": "profesional encargado"
+    },
+    {
+      "start": 16.49,
+      "end": 17.415,
+      "text": "de ejecutar esas"
+    },
+    {
+      "start": 17.427,
+      "end": 17.956,
+      "text": "piezas con"
+    },
+    {
+      "start": 17.968,
+      "end": 18.989,
+      "text": "instrumentos ante la"
+    },
+    {
+      "start": 19.002,
+      "end": 19.411,
+      "text": "corte."
+    },
+    {
+      "start": 20.858,
+      "end": 21.591,
+      "text": "Durante el siglo"
+    },
+    {
+      "start": 21.603,
+      "end": 22.385,
+      "text": "trece y parte"
+    },
+    {
+      "start": 22.397,
+      "end": 23.046,
+      "text": "del catorce,"
+    },
+    {
+      "start": 23.322,
+      "end": 24.283,
+      "text": "el galaicoportugués"
+    },
+    {
+      "start": 24.296,
+      "end": 24.812,
+      "text": "fue la lengua"
+    },
+    {
+      "start": 24.824,
+      "end": 25.786,
+      "text": "común de prestigio"
+    },
+    {
+      "start": 25.798,
+      "end": 26.314,
+      "text": "para el canto"
+    },
+    {
+      "start": 26.327,
+      "end": 27.469,
+      "text": "cortesano en Castilla,"
+    },
+    {
+      "start": 27.721,
+      "end": 28.659,
+      "text": "León y Portugal."
+    },
+    {
+      "start": 29.498,
+      "end": 30.495,
+      "text": "Alfonso X lo"
+    },
+    {
+      "start": 30.508,
+      "end": 31.192,
+      "text": "eligió para su"
+    },
+    {
+      "start": 31.205,
+      "end": 32.106,
+      "text": "poesía secular y"
+    },
+    {
+      "start": 32.118,
+      "end": 32.491,
+      "text": "mariana,"
+    },
+    {
+      "start": 32.743,
+      "end": 33.272,
+      "text": "reservando el"
+    },
+    {
+      "start": 33.284,
+      "end": 34.209,
+      "text": "castellano para la"
+    },
+    {
+      "start": 34.222,
+      "end": 35.039,
+      "text": "prosa jurídica,"
+    },
+    {
+      "start": 35.219,
+      "end": 36.169,
+      "text": "historiográfica y"
+    },
+    {
+      "start": 36.181,
+      "end": 36.854,
+      "text": "científica."
+    },
+    {
+      "start": 38.354,
+      "end": 39.172,
+      "text": "Bajo la influencia"
+    },
+    {
+      "start": 39.183,
+      "end": 40.133,
+      "text": "métrica y musical"
+    },
+    {
+      "start": 40.145,
+      "end": 40.674,
+      "text": "de la poesía"
+    },
+    {
+      "start": 40.686,
+      "end": 41.539,
+      "text": "occitana del sur"
+    },
+    {
+      "start": 41.551,
+      "end": 42.02,
+      "text": "de Francia,"
+    },
+    {
+      "start": 42.332,
+      "end": 43.33,
+      "text": "las cantigas seculares"
+    },
+    {
+      "start": 43.342,
+      "end": 44.111,
+      "text": "se dividían en"
+    },
+    {
+      "start": 44.123,
+      "end": 44.881,
+      "text": "tres géneros:"
+    },
+    {
+      "start": 45.169,
+      "end": 45.746,
+      "text": "la cantiga de"
+    },
+    {
+      "start": 45.758,
+      "end": 46.119,
+      "text": "amigo,"
+    },
+    {
+      "start": 46.395,
+      "end": 46.792,
+      "text": "en voz de"
+    },
+    {
+      "start": 46.804,
+      "end": 47.801,
+      "text": "mujer enamorada y"
+    },
+    {
+      "start": 47.813,
+      "end": 48.919,
+      "text": "de raíz autóctona;"
+    },
+    {
+      "start": 49.085,
+      "end": 49.795,
+      "text": "la de escarnio"
+    },
+    {
+      "start": 49.806,
+      "end": 50.384,
+      "text": "y maldecir,"
+    },
+    {
+      "start": 50.744,
+      "end": 51.453,
+      "text": "dedicada a la"
+    },
+    {
+      "start": 51.465,
+      "end": 52.03,
+      "text": "burla y la"
+    },
+    {
+      "start": 52.042,
+      "end": 52.451,
+      "text": "sátira;"
+    },
+    {
+      "start": 52.703,
+      "end": 53.292,
+      "text": "y la cantiga"
+    },
+    {
+      "start": 53.304,
+      "end": 53.616,
+      "text": "de amor,"
+    },
+    {
+      "start": 53.965,
+      "end": 54.542,
+      "text": "heredera de la"
+    },
+    {
+      "start": 54.554,
+      "end": 55.576,
+      "text": "fin amors provenzal,"
+    },
+    {
+      "start": 55.888,
+      "end": 56.381,
+      "text": "donde un yo"
+    },
+    {
+      "start": 56.393,
+      "end": 57.463,
+      "text": "masculino declara su"
+    },
+    {
+      "start": 57.475,
+      "end": 58.352,
+      "text": "sumisión a una"
+    },
+    {
+      "start": 58.364,
+      "end": 58.99,
+      "text": "dama noble."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 7.968,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "La <span>cantiga</span> cortesana",
+      "badgeSub": "Letra y música para palacio · s. XIII",
+      "badgeAt": 0.5
+    },
+    {
+      "type": "duelo",
+      "start": 7.968,
+      "end": 20.76,
+      "title": "<span>Trobador</span> frente a <span>juglar</span>",
+      "left": {
+        "img": "assets/trobador_rey.png",
+        "aura": "gold",
+        "title": "Trobador",
+        "sub": "Noble o rey · letra y melodía",
+        "at": 8.5
+      },
+      "right": {
+        "img": "assets/juglar_viola.png",
+        "aura": "teal",
+        "title": "Juglar",
+        "sub": "Intérprete profesional en corte",
+        "at": 14.2
+      },
+      "arrow": {
+        "label": "ejecución",
+        "at": 13.5
+      },
+      "pill": {
+        "text": "Composición autoral vs. ejecución musical",
+        "at": 17.8
+      }
+    },
+    {
+      "type": "duelo",
+      "start": 20.76,
+      "end": 38.256,
+      "title": "<span>Galaicoportugués</span> vs. castellano",
+      "left": {
+        "img": "assets/laud_galaico.png",
+        "aura": "gold",
+        "title": "Galaicoportugués",
+        "sub": "Canto secular y mariano",
+        "at": 21.5
+      },
+      "right": {
+        "img": "assets/codice_prosa.png",
+        "aura": "night",
+        "title": "Castellano",
+        "sub": "Prosa jurídica, histórica y científica",
+        "at": 32.0
+      },
+      "arrow": {
+        "label": "reparto",
+        "at": 31.2
+      },
+      "footer": {
+        "text": "Castilla, León y Portugal · Partidas y Estoria",
+        "at": 34.8
+      }
+    },
+    {
+      "type": "constelacion",
+      "start": 38.256,
+      "end": 60.168,
+      "title": "<span>Tres géneros</span> seculares",
+      "core": {
+        "img": "assets/laud_galaico.png",
+        "aura": "gold",
+        "title": "Cantigas seculares",
+        "sub": "Influencia occitana",
+        "at": 38.8
+      },
+      "satellites": [
+        {
+          "label": "Cantiga de amigo",
+          "sub": "Voz femenina · raíz autóctona",
+          "at": 44.0
+        },
+        {
+          "label": "Escarnio y maldecir",
+          "sub": "Burla y sátira cortesana",
+          "at": 49.0
+        },
+        {
+          "label": "Cantiga de amor",
+          "sub": "Fin'amors · sumisión a la dama",
+          "at": 53.5,
+          "highlightAt": 56.5
+        }
+      ],
+      "pill": {
+        "text": "Base provenzal del yo masculino sumiso",
+        "at": 57.5
+      }
+    }
+  ]
+}

@@ -3491,6 +3491,1396 @@ window.REELS_CATALOG = {
           ]
         },
         {
+          "name": "Alfonso X - Exposición Reescrita",
+          "path": "Española/Alfonso X - Exposición Reescrita",
+          "folders": [],
+          "videos": [
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_01_introduccion",
+              "title": "01 · Introducción: Mapa de la exposición",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 60.336,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/01_introduccion/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/01_introduccion/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_01_introduccion",
+                "title": "01 · Introducción: Mapa de la exposición",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Alvar · Montoya · Snow",
+                "duration": 60.336,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.651,
+                    "text": "El tema de"
+                  },
+                  {
+                    "start": 0.663,
+                    "end": 1.552,
+                    "text": "esta exposición es"
+                  },
+                  {
+                    "start": 1.564,
+                    "end": 2.454,
+                    "text": "la transmutación a"
+                  },
+                  {
+                    "start": 2.466,
+                    "end": 3.031,
+                    "text": "lo divino de"
+                  },
+                  {
+                    "start": 3.043,
+                    "end": 3.993,
+                    "text": "la lírica secular"
+                  },
+                  {
+                    "start": 4.004,
+                    "end": 5.014,
+                    "text": "galaicoportuguesa en"
+                  },
+                  {
+                    "start": 5.026,
+                    "end": 5.723,
+                    "text": "las Cantigas de"
+                  },
+                  {
+                    "start": 5.735,
+                    "end": 6.432,
+                    "text": "Santa María de"
+                  },
+                  {
+                    "start": 6.444,
+                    "end": 7.418,
+                    "text": "Alfonso X el"
+                  },
+                  {
+                    "start": 7.43,
+                    "end": 7.815,
+                    "text": "Sabio."
+                  },
+                  {
+                    "start": 9.362,
+                    "end": 9.939,
+                    "text": "El rey toma"
+                  },
+                  {
+                    "start": 9.951,
+                    "end": 10.54,
+                    "text": "las formas de"
+                  },
+                  {
+                    "start": 10.552,
+                    "end": 11.622,
+                    "text": "la poesía cortesana"
+                  },
+                  {
+                    "start": 11.634,
+                    "end": 12.463,
+                    "text": "y el vocabulario"
+                  },
+                  {
+                    "start": 12.475,
+                    "end": 13.353,
+                    "text": "del amor cortés,"
+                  },
+                  {
+                    "start": 13.605,
+                    "end": 14.362,
+                    "text": "que los trovadores"
+                  },
+                  {
+                    "start": 14.374,
+                    "end": 15.107,
+                    "text": "dirigían a las"
+                  },
+                  {
+                    "start": 15.119,
+                    "end": 15.648,
+                    "text": "damas en los"
+                  },
+                  {
+                    "start": 15.66,
+                    "end": 16.213,
+                    "text": "palacios,"
+                  },
+                  {
+                    "start": 16.405,
+                    "end": 17.031,
+                    "text": "y los emplea"
+                  },
+                  {
+                    "start": 17.042,
+                    "end": 17.703,
+                    "text": "para alabar a"
+                  },
+                  {
+                    "start": 17.715,
+                    "end": 18.629,
+                    "text": "la Virgen María."
+                  },
+                  {
+                    "start": 20.066,
+                    "end": 21.135,
+                    "text": "La exposición tiene"
+                  },
+                  {
+                    "start": 21.148,
+                    "end": 22.013,
+                    "text": "tres partes."
+                  },
+                  {
+                    "start": 22.853,
+                    "end": 23.286,
+                    "text": "Primero,"
+                  },
+                  {
+                    "start": 23.586,
+                    "end": 24.163,
+                    "text": "el punto de"
+                  },
+                  {
+                    "start": 24.175,
+                    "end": 25.1,
+                    "text": "partida secular:"
+                  },
+                  {
+                    "start": 25.341,
+                    "end": 25.773,
+                    "text": "la lengua,"
+                  },
+                  {
+                    "start": 26.098,
+                    "end": 27.3,
+                    "text": "los géneros cortesanos"
+                  },
+                  {
+                    "start": 27.312,
+                    "end": 27.744,
+                    "text": "y el amor"
+                  },
+                  {
+                    "start": 27.756,
+                    "end": 28.658,
+                    "text": "cortés desde Bien"
+                  },
+                  {
+                    "start": 28.67,
+                    "end": 29.031,
+                    "text": "sabía,"
+                  },
+                  {
+                    "start": 29.319,
+                    "end": 30.053,
+                    "text": "señora mía."
+                  },
+                  {
+                    "start": 30.881,
+                    "end": 31.362,
+                    "text": "Segundo,"
+                  },
+                  {
+                    "start": 31.687,
+                    "end": 32.396,
+                    "text": "la organización de"
+                  },
+                  {
+                    "start": 32.408,
+                    "end": 33.081,
+                    "text": "las Cantigas de"
+                  },
+                  {
+                    "start": 33.093,
+                    "end": 33.898,
+                    "text": "Santa María y"
+                  },
+                  {
+                    "start": 33.91,
+                    "end": 34.559,
+                    "text": "el pacto del"
+                  },
+                  {
+                    "start": 34.571,
+                    "end": 35.136,
+                    "text": "Prólogo B,"
+                  },
+                  {
+                    "start": 35.401,
+                    "end": 36.206,
+                    "text": "donde Alfonso se"
+                  },
+                  {
+                    "start": 36.218,
+                    "end": 37.372,
+                    "text": "postula como trovador"
+                  },
+                  {
+                    "start": 37.384,
+                    "end": 38.045,
+                    "text": "de la Virgen."
+                  },
+                  {
+                    "start": 38.886,
+                    "end": 39.331,
+                    "text": "Tercero,"
+                  },
+                  {
+                    "start": 39.656,
+                    "end": 40.352,
+                    "text": "esa inversión en"
+                  },
+                  {
+                    "start": 40.365,
+                    "end": 41.242,
+                    "text": "la Cantiga 10,"
+                  },
+                  {
+                    "start": 41.543,
+                    "end": 42.107,
+                    "text": "que opone la"
+                  },
+                  {
+                    "start": 42.119,
+                    "end": 42.949,
+                    "text": "piedad de María"
+                  },
+                  {
+                    "start": 42.961,
+                    "end": 43.357,
+                    "text": "a la dama"
+                  },
+                  {
+                    "start": 43.369,
+                    "end": 43.694,
+                    "text": "cruel,"
+                  },
+                  {
+                    "start": 44.006,
+                    "end": 44.223,
+                    "text": "y en la"
+                  },
+                  {
+                    "start": 44.235,
+                    "end": 45.882,
+                    "text": "Cantiga 279,"
+                  },
+                  {
+                    "start": 46.146,
+                    "end": 46.686,
+                    "text": "donde el rey"
+                  },
+                  {
+                    "start": 46.699,
+                    "end": 47.576,
+                    "text": "enfermo recibe la"
+                  },
+                  {
+                    "start": 47.588,
+                    "end": 48.489,
+                    "text": "curación antes del"
+                  },
+                  {
+                    "start": 48.502,
+                    "end": 48.887,
+                    "text": "cierre."
+                  },
+                  {
+                    "start": 50.378,
+                    "end": 51.496,
+                    "text": "Este recorrido muestra"
+                  },
+                  {
+                    "start": 51.508,
+                    "end": 52.602,
+                    "text": "cómo Alfonso X,"
+                  },
+                  {
+                    "start": 52.926,
+                    "end": 53.612,
+                    "text": "desde su propia"
+                  },
+                  {
+                    "start": 53.623,
+                    "end": 54.693,
+                    "text": "práctica como trovador"
+                  },
+                  {
+                    "start": 54.705,
+                    "end": 55.114,
+                    "text": "secular,"
+                  },
+                  {
+                    "start": 55.306,
+                    "end": 56.364,
+                    "text": "transforma el código"
+                  },
+                  {
+                    "start": 56.376,
+                    "end": 57.205,
+                    "text": "del amor cortés"
+                  },
+                  {
+                    "start": 57.217,
+                    "end": 57.878,
+                    "text": "en un vínculo"
+                  },
+                  {
+                    "start": 57.89,
+                    "end": 58.551,
+                    "text": "de devoción y"
+                  },
+                  {
+                    "start": 58.563,
+                    "end": 59.176,
+                    "text": "salvación."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 9.264,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Transmutación <span>a lo divino</span>",
+                    "badgeSub": "De la lírica secular a las CSM",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 9.264,
+                    "end": 19.968,
+                    "title": "Del palacio a la <span>Virgen María</span>",
+                    "left": {
+                      "img": "assets/trovador.png",
+                      "aura": "crimson",
+                      "title": "Poesía cortesana",
+                      "sub": "Amor cortés para damas",
+                      "at": 9.8,
+                      "dimAt": 16.5
+                    },
+                    "right": {
+                      "img": "assets/virgen_estrella.png",
+                      "aura": "gold",
+                      "title": "Cantigas de Santa María",
+                      "sub": "Alabanza a la Virgen",
+                      "at": 15.8
+                    },
+                    "arrow": {
+                      "label": "a lo divino",
+                      "at": 15.0
+                    },
+                    "pill": {
+                      "text": "Mismas formas, nuevo destinatario",
+                      "at": 17.5
+                    }
+                  },
+                  {
+                    "type": "escalera",
+                    "start": 19.968,
+                    "end": 50.28,
+                    "title": "<span>Tres partes</span> de la exposición",
+                    "steps": [
+                      {
+                        "img": "assets/trovador.png",
+                        "name": "1. Punto de partida secular",
+                        "sub": "Lengua, géneros y amor cortés",
+                        "at": 21.5
+                      },
+                      {
+                        "img": "assets/pergamino_prologo.png",
+                        "name": "2. Cancionero y Prólogo B",
+                        "sub": "Pacto de trovador de la Virgen",
+                        "at": 30.0
+                      },
+                      {
+                        "img": "assets/corona_curacion.png",
+                        "name": "3. Cantigas 10 y 279",
+                        "sub": "Piedad, curación y salvación",
+                        "at": 39.5,
+                        "highlightAt": 45.0
+                      }
+                    ],
+                    "footer": {
+                      "text": "Bien sabía, señora mía → CSM 10, 279 y cierre",
+                      "at": 47.0
+                    }
+                  },
+                  {
+                    "type": "metamorfosis",
+                    "start": 50.28,
+                    "end": 60.336,
+                    "title": "Código cortés → <span>salvación</span>",
+                    "from": {
+                      "img": "assets/trovador.png",
+                      "aura": "crimson",
+                      "title": "Trovador secular",
+                      "sub": "Servicio cortesano",
+                      "at": 50.8
+                    },
+                    "to": {
+                      "img": "assets/virgen_estrella.png",
+                      "aura": "gold",
+                      "title": "Vínculo mariano",
+                      "sub": "Devoción y salvación"
+                    },
+                    "morphAt": 55.2,
+                    "bridgeLabel": "transmutación",
+                    "pill": {
+                      "text": "Transformación desde la práctica trovadoresca",
+                      "at": 57.0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_02_lengua_y_generos",
+              "title": "02 · Lengua poética y géneros seculares",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 60.168,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/02_lengua_y_generos_seculares/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/02_lengua_y_generos_seculares/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_02_lengua_y_generos",
+                "title": "02 · Lengua poética y géneros seculares",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Disalvo (Clase 6) · Alvar · Montoya Martínez",
+                "duration": 60.168,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.687,
+                    "text": "En las cortes"
+                  },
+                  {
+                    "start": 0.699,
+                    "end": 1.816,
+                    "text": "peninsulares del siglo"
+                  },
+                  {
+                    "start": 1.829,
+                    "end": 2.129,
+                    "text": "trece,"
+                  },
+                  {
+                    "start": 2.382,
+                    "end": 3.139,
+                    "text": "la pieza creada"
+                  },
+                  {
+                    "start": 3.151,
+                    "end": 3.68,
+                    "text": "con letra y"
+                  },
+                  {
+                    "start": 3.692,
+                    "end": 4.521,
+                    "text": "música para ser"
+                  },
+                  {
+                    "start": 4.533,
+                    "end": 5.459,
+                    "text": "cantada en palacio"
+                  },
+                  {
+                    "start": 5.471,
+                    "end": 6.541,
+                    "text": "se llamaba cantiga."
+                  },
+                  {
+                    "start": 8.066,
+                    "end": 8.883,
+                    "text": "Quien componía los"
+                  },
+                  {
+                    "start": 8.895,
+                    "end": 9.436,
+                    "text": "versos y la"
+                  },
+                  {
+                    "start": 9.448,
+                    "end": 10.253,
+                    "text": "melodía era el"
+                  },
+                  {
+                    "start": 10.266,
+                    "end": 10.675,
+                    "text": "trobador,"
+                  },
+                  {
+                    "start": 10.963,
+                    "end": 11.756,
+                    "text": "muchas veces un"
+                  },
+                  {
+                    "start": 11.768,
+                    "end": 12.393,
+                    "text": "noble o un"
+                  },
+                  {
+                    "start": 12.405,
+                    "end": 12.645,
+                    "text": "rey."
+                  },
+                  {
+                    "start": 13.473,
+                    "end": 13.99,
+                    "text": "En cambio,"
+                  },
+                  {
+                    "start": 14.242,
+                    "end": 14.831,
+                    "text": "el juglar era"
+                  },
+                  {
+                    "start": 14.843,
+                    "end": 15.384,
+                    "text": "el intérprete"
+                  },
+                  {
+                    "start": 15.396,
+                    "end": 16.478,
+                    "text": "profesional encargado"
+                  },
+                  {
+                    "start": 16.49,
+                    "end": 17.415,
+                    "text": "de ejecutar esas"
+                  },
+                  {
+                    "start": 17.427,
+                    "end": 17.956,
+                    "text": "piezas con"
+                  },
+                  {
+                    "start": 17.968,
+                    "end": 18.989,
+                    "text": "instrumentos ante la"
+                  },
+                  {
+                    "start": 19.002,
+                    "end": 19.411,
+                    "text": "corte."
+                  },
+                  {
+                    "start": 20.858,
+                    "end": 21.591,
+                    "text": "Durante el siglo"
+                  },
+                  {
+                    "start": 21.603,
+                    "end": 22.385,
+                    "text": "trece y parte"
+                  },
+                  {
+                    "start": 22.397,
+                    "end": 23.046,
+                    "text": "del catorce,"
+                  },
+                  {
+                    "start": 23.322,
+                    "end": 24.283,
+                    "text": "el galaicoportugués"
+                  },
+                  {
+                    "start": 24.296,
+                    "end": 24.812,
+                    "text": "fue la lengua"
+                  },
+                  {
+                    "start": 24.824,
+                    "end": 25.786,
+                    "text": "común de prestigio"
+                  },
+                  {
+                    "start": 25.798,
+                    "end": 26.314,
+                    "text": "para el canto"
+                  },
+                  {
+                    "start": 26.327,
+                    "end": 27.469,
+                    "text": "cortesano en Castilla,"
+                  },
+                  {
+                    "start": 27.721,
+                    "end": 28.659,
+                    "text": "León y Portugal."
+                  },
+                  {
+                    "start": 29.498,
+                    "end": 30.495,
+                    "text": "Alfonso X lo"
+                  },
+                  {
+                    "start": 30.508,
+                    "end": 31.192,
+                    "text": "eligió para su"
+                  },
+                  {
+                    "start": 31.205,
+                    "end": 32.106,
+                    "text": "poesía secular y"
+                  },
+                  {
+                    "start": 32.118,
+                    "end": 32.491,
+                    "text": "mariana,"
+                  },
+                  {
+                    "start": 32.743,
+                    "end": 33.272,
+                    "text": "reservando el"
+                  },
+                  {
+                    "start": 33.284,
+                    "end": 34.209,
+                    "text": "castellano para la"
+                  },
+                  {
+                    "start": 34.222,
+                    "end": 35.039,
+                    "text": "prosa jurídica,"
+                  },
+                  {
+                    "start": 35.219,
+                    "end": 36.169,
+                    "text": "historiográfica y"
+                  },
+                  {
+                    "start": 36.181,
+                    "end": 36.854,
+                    "text": "científica."
+                  },
+                  {
+                    "start": 38.354,
+                    "end": 39.172,
+                    "text": "Bajo la influencia"
+                  },
+                  {
+                    "start": 39.183,
+                    "end": 40.133,
+                    "text": "métrica y musical"
+                  },
+                  {
+                    "start": 40.145,
+                    "end": 40.674,
+                    "text": "de la poesía"
+                  },
+                  {
+                    "start": 40.686,
+                    "end": 41.539,
+                    "text": "occitana del sur"
+                  },
+                  {
+                    "start": 41.551,
+                    "end": 42.02,
+                    "text": "de Francia,"
+                  },
+                  {
+                    "start": 42.332,
+                    "end": 43.33,
+                    "text": "las cantigas seculares"
+                  },
+                  {
+                    "start": 43.342,
+                    "end": 44.111,
+                    "text": "se dividían en"
+                  },
+                  {
+                    "start": 44.123,
+                    "end": 44.881,
+                    "text": "tres géneros:"
+                  },
+                  {
+                    "start": 45.169,
+                    "end": 45.746,
+                    "text": "la cantiga de"
+                  },
+                  {
+                    "start": 45.758,
+                    "end": 46.119,
+                    "text": "amigo,"
+                  },
+                  {
+                    "start": 46.395,
+                    "end": 46.792,
+                    "text": "en voz de"
+                  },
+                  {
+                    "start": 46.804,
+                    "end": 47.801,
+                    "text": "mujer enamorada y"
+                  },
+                  {
+                    "start": 47.813,
+                    "end": 48.919,
+                    "text": "de raíz autóctona;"
+                  },
+                  {
+                    "start": 49.085,
+                    "end": 49.795,
+                    "text": "la de escarnio"
+                  },
+                  {
+                    "start": 49.806,
+                    "end": 50.384,
+                    "text": "y maldecir,"
+                  },
+                  {
+                    "start": 50.744,
+                    "end": 51.453,
+                    "text": "dedicada a la"
+                  },
+                  {
+                    "start": 51.465,
+                    "end": 52.03,
+                    "text": "burla y la"
+                  },
+                  {
+                    "start": 52.042,
+                    "end": 52.451,
+                    "text": "sátira;"
+                  },
+                  {
+                    "start": 52.703,
+                    "end": 53.292,
+                    "text": "y la cantiga"
+                  },
+                  {
+                    "start": 53.304,
+                    "end": 53.616,
+                    "text": "de amor,"
+                  },
+                  {
+                    "start": 53.965,
+                    "end": 54.542,
+                    "text": "heredera de la"
+                  },
+                  {
+                    "start": 54.554,
+                    "end": 55.576,
+                    "text": "fin amors provenzal,"
+                  },
+                  {
+                    "start": 55.888,
+                    "end": 56.381,
+                    "text": "donde un yo"
+                  },
+                  {
+                    "start": 56.393,
+                    "end": 57.463,
+                    "text": "masculino declara su"
+                  },
+                  {
+                    "start": 57.475,
+                    "end": 58.352,
+                    "text": "sumisión a una"
+                  },
+                  {
+                    "start": 58.364,
+                    "end": 58.99,
+                    "text": "dama noble."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 7.968,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "La <span>cantiga</span> cortesana",
+                    "badgeSub": "Letra y música para palacio · s. XIII",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 7.968,
+                    "end": 20.76,
+                    "title": "<span>Trobador</span> frente a <span>juglar</span>",
+                    "left": {
+                      "img": "assets/trobador_rey.png",
+                      "aura": "gold",
+                      "title": "Trobador",
+                      "sub": "Noble o rey · letra y melodía",
+                      "at": 8.5
+                    },
+                    "right": {
+                      "img": "assets/juglar_viola.png",
+                      "aura": "teal",
+                      "title": "Juglar",
+                      "sub": "Intérprete profesional en corte",
+                      "at": 14.2
+                    },
+                    "arrow": {
+                      "label": "ejecución",
+                      "at": 13.5
+                    },
+                    "pill": {
+                      "text": "Composición autoral vs. ejecución musical",
+                      "at": 17.8
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 20.76,
+                    "end": 38.256,
+                    "title": "<span>Galaicoportugués</span> vs. castellano",
+                    "left": {
+                      "img": "assets/laud_galaico.png",
+                      "aura": "gold",
+                      "title": "Galaicoportugués",
+                      "sub": "Canto secular y mariano",
+                      "at": 21.5
+                    },
+                    "right": {
+                      "img": "assets/codice_prosa.png",
+                      "aura": "night",
+                      "title": "Castellano",
+                      "sub": "Prosa jurídica, histórica y científica",
+                      "at": 32.0
+                    },
+                    "arrow": {
+                      "label": "reparto",
+                      "at": 31.2
+                    },
+                    "footer": {
+                      "text": "Castilla, León y Portugal · Partidas y Estoria",
+                      "at": 34.8
+                    }
+                  },
+                  {
+                    "type": "constelacion",
+                    "start": 38.256,
+                    "end": 60.168,
+                    "title": "<span>Tres géneros</span> seculares",
+                    "core": {
+                      "img": "assets/laud_galaico.png",
+                      "aura": "gold",
+                      "title": "Cantigas seculares",
+                      "sub": "Influencia occitana",
+                      "at": 38.8
+                    },
+                    "satellites": [
+                      {
+                        "label": "Cantiga de amigo",
+                        "sub": "Voz femenina · raíz autóctona",
+                        "at": 44.0
+                      },
+                      {
+                        "label": "Escarnio y maldecir",
+                        "sub": "Burla y sátira cortesana",
+                        "at": 49.0
+                      },
+                      {
+                        "label": "Cantiga de amor",
+                        "sub": "Fin'amors · sumisión a la dama",
+                        "at": 53.5,
+                        "highlightAt": 56.5
+                      }
+                    ],
+                    "pill": {
+                      "text": "Base provenzal del yo masculino sumiso",
+                      "at": 57.5
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "alfonso_reescrita_03_amor_cortes",
+              "title": "03 · El amor cortés en Alfonso X",
+              "subtitle": "Exposición Reescrita · Alfonso X",
+              "duration": 67.128,
+              "baseUrl": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/03_amor_cortes_cantigas_seculares/",
+              "cover": "./biblioteca/Espa%C3%B1ola/Alfonso%20X%20-%20Exposici%C3%B3n%20Reescrita/03_amor_cortes_cantigas_seculares/assets/apertura.jpg",
+              "reel": {
+                "id": "alfonso_reescrita_03_amor_cortes",
+                "title": "03 · El amor cortés en Alfonso X",
+                "work": "Exposición Reescrita · Alfonso X",
+                "author": "Alfonso X el Sabio",
+                "folder": "Española",
+                "critics": "Montoya Martínez (Cant. 49–51) · Disalvo",
+                "duration": 67.128,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 1.336,
+                    "text": "Alfonso X cultivó"
+                  },
+                  {
+                    "start": 1.348,
+                    "end": 2.225,
+                    "text": "personalmente el"
+                  },
+                  {
+                    "start": 2.237,
+                    "end": 3.163,
+                    "text": "repertorio secular"
+                  },
+                  {
+                    "start": 3.175,
+                    "end": 3.945,
+                    "text": "antes y durante"
+                  },
+                  {
+                    "start": 3.956,
+                    "end": 4.918,
+                    "text": "su obra religiosa:"
+                  },
+                  {
+                    "start": 5.23,
+                    "end": 5.831,
+                    "text": "dejó más de"
+                  },
+                  {
+                    "start": 5.843,
+                    "end": 6.577,
+                    "text": "treinta cantigas"
+                  },
+                  {
+                    "start": 6.588,
+                    "end": 7.213,
+                    "text": "satíricas,"
+                  },
+                  {
+                    "start": 7.49,
+                    "end": 7.983,
+                    "text": "un poema de"
+                  },
+                  {
+                    "start": 7.995,
+                    "end": 9.017,
+                    "text": "hastío donde compara"
+                  },
+                  {
+                    "start": 9.028,
+                    "end": 9.798,
+                    "text": "a los cortesanos"
+                  },
+                  {
+                    "start": 9.81,
+                    "end": 10.651,
+                    "text": "con alacranes y"
+                  },
+                  {
+                    "start": 10.663,
+                    "end": 11.468,
+                    "text": "desea huir al"
+                  },
+                  {
+                    "start": 11.48,
+                    "end": 11.624,
+                    "text": "mar,"
+                  },
+                  {
+                    "start": 11.899,
+                    "end": 12.813,
+                    "text": "y tres cantigas"
+                  },
+                  {
+                    "start": 12.825,
+                    "end": 13.282,
+                    "text": "de amor."
+                  },
+                  {
+                    "start": 14.81,
+                    "end": 15.532,
+                    "text": "En Bien sabía,"
+                  },
+                  {
+                    "start": 15.832,
+                    "end": 16.48,
+                    "text": "señora mía,"
+                  },
+                  {
+                    "start": 16.829,
+                    "end": 17.454,
+                    "text": "junto con Pues"
+                  },
+                  {
+                    "start": 17.466,
+                    "end": 17.755,
+                    "text": "me he de"
+                  },
+                  {
+                    "start": 17.767,
+                    "end": 18.403,
+                    "text": "alejar y Por"
+                  },
+                  {
+                    "start": 18.416,
+                    "end": 18.668,
+                    "text": "Dios,"
+                  },
+                  {
+                    "start": 18.957,
+                    "end": 19.354,
+                    "text": "señora,"
+                  },
+                  {
+                    "start": 19.618,
+                    "end": 20.399,
+                    "text": "operan los cuatro"
+                  },
+                  {
+                    "start": 20.411,
+                    "end": 21.324,
+                    "text": "elementos del amor"
+                  },
+                  {
+                    "start": 21.337,
+                    "end": 21.902,
+                    "text": "cortés."
+                  },
+                  {
+                    "start": 22.741,
+                    "end": 23.162,
+                    "text": "Primero,"
+                  },
+                  {
+                    "start": 23.426,
+                    "end": 24.207,
+                    "text": "el traslado del"
+                  },
+                  {
+                    "start": 24.219,
+                    "end": 25.013,
+                    "text": "vínculo feudal:"
+                  },
+                  {
+                    "start": 25.337,
+                    "end": 26.299,
+                    "text": "el poeta llama"
+                  },
+                  {
+                    "start": 26.311,
+                    "end": 26.78,
+                    "text": "a la mujer"
+                  },
+                  {
+                    "start": 26.791,
+                    "end": 27.429,
+                    "text": "mia senhor,"
+                  },
+                  {
+                    "start": 27.753,
+                    "end": 28.714,
+                    "text": "título masculino de"
+                  },
+                  {
+                    "start": 28.726,
+                    "end": 29.448,
+                    "text": "señor feudal,"
+                  },
+                  {
+                    "start": 29.736,
+                    "end": 30.216,
+                    "text": "y se vuelve"
+                  },
+                  {
+                    "start": 30.229,
+                    "end": 30.878,
+                    "text": "su vasallo."
+                  },
+                  {
+                    "start": 31.719,
+                    "end": 32.188,
+                    "text": "Segundo,"
+                  },
+                  {
+                    "start": 32.488,
+                    "end": 33.054,
+                    "text": "la hipérbole"
+                  },
+                  {
+                    "start": 33.065,
+                    "end": 33.738,
+                    "text": "trovadoresca:"
+                  },
+                  {
+                    "start": 34.039,
+                    "end": 34.7,
+                    "text": "la proclama la"
+                  },
+                  {
+                    "start": 34.712,
+                    "end": 35.517,
+                    "text": "mejor dama e"
+                  },
+                  {
+                    "start": 35.529,
+                    "end": 36.515,
+                    "text": "incomparable en el"
+                  },
+                  {
+                    "start": 36.527,
+                    "end": 36.876,
+                    "text": "mundo."
+                  },
+                  {
+                    "start": 38.306,
+                    "end": 38.775,
+                    "text": "Tercero,"
+                  },
+                  {
+                    "start": 39.087,
+                    "end": 39.664,
+                    "text": "la coita o"
+                  },
+                  {
+                    "start": 39.676,
+                    "end": 40.734,
+                    "text": "sufrimiento amoroso:"
+                  },
+                  {
+                    "start": 41.022,
+                    "end": 41.696,
+                    "text": "la dama altiva"
+                  },
+                  {
+                    "start": 41.707,
+                    "end": 42.681,
+                    "text": "y distante provoca"
+                  },
+                  {
+                    "start": 42.693,
+                    "end": 43.703,
+                    "text": "una pena constante"
+                  },
+                  {
+                    "start": 43.715,
+                    "end": 44.195,
+                    "text": "que quita el"
+                  },
+                  {
+                    "start": 44.208,
+                    "end": 45.012,
+                    "text": "sueño y hace"
+                  },
+                  {
+                    "start": 45.025,
+                    "end": 45.867,
+                    "text": "perder el juicio."
+                  },
+                  {
+                    "start": 46.694,
+                    "end": 47.043,
+                    "text": "Cuarto,"
+                  },
+                  {
+                    "start": 47.355,
+                    "end": 47.823,
+                    "text": "la muerte de"
+                  },
+                  {
+                    "start": 47.835,
+                    "end": 48.701,
+                    "text": "amor como cierre"
+                  },
+                  {
+                    "start": 48.713,
+                    "end": 49.278,
+                    "text": "retórico:"
+                  },
+                  {
+                    "start": 49.53,
+                    "end": 50.359,
+                    "text": "el hablante supera"
+                  },
+                  {
+                    "start": 50.371,
+                    "end": 50.828,
+                    "text": "el dolor de"
+                  },
+                  {
+                    "start": 50.84,
+                    "end": 51.742,
+                    "text": "Paris y Tristán"
+                  },
+                  {
+                    "start": 51.754,
+                    "end": 52.342,
+                    "text": "y anuncia que"
+                  },
+                  {
+                    "start": 52.355,
+                    "end": 53.148,
+                    "text": "morirá por esa"
+                  },
+                  {
+                    "start": 53.16,
+                    "end": 53.448,
+                    "text": "dama."
+                  },
+                  {
+                    "start": 54.914,
+                    "end": 55.214,
+                    "text": "Así,"
+                  },
+                  {
+                    "start": 55.527,
+                    "end": 56.032,
+                    "text": "en la poesía"
+                  },
+                  {
+                    "start": 56.044,
+                    "end": 56.982,
+                    "text": "secular de Alfonso"
+                  },
+                  {
+                    "start": 56.993,
+                    "end": 57.414,
+                    "text": "X,"
+                  },
+                  {
+                    "start": 57.739,
+                    "end": 58.76,
+                    "text": "el servicio amoroso"
+                  },
+                  {
+                    "start": 58.772,
+                    "end": 59.518,
+                    "text": "deja al trovador"
+                  },
+                  {
+                    "start": 59.529,
+                    "end": 60.202,
+                    "text": "atrapado en la"
+                  },
+                  {
+                    "start": 60.215,
+                    "end": 61.261,
+                    "text": "pérdida del sentido,"
+                  },
+                  {
+                    "start": 61.489,
+                    "end": 62.45,
+                    "text": "el tormento continuo"
+                  },
+                  {
+                    "start": 62.462,
+                    "end": 62.979,
+                    "text": "y una queja"
+                  },
+                  {
+                    "start": 62.991,
+                    "end": 63.856,
+                    "text": "mortal ante una"
+                  },
+                  {
+                    "start": 63.868,
+                    "end": 64.83,
+                    "text": "señora terrenal que"
+                  },
+                  {
+                    "start": 64.842,
+                    "end": 65.972,
+                    "text": "permanece distante."
+                  }
+                ],
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 14.712,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Obra <span>profana</span> alfonsí",
+                    "badgeSub": "+30 satíricas · alacranes · 3 de amor",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 14.712,
+                    "end": 38.208,
+                    "title": "<span>Mia senhor</span> e hipérbole",
+                    "left": {
+                      "img": "assets/vasallo_senhor.png",
+                      "aura": "gold",
+                      "title": "Vínculo feudal",
+                      "sub": "Mia senhor · poeta vasallo",
+                      "at": 22.5
+                    },
+                    "right": {
+                      "img": "assets/corona_dama.png",
+                      "aura": "crimson",
+                      "title": "Hipérbole",
+                      "sub": "La mejor dama e incomparable",
+                      "at": 31.0
+                    },
+                    "arrow": {
+                      "label": "vasallaje",
+                      "at": 29.8
+                    },
+                    "pill": {
+                      "text": "Bien sabía, señora mía · Cantigas 49–51",
+                      "at": 16.0
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 38.208,
+                    "end": 54.816,
+                    "title": "<span>Coita</span> y muerte de amor",
+                    "left": {
+                      "img": "assets/coita_insomnio.png",
+                      "aura": "night",
+                      "title": "Coita",
+                      "sub": "Dama altiva · insomnio y sinrazón",
+                      "at": 39.0
+                    },
+                    "right": {
+                      "img": "assets/muerte_amor.png",
+                      "aura": "crimson",
+                      "title": "Muerte de amor",
+                      "sub": "Supera a Paris y Tristán",
+                      "at": 47.0
+                    },
+                    "arrow": {
+                      "label": "desenlace",
+                      "at": 46.2
+                    },
+                    "pill": {
+                      "text": "Cierre retórico ante el desdén",
+                      "at": 51.5
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "start": 54.816,
+                    "end": 67.128,
+                    "title": "Trampa del <span>servicio secular</span>",
+                    "img": "assets/coita_insomnio.png",
+                    "aura": "crimson",
+                    "caption": {
+                      "text": "Pérdida del sentido, tormento y queja mortal",
+                      "at": 58.0
+                    },
+                    "arrowAt": 62.0,
+                    "pill": {
+                      "text": "Señora terrenal que permanece distante",
+                      "at": 63.5
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "name": "Fray Luis de León",
           "path": "Española/Fray Luis de León",
           "folders": [],

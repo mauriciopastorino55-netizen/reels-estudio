@@ -1,0 +1,434 @@
+{
+  "id": "alfonso_reescrita_01_introduccion",
+  "title": "01 · Introducción: Mapa de la exposición",
+  "work": "Exposición Reescrita · Alfonso X",
+  "author": "Alfonso X el Sabio",
+  "folder": "Española",
+  "critics": "Disalvo (Clase 6) · Alvar · Montoya · Snow",
+  "duration": 60.336,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.651,
+      "text": "El tema de"
+    },
+    {
+      "start": 0.663,
+      "end": 1.552,
+      "text": "esta exposición es"
+    },
+    {
+      "start": 1.564,
+      "end": 2.454,
+      "text": "la transmutación a"
+    },
+    {
+      "start": 2.466,
+      "end": 3.031,
+      "text": "lo divino de"
+    },
+    {
+      "start": 3.043,
+      "end": 3.993,
+      "text": "la lírica secular"
+    },
+    {
+      "start": 4.004,
+      "end": 5.014,
+      "text": "galaicoportuguesa en"
+    },
+    {
+      "start": 5.026,
+      "end": 5.723,
+      "text": "las Cantigas de"
+    },
+    {
+      "start": 5.735,
+      "end": 6.432,
+      "text": "Santa María de"
+    },
+    {
+      "start": 6.444,
+      "end": 7.418,
+      "text": "Alfonso X el"
+    },
+    {
+      "start": 7.43,
+      "end": 7.815,
+      "text": "Sabio."
+    },
+    {
+      "start": 9.362,
+      "end": 9.939,
+      "text": "El rey toma"
+    },
+    {
+      "start": 9.951,
+      "end": 10.54,
+      "text": "las formas de"
+    },
+    {
+      "start": 10.552,
+      "end": 11.622,
+      "text": "la poesía cortesana"
+    },
+    {
+      "start": 11.634,
+      "end": 12.463,
+      "text": "y el vocabulario"
+    },
+    {
+      "start": 12.475,
+      "end": 13.353,
+      "text": "del amor cortés,"
+    },
+    {
+      "start": 13.605,
+      "end": 14.362,
+      "text": "que los trovadores"
+    },
+    {
+      "start": 14.374,
+      "end": 15.107,
+      "text": "dirigían a las"
+    },
+    {
+      "start": 15.119,
+      "end": 15.648,
+      "text": "damas en los"
+    },
+    {
+      "start": 15.66,
+      "end": 16.213,
+      "text": "palacios,"
+    },
+    {
+      "start": 16.405,
+      "end": 17.031,
+      "text": "y los emplea"
+    },
+    {
+      "start": 17.042,
+      "end": 17.703,
+      "text": "para alabar a"
+    },
+    {
+      "start": 17.715,
+      "end": 18.629,
+      "text": "la Virgen María."
+    },
+    {
+      "start": 20.066,
+      "end": 21.135,
+      "text": "La exposición tiene"
+    },
+    {
+      "start": 21.148,
+      "end": 22.013,
+      "text": "tres partes."
+    },
+    {
+      "start": 22.853,
+      "end": 23.286,
+      "text": "Primero,"
+    },
+    {
+      "start": 23.586,
+      "end": 24.163,
+      "text": "el punto de"
+    },
+    {
+      "start": 24.175,
+      "end": 25.1,
+      "text": "partida secular:"
+    },
+    {
+      "start": 25.341,
+      "end": 25.773,
+      "text": "la lengua,"
+    },
+    {
+      "start": 26.098,
+      "end": 27.3,
+      "text": "los géneros cortesanos"
+    },
+    {
+      "start": 27.312,
+      "end": 27.744,
+      "text": "y el amor"
+    },
+    {
+      "start": 27.756,
+      "end": 28.658,
+      "text": "cortés desde Bien"
+    },
+    {
+      "start": 28.67,
+      "end": 29.031,
+      "text": "sabía,"
+    },
+    {
+      "start": 29.319,
+      "end": 30.053,
+      "text": "señora mía."
+    },
+    {
+      "start": 30.881,
+      "end": 31.362,
+      "text": "Segundo,"
+    },
+    {
+      "start": 31.687,
+      "end": 32.396,
+      "text": "la organización de"
+    },
+    {
+      "start": 32.408,
+      "end": 33.081,
+      "text": "las Cantigas de"
+    },
+    {
+      "start": 33.093,
+      "end": 33.898,
+      "text": "Santa María y"
+    },
+    {
+      "start": 33.91,
+      "end": 34.559,
+      "text": "el pacto del"
+    },
+    {
+      "start": 34.571,
+      "end": 35.136,
+      "text": "Prólogo B,"
+    },
+    {
+      "start": 35.401,
+      "end": 36.206,
+      "text": "donde Alfonso se"
+    },
+    {
+      "start": 36.218,
+      "end": 37.372,
+      "text": "postula como trovador"
+    },
+    {
+      "start": 37.384,
+      "end": 38.045,
+      "text": "de la Virgen."
+    },
+    {
+      "start": 38.886,
+      "end": 39.331,
+      "text": "Tercero,"
+    },
+    {
+      "start": 39.656,
+      "end": 40.352,
+      "text": "esa inversión en"
+    },
+    {
+      "start": 40.365,
+      "end": 41.242,
+      "text": "la Cantiga 10,"
+    },
+    {
+      "start": 41.543,
+      "end": 42.107,
+      "text": "que opone la"
+    },
+    {
+      "start": 42.119,
+      "end": 42.949,
+      "text": "piedad de María"
+    },
+    {
+      "start": 42.961,
+      "end": 43.357,
+      "text": "a la dama"
+    },
+    {
+      "start": 43.369,
+      "end": 43.694,
+      "text": "cruel,"
+    },
+    {
+      "start": 44.006,
+      "end": 44.223,
+      "text": "y en la"
+    },
+    {
+      "start": 44.235,
+      "end": 45.882,
+      "text": "Cantiga 279,"
+    },
+    {
+      "start": 46.146,
+      "end": 46.686,
+      "text": "donde el rey"
+    },
+    {
+      "start": 46.699,
+      "end": 47.576,
+      "text": "enfermo recibe la"
+    },
+    {
+      "start": 47.588,
+      "end": 48.489,
+      "text": "curación antes del"
+    },
+    {
+      "start": 48.502,
+      "end": 48.887,
+      "text": "cierre."
+    },
+    {
+      "start": 50.378,
+      "end": 51.496,
+      "text": "Este recorrido muestra"
+    },
+    {
+      "start": 51.508,
+      "end": 52.602,
+      "text": "cómo Alfonso X,"
+    },
+    {
+      "start": 52.926,
+      "end": 53.612,
+      "text": "desde su propia"
+    },
+    {
+      "start": 53.623,
+      "end": 54.693,
+      "text": "práctica como trovador"
+    },
+    {
+      "start": 54.705,
+      "end": 55.114,
+      "text": "secular,"
+    },
+    {
+      "start": 55.306,
+      "end": 56.364,
+      "text": "transforma el código"
+    },
+    {
+      "start": 56.376,
+      "end": 57.205,
+      "text": "del amor cortés"
+    },
+    {
+      "start": 57.217,
+      "end": 57.878,
+      "text": "en un vínculo"
+    },
+    {
+      "start": 57.89,
+      "end": 58.551,
+      "text": "de devoción y"
+    },
+    {
+      "start": 58.563,
+      "end": 59.176,
+      "text": "salvación."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 9.264,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Transmutación <span>a lo divino</span>",
+      "badgeSub": "De la lírica secular a las CSM",
+      "badgeAt": 0.5
+    },
+    {
+      "type": "duelo",
+      "start": 9.264,
+      "end": 19.968,
+      "title": "Del palacio a la <span>Virgen María</span>",
+      "left": {
+        "img": "assets/trovador.png",
+        "aura": "crimson",
+        "title": "Poesía cortesana",
+        "sub": "Amor cortés para damas",
+        "at": 9.8,
+        "dimAt": 16.5
+      },
+      "right": {
+        "img": "assets/virgen_estrella.png",
+        "aura": "gold",
+        "title": "Cantigas de Santa María",
+        "sub": "Alabanza a la Virgen",
+        "at": 15.8
+      },
+      "arrow": {
+        "label": "a lo divino",
+        "at": 15.0
+      },
+      "pill": {
+        "text": "Mismas formas, nuevo destinatario",
+        "at": 17.5
+      }
+    },
+    {
+      "type": "escalera",
+      "start": 19.968,
+      "end": 50.28,
+      "title": "<span>Tres partes</span> de la exposición",
+      "steps": [
+        {
+          "img": "assets/trovador.png",
+          "name": "1. Punto de partida secular",
+          "sub": "Lengua, géneros y amor cortés",
+          "at": 21.5
+        },
+        {
+          "img": "assets/pergamino_prologo.png",
+          "name": "2. Cancionero y Prólogo B",
+          "sub": "Pacto de trovador de la Virgen",
+          "at": 30.0
+        },
+        {
+          "img": "assets/corona_curacion.png",
+          "name": "3. Cantigas 10 y 279",
+          "sub": "Piedad, curación y salvación",
+          "at": 39.5,
+          "highlightAt": 45.0
+        }
+      ],
+      "footer": {
+        "text": "Bien sabía, señora mía → CSM 10, 279 y cierre",
+        "at": 47.0
+      }
+    },
+    {
+      "type": "metamorfosis",
+      "start": 50.28,
+      "end": 60.336,
+      "title": "Código cortés → <span>salvación</span>",
+      "from": {
+        "img": "assets/trovador.png",
+        "aura": "crimson",
+        "title": "Trovador secular",
+        "sub": "Servicio cortesano",
+        "at": 50.8
+      },
+      "to": {
+        "img": "assets/virgen_estrella.png",
+        "aura": "gold",
+        "title": "Vínculo mariano",
+        "sub": "Devoción y salvación"
+      },
+      "morphAt": 55.2,
+      "bridgeLabel": "transmutación",
+      "pill": {
+        "text": "Transformación desde la práctica trovadoresca",
+        "at": 57.0
+      }
+    }
+  ]
+}
