@@ -5680,59 +5680,56 @@ window.REELS_CATALOG = {
                   {
                     "type": "clave",
                     "start": 12.216,
-                    "end": 36.336,
-                    "critic": "Disalvo (Clase 6)",
-                    "img": "assets/entendedor_razon.png",
-                    "aura": "gold",
-                    "title": "<span>Maestría</span> y entendimento",
+                    "end": 19.8,
+                    "critic": "Forma métrica",
+                    "title": "La <span>cantiga de maestría</span>",
                     "points": [
                       {
-                        "label": "Forma",
-                        "text": "Cantiga de maestría: sin estribillo y con encabalgamiento",
-                        "at": 13.0
+                        "label": "Estructura",
+                        "text": "Estrofas continuas sin estribillo",
+                        "at": 12.6
                       },
                       {
-                        "label": "Juicio",
-                        "text": "Entendimento y razón frente a la locura secular",
-                        "at": 19.5
+                        "label": "Enlace",
+                        "text": "Encabalgamientos entre coplas",
+                        "at": 14.8
                       },
                       {
-                        "label": "Grado",
-                        "text": "Entendedor: aceptado de palabra (Cantiga 130)",
-                        "at": 27.5
+                        "label": "Proyecto",
+                        "text": "Funda la transmutación en 3 movimientos",
+                        "at": 17.2
                       }
-                    ],
-                    "pill": {
-                      "text": "Escala provenzal: fenhedor, pregador, entendedor, drudo",
-                      "at": 32.0
-                    }
+                    ]
                   },
                   {
-                    "type": "duelo",
-                    "start": 36.336,
+                    "type": "escalera",
+                    "start": 19.8,
                     "end": 53.784,
-                    "title": "<span>Hipérbole</span> y <span>palinodia</span>",
-                    "left": {
-                      "img": "assets/hiperbole_estrella.png",
-                      "aura": "gold",
-                      "title": "Hipérbole verdadera",
-                      "sub": "La mejor criatura de Dios",
-                      "at": 37.0
-                    },
-                    "right": {
-                      "img": "assets/palinodia_lira.png",
-                      "aura": "crimson",
-                      "title": "Palinodia (Snow)",
-                      "sub": "Deja las damas por María",
-                      "at": 45.5
-                    },
-                    "arrow": {
-                      "label": "giro",
-                      "at": 44.5
-                    },
-                    "pill": {
-                      "text": "Retractación poética hacia el servicio mariano",
-                      "at": 50.0
+                    "title": "<span>Tres movimientos</span> del Prólogo B",
+                    "steps": [
+                      {
+                        "img": "assets/entendedor_razon.png",
+                        "name": "1. Entendimento y razón",
+                        "sub": "Entendedor (Disalvo · Cantiga 130)",
+                        "at": 20.2
+                      },
+                      {
+                        "img": "assets/hiperbole_estrella.png",
+                        "name": "2. Hipérbole verdadera",
+                        "sub": "La mejor criatura que Dios creó",
+                        "at": 36.4
+                      },
+                      {
+                        "img": "assets/palinodia_lira.png",
+                        "name": "3. Palinodia alfonsí",
+                        "sub": "Deja las damas por María (Snow)",
+                        "at": 45.6,
+                        "highlightAt": 49.0
+                      }
+                    ],
+                    "footer": {
+                      "text": "Escala: fenhedor · pregador · entendedor · drudo",
+                      "at": 28.0
                     }
                   },
                   {
