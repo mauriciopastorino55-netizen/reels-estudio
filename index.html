@@ -2022,13 +2022,15 @@
       }
 
       if (sc.type === "foco") {
+        const arrowHtml = sc.arrowAt ? `<div class="down-arrow" data-at="${sc.arrowAt}">↓</div>` : "";
+        const pillHtml = sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : "";
+        const verseHtml = sc.verse ? `<div class="verse-box" style="text-align:center;" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : "";
+        const belowArrow = sc.verse ? `${pillHtml}${arrowHtml}${verseHtml}` : (sc.pill ? `${arrowHtml}${pillHtml}` : "");
         return `<section class="scene${actCls}" data-scene="${idx}">
           <h1 class="scene-title">${sc.title || ""}</h1>
           <div class="sprite-medallion large medallion-${sc.aura || "gold"}"><img class="sprite-img" draggable="false" src="${img(sc.img)}" alt="" /></div>
           ${sc.caption ? `<div class="foco-caption" data-at="${sc.caption.at ?? sc.start}">${sc.caption.text}</div>` : ""}
-          ${sc.pill ? `<div class="tag-pill" data-at="${sc.pill.at ?? sc.start}">${sc.pill.text}</div>` : ""}
-          ${sc.arrowAt ? `<div class="down-arrow" data-at="${sc.arrowAt}">↓</div>` : ""}
-          ${sc.verse ? `<div class="verse-box" style="text-align:center;" data-at="${sc.verse.at ?? sc.start}"><p>${sc.verse.text}</p><small>${sc.verse.work || ""}</small></div>` : ""}
+          ${belowArrow}
         </section>`;
       }
 
