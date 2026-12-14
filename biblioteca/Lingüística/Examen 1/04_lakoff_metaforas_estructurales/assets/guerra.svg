@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="sh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E06D53"/>
+      <stop offset="100%" stop-color="#8B2E24"/>
+    </linearGradient>
+    <linearGradient id="bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <!-- Crossed swords -->
+  <line x1="85" y1="90" x2="315" y2="310" stroke="url(#bl)" stroke-width="14" stroke-linecap="round"/>
+  <line x1="315" y1="90" x2="85" y2="310" stroke="url(#bl)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Hilts -->
+  <line x1="72" y1="275" x2="122" y2="325" stroke="#E8B84B" stroke-width="10" stroke-linecap="round"/>
+  <line x1="328" y1="275" x2="278" y2="325" stroke="#E8B84B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Shield -->
+  <path d="M200,72 L300,112 L286,232 C278,282 242,318 200,338 C158,318 122,282 114,232 L100,112 Z" fill="url(#sh)" stroke="#0E1525" stroke-width="8"/>
+  <path d="M200,98 L274,128 L263,225 C257,264 230,292 200,308 C170,292 143,264 137,225 L126,128 Z" fill="none" stroke="#F6D365" stroke-width="4" opacity="0.85"/>
+  <polygon points="200,145 216,185 258,185 224,210 236,250 200,226 164,250 176,210 142,185 184,185" fill="#F6D365"/>
+</svg>

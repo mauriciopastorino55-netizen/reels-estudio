@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Adversary silhouette in terracotta/indigo -->
+  <circle cx="200" cy="120" r="46" fill="#E06D53" stroke="#0E1525" stroke-width="7"/>
+  <path d="M112,318 L142,190 L200,214 L258,190 L288,318 Z" fill="#8B2E24" stroke="#0E1525" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Sharp lightning/betrayal crack -->
+  <polyline points="212,175 178,236 218,236 184,302" fill="none" stroke="#FDE68A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Angular eyebrow eyes -->
+  <line x1="176" y1="112" x2="194" y2="120" stroke="#0E1525" stroke-width="6" stroke-linecap="round"/>
+  <line x1="224" y1="112" x2="206" y2="120" stroke="#0E1525" stroke-width="6" stroke-linecap="round"/>
+</svg>

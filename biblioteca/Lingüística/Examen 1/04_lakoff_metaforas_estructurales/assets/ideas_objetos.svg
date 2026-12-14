@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Flowing imaginative ribbon -->
+  <path d="M52,250 C110,160 175,295 235,190 C275,120 325,175 352,132" fill="none" stroke="#F6D365" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <!-- Aligned geometric idea-objects -->
+  <polygon points="105,155 148,198 105,241 62,198" fill="#5EEAD4" stroke="#0E1525" stroke-width="6"/>
+  <circle cx="202" cy="198" r="44" fill="#E8B84B" stroke="#0E1525" stroke-width="6"/>
+  <rect x="264" y="156" width="80" height="80" rx="12" fill="#E06D53" stroke="#0E1525" stroke-width="6"/>
+  <!-- Subtle sparkle dots -->
+  <circle cx="202" cy="108" r="9" fill="#F6D365"/>
+  <circle cx="136" cy="118" r="6" fill="#5EEAD4"/>
+  <circle cx="272" cy="116" r="6" fill="#5EEAD4"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Main person (gold) -->
+  <circle cx="145" cy="142" r="44" fill="#E8B84B" stroke="#0E1525" stroke-width="6"/>
+  <path d="M84,296 C84,238 112,208 145,208 C178,208 206,238 206,296 Z" fill="#E8B84B" stroke="#0E1525" stroke-width="6"/>
+  <!-- Second autonomous person / unconscious (teal) -->
+  <circle cx="262" cy="162" r="40" fill="#38B2AC" stroke="#0E1525" stroke-width="6"/>
+  <path d="M206,304 C206,250 232,222 262,222 C292,222 318,250 318,304 Z" fill="#38B2AC" stroke="#0E1525" stroke-width="6"/>
+  <!-- Speech bubble above unconscious -->
+  <rect x="234" y="66" width="96" height="54" rx="18" fill="#1E293B" stroke="#5EEAD4" stroke-width="5"/>
+  <circle cx="262" cy="93" r="6" fill="#5EEAD4"/>
+  <circle cx="282" cy="93" r="6" fill="#5EEAD4"/>
+  <circle cx="302" cy="93" r="6" fill="#5EEAD4"/>
+</svg>

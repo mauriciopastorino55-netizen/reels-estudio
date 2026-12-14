@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="t1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#1D7874"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D365"/>
+      <stop offset="100%" stop-color="#D4942A"/>
+    </linearGradient>
+  </defs>
+  <!-- Interlocking luminous dialogue rings -->
+  <circle cx="155" cy="200" r="92" fill="url(#t1)" opacity="0.25" stroke="url(#t1)" stroke-width="10"/>
+  <circle cx="245" cy="200" r="92" fill="url(#g1)" opacity="0.25" stroke="url(#g1)" stroke-width="10"/>
+  <!-- Shared center almond -->
+  <path d="M200,122 A92,92 0 0,1 200,278 A92,92 0 0,1 200,122 Z" fill="#F6D365" opacity="0.45"/>
+  <!-- Cooperative bridge arcs -->
+  <path d="M110,165 C150,125 250,125 290,165" fill="none" stroke="#F6D365" stroke-width="6" stroke-linecap="round"/>
+  <path d="M110,235 C150,275 250,275 290,235" fill="none" stroke="#5EEAD4" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="18" fill="#F6D365" stroke="#0E1525" stroke-width="5"/>
+</svg>

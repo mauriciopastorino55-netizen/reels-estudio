@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Stylized head container -->
+  <path d="M135,335 L135,282 C95,258 80,212 90,162 C102,102 152,66 212,68 C275,70 315,116 314,176 C313,212 296,240 282,258 L282,335 Z" fill="#1E293B" stroke="#94A3B8" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Solid glowing ontological entity inside -->
+  <polygon points="204,116 266,162 244,238 164,238 142,162" fill="#E8B84B" stroke="#0E1525" stroke-width="6"/>
+  <polygon points="204,116 266,162 204,186" fill="#FDE68A" opacity="0.7"/>
+  <circle cx="204" cy="184" r="14" fill="#0E1525"/>
+</svg>

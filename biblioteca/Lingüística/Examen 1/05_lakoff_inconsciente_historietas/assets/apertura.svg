@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2B4C"/>
+      <stop offset="48%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="upGold" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#E8B84B" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="deepTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38B2AC" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0E1525" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg5)"/>
+  <!-- Horizon line separating conscious (UP) and unconscious (DOWN) -->
+  <line x1="120" y1="450" x2="780" y2="450" stroke="#F6D365" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.65"/>
+  <!-- Upper conscious sunlit geometric crown -->
+  <path d="M230,450 A220,220 0 0,1 670,450 Z" fill="url(#upGold)" opacity="0.28" stroke="#F6D365" stroke-width="3"/>
+  <line x1="450" y1="170" x2="450" y2="450" stroke="#F6D365" stroke-width="3"/>
+  <polyline points="424,205 450,170 476,205" fill="none" stroke="#F6D365" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lower unconscious deep sphere/entity -->
+  <circle cx="450" cy="590" r="170" fill="url(#deepTeal)"/>
+  <polygon points="450,480 545,565 510,685 390,685 355,565" fill="#132238" stroke="#5EEAD4" stroke-width="4"/>
+  <polygon points="450,515 510,575 488,650 412,650 390,575" fill="#38B2AC" opacity="0.35"/>
+  <circle cx="450" cy="590" r="16" fill="#F6D365"/>
+  <!-- Stars / sparks -->
+  <circle cx="290" cy="280" r="5" fill="#F6D365"/>
+  <circle cx="620" cy="260" r="4" fill="#F6D365"/>
+  <circle cx="310" cy="630" r="5" fill="#5EEAD4"/>
+  <circle cx="600" cy="610" r="4" fill="#5EEAD4"/>
+</svg>

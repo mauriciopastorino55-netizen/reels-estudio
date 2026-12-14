@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="ctx" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E6B7B" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="142" fill="url(#ctx)" stroke="#38B2AC" stroke-width="6" stroke-dasharray="10 8"/>
+  <circle cx="200" cy="200" r="96" fill="#162238" stroke="#F6D365" stroke-width="6"/>
+  <!-- Compass needle & waves -->
+  <polygon points="200,118 220,200 200,282 180,200" fill="#E8B84B" stroke="#0E1525" stroke-width="4"/>
+  <polygon points="200,118 220,200 180,200" fill="#E06D53"/>
+  <circle cx="200" cy="200" r="14" fill="#F8FAFC" stroke="#0E1525" stroke-width="4"/>
+  <!-- Surrounding context nodes -->
+  <circle cx="200" cy="58" r="14" fill="#F6D365" stroke="#0E1525" stroke-width="4"/>
+  <circle cx="342" cy="200" r="14" fill="#5EEAD4" stroke="#0E1525" stroke-width="4"/>
+  <circle cx="200" cy="342" r="14" fill="#5EEAD4" stroke="#0E1525" stroke-width="4"/>
+  <circle cx="58" cy="200" r="14" fill="#F6D365" stroke="#0E1525" stroke-width="4"/>
+</svg>

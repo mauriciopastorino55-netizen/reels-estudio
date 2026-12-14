@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="pipe" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <!-- Conduit tube -->
+  <rect x="48" y="150" width="304" height="100" rx="14" fill="url(#pipe)" stroke="#0E1525" stroke-width="8"/>
+  <rect x="34" y="134" width="28" height="132" rx="8" fill="#64748B" stroke="#0E1525" stroke-width="6"/>
+  <rect x="338" y="134" width="28" height="132" rx="8" fill="#64748B" stroke="#0E1525" stroke-width="6"/>
+  <!-- Packaged ideas inside the conduit -->
+  <rect x="88" y="172" width="56" height="56" rx="8" fill="#E8B84B" stroke="#0E1525" stroke-width="5"/>
+  <rect x="172" y="172" width="56" height="56" rx="8" fill="#F6D365" stroke="#0E1525" stroke-width="5"/>
+  <rect x="256" y="172" width="56" height="56" rx="8" fill="#E8B84B" stroke="#0E1525" stroke-width="5"/>
+  <!-- Direction arrow above -->
+  <line x1="100" y1="102" x2="290" y2="102" stroke="#F6D365" stroke-width="7" stroke-linecap="round"/>
+  <polyline points="266,82 296,102 266,122" fill="none" stroke="#F6D365" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

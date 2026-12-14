@@ -13972,6 +13972,1446 @@ window.REELS_CATALOG = {
                   }
                 ]
               }
+            },
+            {
+              "kind": "reel",
+              "id": "lakoff_metaforas_estructurales",
+              "title": "Metáforas estructurales",
+              "subtitle": "Pregunta 4 · Lakoff y Johnson (1995)",
+              "duration": 106.824,
+              "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/04_lakoff_metaforas_estructurales/",
+              "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/04_lakoff_metaforas_estructurales/assets/apertura.svg",
+              "reel": {
+                "id": "lakoff_metaforas_estructurales",
+                "title": "Metáforas estructurales",
+                "work": "Pregunta 4 · Lakoff y Johnson (1995)",
+                "author": "Examen 1 · Lingüística",
+                "folder": "Lingüística",
+                "critics": "George Lakoff y Mark Johnson (1995)",
+                "duration": 106.824,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.svg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 15.288,
+                    "img": "assets/apertura.svg",
+                    "badgeTitle": "Metáforas estructurales",
+                    "badgeSub": "Lakoff y Johnson (1995) · Parcialidad y límites",
+                    "badgeAt": 2.5
+                  },
+                  {
+                    "type": "revelacion",
+                    "start": 15.288,
+                    "end": 37.728,
+                    "title": "Destacar y <span>ocultar</span>",
+                    "surface": {
+                      "img": "assets/guerra.svg",
+                      "aura": "crimson",
+                      "tag": "Lo destacado",
+                      "title": "Discusión = guerra",
+                      "sub": "Atacar, defender, ganar o perder",
+                      "at": 27.34
+                    },
+                    "depth": {
+                      "img": "assets/cooperacion.svg",
+                      "aura": "teal",
+                      "tag": "Lo oculto",
+                      "title": "Aspecto cooperativo",
+                      "sub": "Tiempo compartido y entendimiento"
+                    },
+                    "revealAt": 31.13,
+                    "pill": {
+                      "text": "Si fuera total, un concepto sería el otro",
+                      "at": 18.01
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "start": 37.728,
+                    "end": 59.472,
+                    "title": "La <span>metáfora del canal</span>",
+                    "verse": {
+                      "text": "«Siéntate en el asiento del zumo de manzana» · «Necesitamos fuentes de energía alternativas»",
+                      "work": "Ejemplos donde el contexto define el sentido",
+                      "at": 52.17
+                    },
+                    "left": {
+                      "img": "assets/canal.svg",
+                      "aura": "night",
+                      "title": "Palabras = recipientes",
+                      "sub": "Reddy · ideas enviadas en texto",
+                      "at": 39.47,
+                      "dimAt": 46.42
+                    },
+                    "right": {
+                      "img": "assets/contexto.svg",
+                      "aura": "teal",
+                      "title": "Contexto ocultado",
+                      "sub": "Situación y actitudes del hablante",
+                      "at": 47.02
+                    },
+                    "arrow": {
+                      "label": "Oculta",
+                      "at": 46.42
+                    },
+                    "pill": {
+                      "text": "Las expresiones no contienen todo el significado",
+                      "at": 49.03
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "start": 59.472,
+                    "end": 82.104,
+                    "title": "<span>El tiempo</span> es dinero",
+                    "origin": {
+                      "img": "assets/reloj_moneda.svg",
+                      "aura": "gold",
+                      "title": "Recurso limitado y valioso",
+                      "sub": "Gastar, ahorrar o invertir tiempo",
+                      "at": 65.9
+                    },
+                    "splitAt": 73.02,
+                    "left": {
+                      "img": "assets/reloj_moneda.svg",
+                      "aura": "gold",
+                      "title": "Lo que encaja",
+                      "sub": "Se calcula, se ahorra, se gasta",
+                      "at": 69.46
+                    },
+                    "right": {
+                      "img": "assets/banco_tachado.svg",
+                      "aura": "crimson",
+                      "title": "Lo que no encaja",
+                      "sub": "Sin bancos ni devolución exacta",
+                      "at": 76.79
+                    },
+                    "pill": {
+                      "text": "Una parte nunca se ajusta a la realidad",
+                      "at": 61.97
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 82.104,
+                    "end": 106.824,
+                    "critic": "Lakoff y Johnson (1995) · Límites de extensión",
+                    "img": "assets/ideas_objetos.svg",
+                    "aura": "gold",
+                    "title": "Extender, <span>no de cualquier modo</span>",
+                    "points": [
+                      {
+                        "label": "Uso convencional",
+                        "text": "Formas literales ordinarias estructuradas por metáforas.",
+                        "at": 88.39
+                      },
+                      {
+                        "label": "Extensión imaginativa",
+                        "text": "Vestir ideas con ropas caprichosas, jugar o alinearlas.",
+                        "at": 93.63
+                      },
+                      {
+                        "label": "Límite coherente",
+                        "text": "No modos incompatibles ni identificación total.",
+                        "at": 100.55
+                      }
+                    ],
+                    "pill": {
+                      "text": "Parcialmente estructurado · Extensión acotada",
+                      "at": 103.23
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.964,
+                    "text": "Lakoff y Johnson"
+                  },
+                  {
+                    "start": 0.976,
+                    "end": 1.756,
+                    "text": "señalan que cuando"
+                  },
+                  {
+                    "start": 1.769,
+                    "end": 2.49,
+                    "text": "un concepto está"
+                  },
+                  {
+                    "start": 2.502,
+                    "end": 3.403,
+                    "text": "estructurado por una"
+                  },
+                  {
+                    "start": 3.415,
+                    "end": 3.884,
+                    "text": "metáfora,"
+                  },
+                  {
+                    "start": 4.112,
+                    "end": 4.641,
+                    "text": "está siempre"
+                  },
+                  {
+                    "start": 4.653,
+                    "end": 5.206,
+                    "text": "parcialmente"
+                  },
+                  {
+                    "start": 5.218,
+                    "end": 6.263,
+                    "text": "estructurado y solo"
+                  },
+                  {
+                    "start": 6.276,
+                    "end": 7.165,
+                    "text": "puede extenderse de"
+                  },
+                  {
+                    "start": 7.177,
+                    "end": 8.127,
+                    "text": "ciertas maneras,"
+                  },
+                  {
+                    "start": 8.367,
+                    "end": 9.233,
+                    "text": "no de otras."
+                  },
+                  {
+                    "start": 10.072,
+                    "end": 11.046,
+                    "text": "Esa frase resume"
+                  },
+                  {
+                    "start": 11.058,
+                    "end": 11.995,
+                    "text": "dos rasgos clave"
+                  },
+                  {
+                    "start": 12.007,
+                    "end": 12.825,
+                    "text": "de las metáforas"
+                  },
+                  {
+                    "start": 12.837,
+                    "end": 13.726,
+                    "text": "estructurales."
+                  },
+                  {
+                    "start": 15.386,
+                    "end": 15.795,
+                    "text": "Primero,"
+                  },
+                  {
+                    "start": 16.107,
+                    "end": 16.96,
+                    "text": "la estructuración es"
+                  },
+                  {
+                    "start": 16.973,
+                    "end": 17.706,
+                    "text": "siempre parcial:"
+                  },
+                  {
+                    "start": 18.006,
+                    "end": 18.716,
+                    "text": "si fuera total,"
+                  },
+                  {
+                    "start": 19.052,
+                    "end": 19.966,
+                    "text": "un concepto sería"
+                  },
+                  {
+                    "start": 19.977,
+                    "end": 21.215,
+                    "text": "literalmente el otro."
+                  },
+                  {
+                    "start": 22.055,
+                    "end": 22.451,
+                    "text": "Por eso,"
+                  },
+                  {
+                    "start": 22.764,
+                    "end": 23.172,
+                    "text": "la misma"
+                  },
+                  {
+                    "start": 23.185,
+                    "end": 24.158,
+                    "text": "sistematicidad que"
+                  },
+                  {
+                    "start": 24.17,
+                    "end": 25.252,
+                    "text": "destaca un aspecto"
+                  },
+                  {
+                    "start": 25.264,
+                    "end": 26.202,
+                    "text": "oculta otros."
+                  },
+                  {
+                    "start": 27.043,
+                    "end": 27.884,
+                    "text": "En una discusión"
+                  },
+                  {
+                    "start": 27.896,
+                    "end": 28.509,
+                    "text": "es una guerra,"
+                  },
+                  {
+                    "start": 28.822,
+                    "end": 29.675,
+                    "text": "pensar en atacar,"
+                  },
+                  {
+                    "start": 29.976,
+                    "end": 30.708,
+                    "text": "defender o ganar"
+                  },
+                  {
+                    "start": 30.721,
+                    "end": 31.466,
+                    "text": "nos hace perder"
+                  },
+                  {
+                    "start": 31.478,
+                    "end": 32.007,
+                    "text": "de vista lo"
+                  },
+                  {
+                    "start": 32.019,
+                    "end": 32.656,
+                    "text": "cooperativo:"
+                  },
+                  {
+                    "start": 32.944,
+                    "end": 33.497,
+                    "text": "que el otro"
+                  },
+                  {
+                    "start": 33.509,
+                    "end": 34.146,
+                    "text": "nos dedica su"
+                  },
+                  {
+                    "start": 34.158,
+                    "end": 34.927,
+                    "text": "tiempo para llegar"
+                  },
+                  {
+                    "start": 34.939,
+                    "end": 35.877,
+                    "text": "a un entendimiento"
+                  },
+                  {
+                    "start": 35.889,
+                    "end": 36.286,
+                    "text": "mutuo."
+                  },
+                  {
+                    "start": 37.826,
+                    "end": 38.595,
+                    "text": "Lo mismo pasa"
+                  },
+                  {
+                    "start": 38.607,
+                    "end": 39.293,
+                    "text": "con la metáfora"
+                  },
+                  {
+                    "start": 39.304,
+                    "end": 39.881,
+                    "text": "del canal de"
+                  },
+                  {
+                    "start": 39.893,
+                    "end": 40.458,
+                    "text": "Michael Reddy:"
+                  },
+                  {
+                    "start": 40.759,
+                    "end": 41.468,
+                    "text": "las ideas son"
+                  },
+                  {
+                    "start": 41.48,
+                    "end": 42.081,
+                    "text": "objetos,"
+                  },
+                  {
+                    "start": 42.297,
+                    "end": 43.15,
+                    "text": "las expresiones son"
+                  },
+                  {
+                    "start": 43.163,
+                    "end": 43.812,
+                    "text": "recipientes y"
+                  },
+                  {
+                    "start": 43.824,
+                    "end": 44.87,
+                    "text": "comunicar es enviar."
+                  },
+                  {
+                    "start": 45.697,
+                    "end": 46.803,
+                    "text": "Esa metáfora oculta"
+                  },
+                  {
+                    "start": 46.815,
+                    "end": 47.524,
+                    "text": "que el contexto"
+                  },
+                  {
+                    "start": 47.536,
+                    "end": 48.257,
+                    "text": "y las actitudes"
+                  },
+                  {
+                    "start": 48.269,
+                    "end": 49.014,
+                    "text": "del hablante son"
+                  },
+                  {
+                    "start": 49.026,
+                    "end": 49.999,
+                    "text": "indispensables para"
+                  },
+                  {
+                    "start": 50.012,
+                    "end": 51.033,
+                    "text": "saber qué significa"
+                  },
+                  {
+                    "start": 51.045,
+                    "end": 51.707,
+                    "text": "una oración,"
+                  },
+                  {
+                    "start": 51.899,
+                    "end": 52.307,
+                    "text": "como en por"
+                  },
+                  {
+                    "start": 52.319,
+                    "end": 52.656,
+                    "text": "favor,"
+                  },
+                  {
+                    "start": 52.992,
+                    "end": 53.713,
+                    "text": "siéntate en el"
+                  },
+                  {
+                    "start": 53.726,
+                    "end": 54.603,
+                    "text": "asiento del zumo"
+                  },
+                  {
+                    "start": 54.615,
+                    "end": 55.144,
+                    "text": "de manzana,"
+                  },
+                  {
+                    "start": 55.384,
+                    "end": 56.526,
+                    "text": "o necesitamos fuentes"
+                  },
+                  {
+                    "start": 56.538,
+                    "end": 57.127,
+                    "text": "de energía"
+                  },
+                  {
+                    "start": 57.139,
+                    "end": 58.04,
+                    "text": "alternativas."
+                  },
+                  {
+                    "start": 59.57,
+                    "end": 60.532,
+                    "text": "De esa parcialidad"
+                  },
+                  {
+                    "start": 60.544,
+                    "end": 61.265,
+                    "text": "se desprende que"
+                  },
+                  {
+                    "start": 61.277,
+                    "end": 61.962,
+                    "text": "una parte del"
+                  },
+                  {
+                    "start": 61.974,
+                    "end": 63.08,
+                    "text": "concepto metafórico"
+                  },
+                  {
+                    "start": 63.092,
+                    "end": 64.162,
+                    "text": "nunca se ajusta"
+                  },
+                  {
+                    "start": 64.173,
+                    "end": 64.799,
+                    "text": "a la realidad."
+                  },
+                  {
+                    "start": 65.638,
+                    "end": 66.166,
+                    "text": "En el tiempo"
+                  },
+                  {
+                    "start": 66.179,
+                    "end": 67.152,
+                    "text": "es dinero junto"
+                  },
+                  {
+                    "start": 67.164,
+                    "end": 68.294,
+                    "text": "con recurso limitado"
+                  },
+                  {
+                    "start": 68.306,
+                    "end": 69.292,
+                    "text": "y objeto valioso"
+                  },
+                  {
+                    "start": 69.46,
+                    "end": 70.109,
+                    "text": "gastamos,"
+                  },
+                  {
+                    "start": 70.349,
+                    "end": 71.635,
+                    "text": "ahorramos o invertimos"
+                  },
+                  {
+                    "start": 71.647,
+                    "end": 72.044,
+                    "text": "tiempo."
+                  },
+                  {
+                    "start": 72.873,
+                    "end": 73.414,
+                    "text": "Pero el tiempo"
+                  },
+                  {
+                    "start": 73.426,
+                    "end": 74.136,
+                    "text": "no es dinero:"
+                  },
+                  {
+                    "start": 74.436,
+                    "end": 75.121,
+                    "text": "si algo sale"
+                  },
+                  {
+                    "start": 75.133,
+                    "end": 75.818,
+                    "text": "mal nadie te"
+                  },
+                  {
+                    "start": 75.83,
+                    "end": 76.299,
+                    "text": "lo devuelve,"
+                  },
+                  {
+                    "start": 76.563,
+                    "end": 77.104,
+                    "text": "no hay bancos"
+                  },
+                  {
+                    "start": 77.116,
+                    "end": 77.669,
+                    "text": "de tiempo ni"
+                  },
+                  {
+                    "start": 77.681,
+                    "end": 78.355,
+                    "text": "podés devolver"
+                  },
+                  {
+                    "start": 78.366,
+                    "end": 79.508,
+                    "text": "exactamente el mismo"
+                  },
+                  {
+                    "start": 79.52,
+                    "end": 80.049,
+                    "text": "tiempo que te"
+                  },
+                  {
+                    "start": 80.061,
+                    "end": 80.65,
+                    "text": "dedicaron."
+                  },
+                  {
+                    "start": 82.202,
+                    "end": 82.647,
+                    "text": "Segundo,"
+                  },
+                  {
+                    "start": 82.959,
+                    "end": 83.872,
+                    "text": "las metáforas pueden"
+                  },
+                  {
+                    "start": 83.885,
+                    "end": 85.039,
+                    "text": "extenderse de ciertas"
+                  },
+                  {
+                    "start": 85.051,
+                    "end": 85.568,
+                    "text": "maneras,"
+                  },
+                  {
+                    "start": 85.844,
+                    "end": 86.433,
+                    "text": "pero no de"
+                  },
+                  {
+                    "start": 86.445,
+                    "end": 86.974,
+                    "text": "otras."
+                  },
+                  {
+                    "start": 87.813,
+                    "end": 88.642,
+                    "text": "Desde nuestros usos"
+                  },
+                  {
+                    "start": 88.655,
+                    "end": 89.16,
+                    "text": "cotidianos"
+                  },
+                  {
+                    "start": 89.171,
+                    "end": 90.253,
+                    "text": "convencionales podemos"
+                  },
+                  {
+                    "start": 90.265,
+                    "end": 90.938,
+                    "text": "pasar a usos"
+                  },
+                  {
+                    "start": 90.95,
+                    "end": 91.791,
+                    "text": "imaginativos y"
+                  },
+                  {
+                    "start": 91.804,
+                    "end": 92.465,
+                    "text": "figurativos"
+                  },
+                  {
+                    "start": 92.477,
+                    "end": 93.018,
+                    "text": "coherentes:"
+                  },
+                  {
+                    "start": 93.318,
+                    "end": 93.979,
+                    "text": "si las ideas"
+                  },
+                  {
+                    "start": 93.991,
+                    "end": 94.712,
+                    "text": "son objetos,"
+                  },
+                  {
+                    "start": 94.989,
+                    "end": 96.01,
+                    "text": "podemos vestirlas con"
+                  },
+                  {
+                    "start": 96.022,
+                    "end": 97.02,
+                    "text": "ropas caprichosas,"
+                  },
+                  {
+                    "start": 97.284,
+                    "end": 98.174,
+                    "text": "jugar con ellas"
+                  },
+                  {
+                    "start": 98.186,
+                    "end": 99.027,
+                    "text": "o alinearlas."
+                  },
+                  {
+                    "start": 99.856,
+                    "end": 100.542,
+                    "text": "Pero no podemos"
+                  },
+                  {
+                    "start": 100.554,
+                    "end": 101.564,
+                    "text": "extenderlas de modos"
+                  },
+                  {
+                    "start": 101.575,
+                    "end": 102.44,
+                    "text": "incompatibles ni"
+                  },
+                  {
+                    "start": 102.453,
+                    "end": 103.222,
+                    "text": "llevarlas a una"
+                  },
+                  {
+                    "start": 103.234,
+                    "end": 104.339,
+                    "text": "identificación total"
+                  },
+                  {
+                    "start": 104.352,
+                    "end": 104.952,
+                    "text": "que choque con"
+                  },
+                  {
+                    "start": 104.965,
+                    "end": 105.59,
+                    "text": "la realidad."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "lakoff_inconsciente_historietas",
+              "title": "Valores y el inconsciente",
+              "subtitle": "Pregunta 5 · Lakoff y Johnson (1995)",
+              "duration": 104.952,
+              "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/05_lakoff_inconsciente_historietas/",
+              "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/05_lakoff_inconsciente_historietas/assets/apertura.svg",
+              "reel": {
+                "id": "lakoff_inconsciente_historietas",
+                "title": "Valores y el inconsciente",
+                "work": "Pregunta 5 · Lakoff y Johnson (1995)",
+                "author": "Examen 1 · Lingüística",
+                "folder": "Lingüística",
+                "critics": "George Lakoff y Mark Johnson (1995)",
+                "duration": 104.952,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.svg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 12.696,
+                    "img": "assets/apertura.svg",
+                    "badgeTitle": "Valores y metáforas",
+                    "badgeSub": "Lakoff y Johnson (1995) · Las 3 historietas",
+                    "badgeAt": 1.7
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "start": 12.696,
+                    "end": 38.28,
+                    "title": "Base: <span>metáfora ontológica</span>",
+                    "origin": {
+                      "img": "assets/entidad_mente.svg",
+                      "aura": "gold",
+                      "title": "Inconsciente = entidad",
+                      "sub": "Ligada a «La mente es una entidad»",
+                      "at": 15.41
+                    },
+                    "splitAt": 27.55,
+                    "left": {
+                      "img": "assets/objeto_captura.svg",
+                      "aura": "teal",
+                      "title": "Objeto físico",
+                      "sub": "Viñeta 3 · entidad tangible",
+                      "at": 27.55
+                    },
+                    "right": {
+                      "img": "assets/persona_opinion.svg",
+                      "aura": "crimson",
+                      "title": "Personificación",
+                      "sub": "Viñetas 1 y 2 · persona / adversario",
+                      "at": 31.15
+                    },
+                    "pill": {
+                      "text": "Fenómenos mentales tratados como entidades discretas",
+                      "at": 17.4
+                    }
+                  },
+                  {
+                    "type": "constelacion",
+                    "start": 38.28,
+                    "end": 57.624,
+                    "title": "Coherencia con <span>valores</span>",
+                    "core": {
+                      "img": "assets/brujula_arriba.svg",
+                      "aura": "gold",
+                      "title": "Valores culturales",
+                      "sub": "Metáforas orientacionales",
+                      "at": 40.29
+                    },
+                    "satellites": [
+                      {
+                        "label": "Lo bueno = arriba",
+                        "sub": "Bienestar y logro personal",
+                        "at": 50.56
+                      },
+                      {
+                        "label": "Consciente = arriba",
+                        "sub": "Inconsciente = abajo",
+                        "at": 51.65
+                      },
+                      {
+                        "label": "Racional = arriba",
+                        "sub": "Enfrentar lo complejo",
+                        "at": 52.35
+                      },
+                      {
+                        "label": "Control = arriba",
+                        "sub": "Dominio sobre los actos",
+                        "at": 55.19
+                      }
+                    ],
+                    "pill": {
+                      "text": "Cultura y estructura metafórica son coherentes",
+                      "at": 39.59
+                    }
+                  },
+                  {
+                    "type": "dialogo",
+                    "start": 57.624,
+                    "end": 89.856,
+                    "title": "Las <span>tres viñetas</span> en detalle",
+                    "turns": [
+                      {
+                        "voice": "Viñeta 1 · El inconsciente es una persona",
+                        "img": "assets/persona_opinion.svg",
+                        "aura": "teal",
+                        "text": "«Yo quiero que me vaya bien, pero no sé qué opina mi inconsciente»",
+                        "note": "Criterio propio y objetivos divergentes.",
+                        "at": 60.15
+                      },
+                      {
+                        "voice": "Viñeta 2 · El inconsciente es un adversario",
+                        "img": "assets/adversario.svg",
+                        "aura": "crimson",
+                        "text": "«No pienso perdonarle a mi inconsciente semejante traición»",
+                        "note": "Análoga a «La inflación es un adversario».",
+                        "at": 70.82
+                      },
+                      {
+                        "voice": "Viñeta 3 · Objeto físico + capturar",
+                        "img": "assets/objeto_captura.svg",
+                        "aura": "gold",
+                        "text": "«¡Lo tengo, doctor, lo tengo! ¡El inconsciente!»",
+                        "note": "Humor al literalizar objeto + «Entender es capturar».",
+                        "at": 80.97
+                      }
+                    ],
+                    "pill": {
+                      "text": "Misma base ontológica, tres despliegues",
+                      "at": 85.06
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 89.856,
+                    "end": 104.952,
+                    "critic": "Lakoff y Johnson (1995) · Modelo cultural de mente",
+                    "img": "assets/entidad_mente.svg",
+                    "aura": "gold",
+                    "title": "Qué nos permiten <span>estas metáforas</span>",
+                    "points": [
+                      {
+                        "label": "Enfrentar lo complejo",
+                        "text": "Abordar racionalmente procesos psíquicos difíciles.",
+                        "at": 93.84
+                      },
+                      {
+                        "label": "Identificar causas",
+                        "text": "Explicar por qué se frustran propósitos conscientes.",
+                        "at": 98.51
+                      },
+                      {
+                        "label": "Orientar la acción",
+                        "text": "Fijar metas y actuar (negar perdón, buscar en terapia).",
+                        "at": 101.31
+                      }
+                    ],
+                    "pill": {
+                      "text": "Metáfora ontológica · Referir, causar y actuar",
+                      "at": 102.74
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.964,
+                    "text": "Lakoff y Johnson"
+                  },
+                  {
+                    "start": 0.976,
+                    "end": 1.684,
+                    "text": "sostienen que los"
+                  },
+                  {
+                    "start": 1.697,
+                    "end": 2.755,
+                    "text": "valores más profundos"
+                  },
+                  {
+                    "start": 2.766,
+                    "end": 3.44,
+                    "text": "de una cultura"
+                  },
+                  {
+                    "start": 3.451,
+                    "end": 4.305,
+                    "text": "son coherentes con"
+                  },
+                  {
+                    "start": 4.317,
+                    "end": 4.834,
+                    "text": "la estructura"
+                  },
+                  {
+                    "start": 4.846,
+                    "end": 5.807,
+                    "text": "metafórica de sus"
+                  },
+                  {
+                    "start": 5.819,
+                    "end": 6.504,
+                    "text": "conceptos."
+                  },
+                  {
+                    "start": 7.344,
+                    "end": 8.353,
+                    "text": "Veamos cómo opera"
+                  },
+                  {
+                    "start": 8.365,
+                    "end": 9.038,
+                    "text": "esa tesis en"
+                  },
+                  {
+                    "start": 9.05,
+                    "end": 10.0,
+                    "text": "las tres historietas"
+                  },
+                  {
+                    "start": 10.012,
+                    "end": 11.13,
+                    "text": "sobre el inconsciente."
+                  },
+                  {
+                    "start": 12.794,
+                    "end": 13.672,
+                    "text": "Las tres viñetas"
+                  },
+                  {
+                    "start": 13.684,
+                    "end": 14.657,
+                    "text": "comparten una base"
+                  },
+                  {
+                    "start": 14.669,
+                    "end": 14.969,
+                    "text": "común:"
+                  },
+                  {
+                    "start": 15.258,
+                    "end": 15.955,
+                    "text": "las metáforas"
+                  },
+                  {
+                    "start": 15.967,
+                    "end": 16.724,
+                    "text": "ontológicas,"
+                  },
+                  {
+                    "start": 16.941,
+                    "end": 17.842,
+                    "text": "que tratan fenómenos"
+                  },
+                  {
+                    "start": 17.854,
+                    "end": 18.972,
+                    "text": "mentales no físicos"
+                  },
+                  {
+                    "start": 18.984,
+                    "end": 19.741,
+                    "text": "como entidades"
+                  },
+                  {
+                    "start": 19.753,
+                    "end": 20.474,
+                    "text": "discretas."
+                  },
+                  {
+                    "start": 21.314,
+                    "end": 21.939,
+                    "text": "Aquí opera el"
+                  },
+                  {
+                    "start": 21.951,
+                    "end": 22.912,
+                    "text": "inconsciente es una"
+                  },
+                  {
+                    "start": 22.924,
+                    "end": 23.766,
+                    "text": "entidad u objeto"
+                  },
+                  {
+                    "start": 23.778,
+                    "end": 24.199,
+                    "text": "físico,"
+                  },
+                  {
+                    "start": 24.487,
+                    "end": 25.088,
+                    "text": "ligada a la"
+                  },
+                  {
+                    "start": 25.1,
+                    "end": 25.821,
+                    "text": "mente es una"
+                  },
+                  {
+                    "start": 25.833,
+                    "end": 26.266,
+                    "text": "entidad."
+                  },
+                  {
+                    "start": 27.095,
+                    "end": 27.901,
+                    "text": "Mientras la tercera"
+                  },
+                  {
+                    "start": 27.912,
+                    "end": 28.765,
+                    "text": "viñeta lo trata"
+                  },
+                  {
+                    "start": 28.778,
+                    "end": 29.907,
+                    "text": "directamente como un"
+                  },
+                  {
+                    "start": 29.92,
+                    "end": 30.749,
+                    "text": "objeto físico,"
+                  },
+                  {
+                    "start": 30.989,
+                    "end": 31.699,
+                    "text": "las dos primeras"
+                  },
+                  {
+                    "start": 31.71,
+                    "end": 32.732,
+                    "text": "extienden esa base"
+                  },
+                  {
+                    "start": 32.744,
+                    "end": 33.249,
+                    "text": "mediante la"
+                  },
+                  {
+                    "start": 33.261,
+                    "end": 34.162,
+                    "text": "personificación:"
+                  },
+                  {
+                    "start": 34.439,
+                    "end": 35.34,
+                    "text": "el inconsciente como"
+                  },
+                  {
+                    "start": 35.352,
+                    "end": 36.205,
+                    "text": "persona y como"
+                  },
+                  {
+                    "start": 36.218,
+                    "end": 36.831,
+                    "text": "adversario."
+                  },
+                  {
+                    "start": 38.378,
+                    "end": 39.459,
+                    "text": "Esta conceptualización"
+                  },
+                  {
+                    "start": 39.472,
+                    "end": 40.133,
+                    "text": "es coherente con"
+                  },
+                  {
+                    "start": 40.145,
+                    "end": 40.722,
+                    "text": "los valores de"
+                  },
+                  {
+                    "start": 40.734,
+                    "end": 41.407,
+                    "text": "nuestra cultura:"
+                  },
+                  {
+                    "start": 41.707,
+                    "end": 42.825,
+                    "text": "valoramos el bienestar"
+                  },
+                  {
+                    "start": 42.837,
+                    "end": 43.282,
+                    "text": "y el logro"
+                  },
+                  {
+                    "start": 43.294,
+                    "end": 43.763,
+                    "text": "personal,"
+                  },
+                  {
+                    "start": 44.063,
+                    "end": 44.508,
+                    "text": "junto con la"
+                  },
+                  {
+                    "start": 44.52,
+                    "end": 45.109,
+                    "text": "conciencia,"
+                  },
+                  {
+                    "start": 45.385,
+                    "end": 46.239,
+                    "text": "la racionalidad y"
+                  },
+                  {
+                    "start": 46.251,
+                    "end": 46.792,
+                    "text": "el control."
+                  },
+                  {
+                    "start": 47.619,
+                    "end": 48.713,
+                    "text": "Son valores alineados"
+                  },
+                  {
+                    "start": 48.725,
+                    "end": 49.398,
+                    "text": "con metáforas"
+                  },
+                  {
+                    "start": 49.41,
+                    "end": 50.431,
+                    "text": "orientacionales como"
+                  },
+                  {
+                    "start": 50.443,
+                    "end": 50.96,
+                    "text": "lo bueno es"
+                  },
+                  {
+                    "start": 50.972,
+                    "end": 51.26,
+                    "text": "arriba,"
+                  },
+                  {
+                    "start": 51.573,
+                    "end": 52.222,
+                    "text": "lo consciente y"
+                  },
+                  {
+                    "start": 52.234,
+                    "end": 53.051,
+                    "text": "lo racional son"
+                  },
+                  {
+                    "start": 53.064,
+                    "end": 53.364,
+                    "text": "arriba,"
+                  },
+                  {
+                    "start": 53.617,
+                    "end": 54.398,
+                    "text": "lo inconsciente es"
+                  },
+                  {
+                    "start": 54.41,
+                    "end": 55.179,
+                    "text": "abajo y tener"
+                  },
+                  {
+                    "start": 55.191,
+                    "end": 56.177,
+                    "text": "control es arriba."
+                  },
+                  {
+                    "start": 57.722,
+                    "end": 59.116,
+                    "text": "Miremos cada viñeta."
+                  },
+                  {
+                    "start": 59.944,
+                    "end": 60.521,
+                    "text": "En la primera"
+                  },
+                  {
+                    "start": 60.833,
+                    "end": 61.374,
+                    "text": "yo quiero que"
+                  },
+                  {
+                    "start": 61.386,
+                    "end": 61.999,
+                    "text": "me vaya bien,"
+                  },
+                  {
+                    "start": 62.239,
+                    "end": 62.708,
+                    "text": "pero no sé"
+                  },
+                  {
+                    "start": 62.72,
+                    "end": 63.225,
+                    "text": "qué opina mi"
+                  },
+                  {
+                    "start": 63.237,
+                    "end": 64.643,
+                    "text": "inconsciente actúa la"
+                  },
+                  {
+                    "start": 64.655,
+                    "end": 65.593,
+                    "text": "personificación el"
+                  },
+                  {
+                    "start": 65.605,
+                    "end": 66.662,
+                    "text": "inconsciente es una"
+                  },
+                  {
+                    "start": 66.674,
+                    "end": 67.095,
+                    "text": "persona,"
+                  },
+                  {
+                    "start": 67.36,
+                    "end": 68.334,
+                    "text": "con criterio propio"
+                  },
+                  {
+                    "start": 68.345,
+                    "end": 69.006,
+                    "text": "y objetivos"
+                  },
+                  {
+                    "start": 69.018,
+                    "end": 69.799,
+                    "text": "divergentes."
+                  },
+                  {
+                    "start": 70.641,
+                    "end": 71.266,
+                    "text": "En la segunda"
+                  },
+                  {
+                    "start": 71.542,
+                    "end": 72.576,
+                    "text": "no pienso perdonarle"
+                  },
+                  {
+                    "start": 72.588,
+                    "end": 73.934,
+                    "text": "semejante traición se"
+                  },
+                  {
+                    "start": 73.946,
+                    "end": 74.907,
+                    "text": "especifica como un"
+                  },
+                  {
+                    "start": 74.92,
+                    "end": 75.93,
+                    "text": "adversario que causa"
+                  },
+                  {
+                    "start": 75.941,
+                    "end": 76.506,
+                    "text": "daño y al"
+                  },
+                  {
+                    "start": 76.518,
+                    "end": 76.831,
+                    "text": "que se le"
+                  },
+                  {
+                    "start": 76.843,
+                    "end": 77.552,
+                    "text": "niega el perdón,"
+                  },
+                  {
+                    "start": 77.768,
+                    "end": 78.357,
+                    "text": "análoga a la"
+                  },
+                  {
+                    "start": 78.369,
+                    "end": 79.162,
+                    "text": "inflación es un"
+                  },
+                  {
+                    "start": 79.174,
+                    "end": 79.835,
+                    "text": "adversario."
+                  },
+                  {
+                    "start": 80.665,
+                    "end": 80.953,
+                    "text": "Y en la"
+                  },
+                  {
+                    "start": 80.965,
+                    "end": 82.168,
+                    "text": "tercera lo tengo,"
+                  },
+                  {
+                    "start": 82.444,
+                    "end": 82.829,
+                    "text": "doctor,"
+                  },
+                  {
+                    "start": 83.141,
+                    "end": 84.391,
+                    "text": "el inconsciente el"
+                  },
+                  {
+                    "start": 84.403,
+                    "end": 85.052,
+                    "text": "humor surge de"
+                  },
+                  {
+                    "start": 85.064,
+                    "end": 86.218,
+                    "text": "literalizar el objeto"
+                  },
+                  {
+                    "start": 86.23,
+                    "end": 87.12,
+                    "text": "físico en cruce"
+                  },
+                  {
+                    "start": 87.131,
+                    "end": 87.852,
+                    "text": "con entender es"
+                  },
+                  {
+                    "start": 87.864,
+                    "end": 88.417,
+                    "text": "capturar."
+                  },
+                  {
+                    "start": 89.954,
+                    "end": 90.675,
+                    "text": "En definitiva,"
+                  },
+                  {
+                    "start": 90.844,
+                    "end": 91.601,
+                    "text": "estas metáforas"
+                  },
+                  {
+                    "start": 91.613,
+                    "end": 92.322,
+                    "text": "ontológicas y"
+                  },
+                  {
+                    "start": 92.334,
+                    "end": 93.415,
+                    "text": "personificaciones nos"
+                  },
+                  {
+                    "start": 93.428,
+                    "end": 94.449,
+                    "text": "permiten enfrentarnos"
+                  },
+                  {
+                    "start": 94.461,
+                    "end": 95.314,
+                    "text": "racionalmente con"
+                  },
+                  {
+                    "start": 95.327,
+                    "end": 96.24,
+                    "text": "procesos psíquicos"
+                  },
+                  {
+                    "start": 96.252,
+                    "end": 96.913,
+                    "text": "complejos:"
+                  },
+                  {
+                    "start": 97.152,
+                    "end": 97.608,
+                    "text": "nombran el"
+                  },
+                  {
+                    "start": 97.62,
+                    "end": 98.497,
+                    "text": "inconsciente como"
+                  },
+                  {
+                    "start": 98.51,
+                    "end": 99.075,
+                    "text": "causa de que"
+                  },
+                  {
+                    "start": 99.087,
+                    "end": 99.977,
+                    "text": "se frustren nuestros"
+                  },
+                  {
+                    "start": 99.988,
+                    "end": 101.226,
+                    "text": "propósitos conscientes"
+                  },
+                  {
+                    "start": 101.238,
+                    "end": 101.899,
+                    "text": "y orientan un"
+                  },
+                  {
+                    "start": 101.911,
+                    "end": 102.728,
+                    "text": "modo concreto de"
+                  },
+                  {
+                    "start": 102.741,
+                    "end": 103.522,
+                    "text": "actuar frente a"
+                  },
+                  {
+                    "start": 103.534,
+                    "end": 103.726,
+                    "text": "él."
+                  }
+                ]
+              }
             }
           ]
         }

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#1A2744"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </radialGradient>
+    <linearGradient id="gold4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D365"/>
+      <stop offset="100%" stop-color="#D4942A"/>
+    </linearGradient>
+    <linearGradient id="teal4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#1E6B7B"/>
+    </linearGradient>
+    <linearGradient id="beam4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D365" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F6D365" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg4)"/>
+  <!-- Subtle editorial grid rings -->
+  <circle cx="450" cy="430" r="300" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.5"/>
+  <circle cx="450" cy="430" r="220" fill="none" stroke="#475569" stroke-width="1.5" opacity="0.45"/>
+  <!-- Spotlight beam illuminating left half (highlighting vs hiding) -->
+  <polygon points="120,80 450,210 450,650 80,580" fill="url(#beam4)"/>
+  <!-- Left illuminated hemisphere (structured/highlighted) -->
+  <path d="M450,210 A220,220 0 0,0 450,650 Z" fill="#1E293B" stroke="url(#gold4)" stroke-width="4"/>
+  <!-- Geometric facets inside left hemisphere -->
+  <polygon points="450,210 310,330 450,430" fill="url(#gold4)" opacity="0.22" stroke="#F6D365" stroke-width="2"/>
+  <polygon points="310,330 230,430 450,430" fill="url(#gold4)" opacity="0.35" stroke="#F6D365" stroke-width="2"/>
+  <polygon points="230,430 320,560 450,430" fill="url(#gold4)" opacity="0.18" stroke="#F6D365" stroke-width="2"/>
+  <polygon points="320,560 450,650 450,430" fill="url(#gold4)" opacity="0.28" stroke="#F6D365" stroke-width="2"/>
+  <!-- Right shadowed hemisphere (hidden aspects) -->
+  <path d="M450,210 A220,220 0 0,1 450,650 Z" fill="#0B1220" stroke="#38B2AC" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.85"/>
+  <!-- Hidden organic waves in right half -->
+  <path d="M475,320 C540,290 590,360 645,330" fill="none" stroke="url(#teal4)" stroke-width="3.5" opacity="0.7"/>
+  <path d="M475,410 C550,380 600,450 660,420" fill="none" stroke="url(#teal4)" stroke-width="3.5" opacity="0.6"/>
+  <path d="M475,500 C540,475 585,535 635,510" fill="none" stroke="url(#teal4)" stroke-width="3.5" opacity="0.5"/>
+  <!-- Center axis & floating sparks -->
+  <line x1="450" y1="150" x2="450" y2="710" stroke="#F6D365" stroke-width="3"/>
+  <circle cx="450" cy="430" r="14" fill="#F6D365"/>
+  <circle cx="290" cy="240" r="5" fill="#F6D365"/>
+  <circle cx="620" cy="260" r="4" fill="#5EEAD4"/>
+  <circle cx="680" cy="480" r="5" fill="#5EEAD4"/>
+  <circle cx="220" cy="540" r="4" fill="#F6D365"/>
+</svg>

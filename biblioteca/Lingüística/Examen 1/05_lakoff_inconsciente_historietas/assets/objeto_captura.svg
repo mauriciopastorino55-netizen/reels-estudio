@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Glowing captured orb (the unconscious as physical object) -->
+  <circle cx="200" cy="182" r="76" fill="#38B2AC" stroke="#0E1525" stroke-width="7"/>
+  <circle cx="178" cy="158" r="24" fill="#99F6E4" opacity="0.65"/>
+  <!-- Stylized grasping hands / arcs -->
+  <path d="M78,248 C96,308 156,326 200,318 C244,326 304,308 322,248" fill="none" stroke="#F6D365" stroke-width="16" stroke-linecap="round"/>
+  <path d="M98,175 C78,215 92,262 132,286" fill="none" stroke="#E8B84B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M302,175 C322,215 308,262 268,286" fill="none" stroke="#E8B84B" stroke-width="14" stroke-linecap="round"/>
+  <!-- Exclamation sparks -->
+  <line x1="200" y1="54" x2="200" y2="82" stroke="#F6D365" stroke-width="8" stroke-linecap="round"/>
+  <line x1="118" y1="84" x2="138" y2="104" stroke="#F6D365" stroke-width="7" stroke-linecap="round"/>
+  <line x1="282" y1="84" x2="262" y2="104" stroke="#F6D365" stroke-width="7" stroke-linecap="round"/>
+</svg>

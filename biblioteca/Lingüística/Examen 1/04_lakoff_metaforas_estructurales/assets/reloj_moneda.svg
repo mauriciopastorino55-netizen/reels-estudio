@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="gd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Hourglass frame -->
+  <rect x="108" y="56" width="184" height="22" rx="8" fill="url(#gd)" stroke="#0E1525" stroke-width="6"/>
+  <rect x="108" y="322" width="184" height="22" rx="8" fill="url(#gd)" stroke="#0E1525" stroke-width="6"/>
+  <path d="M126,78 C126,158 186,182 186,200 C186,218 126,242 126,322 L274,322 C274,242 214,218 214,200 C214,182 274,158 274,78 Z" fill="#1E293B" stroke="#94A3B8" stroke-width="7"/>
+  <!-- Golden coins/sand inside -->
+  <path d="M148,118 L252,118 C242,155 210,178 200,190 C190,178 158,155 148,118 Z" fill="url(#gd)"/>
+  <path d="M146,314 C160,268 185,252 200,252 C215,252 240,268 254,314 Z" fill="url(#gd)"/>
+  <!-- Coin emblem floating beside -->
+  <circle cx="292" cy="252" r="42" fill="url(#gd)" stroke="#0E1525" stroke-width="6"/>
+  <circle cx="292" cy="252" r="28" fill="none" stroke="#92400E" stroke-width="3.5" stroke-dasharray="6 4"/>
+</svg>
