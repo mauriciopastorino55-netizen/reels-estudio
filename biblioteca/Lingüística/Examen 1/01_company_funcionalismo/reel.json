@@ -1,0 +1,783 @@
+{
+  "id": "company_funcionalismo",
+  "title": "Paradigma funcionalista",
+  "work": "Pregunta 1 · Company Company (2018)",
+  "author": "Examen 1 · Lingüística",
+  "folder": "Lingüística",
+  "critics": "Concepción Company Company (2018)",
+  "duration": 123.0,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 11.64,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Paradigma funcionalista",
+      "badgeSub": "Company Company (2018) · Dos principios",
+      "badgeAt": 1.91
+    },
+    {
+      "type": "duelo",
+      "start": 11.64,
+      "end": 37.272,
+      "title": "No existe <span>sintaxis</span> autónoma",
+      "left": {
+        "img": "assets/engranajes.png",
+        "aura": "night",
+        "title": "Reglas automáticas",
+        "sub": "Generativismo · módulo aislado",
+        "at": 16.06,
+        "dimAt": 20.56
+      },
+      "right": {
+        "img": "assets/simbolo.png",
+        "aura": "gold",
+        "title": "Simbolización",
+        "sub": "Rasgos semánticos y pragmáticos",
+        "at": 21.98
+      },
+      "arrow": {
+        "label": "Quiebre",
+        "at": 20.56
+      },
+      "pill": {
+        "text": "Gramática = cristalización del uso real",
+        "at": 33.13
+      }
+    },
+    {
+      "type": "constelacion",
+      "start": 37.272,
+      "end": 57.048,
+      "title": "<span>Semántica</span> enriquecida",
+      "core": {
+        "img": "assets/prisma.png",
+        "aura": "teal",
+        "title": "Significado",
+        "sub": "Conceptualización",
+        "at": 38.22
+      },
+      "satellites": [
+        {
+          "label": "Otras disciplinas",
+          "sub": "Sociología, antropología, historia",
+          "at": 41.02
+        },
+        {
+          "label": "Léxico",
+          "sub": "No alcanza con el diccionario",
+          "at": 50.88
+        },
+        {
+          "label": "Pragmática",
+          "sub": "Uso e interacción real",
+          "at": 52.19
+        },
+        {
+          "label": "Géneros y cultura",
+          "sub": "Discursos y visión de mundo",
+          "at": 53.31
+        }
+      ],
+      "pill": {
+        "text": "Significado = conceptualización en uso",
+        "at": 46.79
+      }
+    },
+    {
+      "type": "duelo",
+      "start": 57.048,
+      "end": 76.584,
+      "title": "Categorías <span>no discretas</span>",
+      "left": {
+        "img": "assets/cajas.png",
+        "aura": "night",
+        "title": "Cajas binarias",
+        "sub": "Cerradas · lista fija de rasgos",
+        "at": 62.25,
+        "dimAt": 68.55
+      },
+      "right": {
+        "img": "assets/continuum.png",
+        "aura": "teal",
+        "title": "Continuum abierto",
+        "sub": "Heterogéneo y en el uso",
+        "at": 68.55
+      },
+      "arrow": {
+        "label": "Enfoque",
+        "at": 68.3
+      },
+      "pill": {
+        "text": "Se definen entre hablante y oyente",
+        "at": 73.37
+      }
+    },
+    {
+      "type": "bifurcacion",
+      "start": 76.584,
+      "end": 100.392,
+      "title": "Foco <span>prototípico</span> y borde",
+      "origin": {
+        "img": "assets/continuum.png",
+        "aura": "gold",
+        "title": "Sustantivo",
+        "sub": "Foco central difuso",
+        "at": 77.51
+      },
+      "splitAt": 83.07,
+      "left": {
+        "img": "assets/mesa.png",
+        "aura": "gold",
+        "title": "Prototipo",
+        "sub": "Mesa, silla, árbol · concretos",
+        "at": 83.07
+      },
+      "right": {
+        "img": "assets/nube.png",
+        "aura": "crimson",
+        "title": "Lejos del foco",
+        "sub": "Esperanza, amor, salida",
+        "at": 90.36
+      },
+      "pill": {
+        "text": "Al alejarse, pérdida de categorialidad",
+        "at": 94.2
+      }
+    },
+    {
+      "type": "clave",
+      "start": 100.392,
+      "end": 123.0,
+      "critic": "Company Company (2018) · Uso discursivo",
+      "img": "assets/piedra.png",
+      "aura": "gold",
+      "title": "<span>Deslizamientos</span> y metáfora",
+      "points": [
+        {
+          "label": "En el discurso",
+          "text": "La categorialidad no se asigna en abstracto.",
+          "at": 101.62
+        },
+        {
+          "label": "Deslizamiento",
+          "text": "«Fulanito es una piedra» o «le dio un llegue».",
+          "at": 107.04
+        },
+        {
+          "label": "Metáfora cognitiva",
+          "text": "Herramienta básica de asociación que une el continuum.",
+          "at": 115.22
+        }
+      ],
+      "pill": {
+        "text": "Funcionalismo · Uso, prototipo y asociación",
+        "at": 119.21
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 1.072,
+      "text": "Concepción Company"
+    },
+    {
+      "start": 1.084,
+      "end": 1.901,
+      "text": "Company ubica al"
+    },
+    {
+      "start": 1.913,
+      "end": 3.019,
+      "text": "funcionalismo como el"
+    },
+    {
+      "start": 3.031,
+      "end": 3.956,
+      "text": "quinto paradigma de"
+    },
+    {
+      "start": 3.968,
+      "end": 4.857,
+      "text": "la lingüística."
+    },
+    {
+      "start": 5.685,
+      "end": 6.298,
+      "text": "Para entenderlo,"
+    },
+    {
+      "start": 6.647,
+      "end": 7.716,
+      "text": "bastan dos principios"
+    },
+    {
+      "start": 7.728,
+      "end": 8.558,
+      "text": "clave que rompen"
+    },
+    {
+      "start": 8.57,
+      "end": 9.375,
+      "text": "con la gramática"
+    },
+    {
+      "start": 9.387,
+      "end": 10.06,
+      "text": "tradicional."
+    },
+    {
+      "start": 11.738,
+      "end": 12.568,
+      "text": "Primer principio:"
+    },
+    {
+      "start": 12.904,
+      "end": 13.685,
+      "text": "no existe una"
+    },
+    {
+      "start": 13.697,
+      "end": 14.875,
+      "text": "sintaxis autónoma."
+    },
+    {
+      "start": 15.714,
+      "end": 16.051,
+      "text": "Frente al"
+    },
+    {
+      "start": 16.063,
+      "end": 16.868,
+      "text": "generativismo,"
+    },
+    {
+      "start": 17.169,
+      "end": 17.493,
+      "text": "que ve la"
+    },
+    {
+      "start": 17.505,
+      "end": 18.455,
+      "text": "sintaxis como un"
+    },
+    {
+      "start": 18.467,
+      "end": 19.405,
+      "text": "sistema de reglas"
+    },
+    {
+      "start": 19.416,
+      "end": 20.197,
+      "text": "automáticas,"
+    },
+    {
+      "start": 20.45,
+      "end": 21.363,
+      "text": "el funcionalismo la"
+    },
+    {
+      "start": 21.376,
+      "end": 21.964,
+      "text": "entiende como"
+    },
+    {
+      "start": 21.977,
+      "end": 22.842,
+      "text": "simbolización de"
+    },
+    {
+      "start": 22.854,
+      "end": 23.599,
+      "text": "contenidos."
+    },
+    {
+      "start": 24.44,
+      "end": 25.426,
+      "text": "Construir una oración"
+    },
+    {
+      "start": 25.438,
+      "end": 26.015,
+      "text": "es elegir y"
+    },
+    {
+      "start": 26.027,
+      "end": 26.833,
+      "text": "poner de relieve"
+    },
+    {
+      "start": 26.844,
+      "end": 27.614,
+      "text": "ciertos rasgos"
+    },
+    {
+      "start": 27.626,
+      "end": 28.287,
+      "text": "semánticos y"
+    },
+    {
+      "start": 28.299,
+      "end": 29.176,
+      "text": "pragmáticos."
+    },
+    {
+      "start": 30.005,
+      "end": 30.317,
+      "text": "Así,"
+    },
+    {
+      "start": 30.654,
+      "end": 31.459,
+      "text": "la gramática no"
+    },
+    {
+      "start": 31.472,
+      "end": 32.097,
+      "text": "viene dada de"
+    },
+    {
+      "start": 32.109,
+      "end": 32.566,
+      "text": "antemano:"
+    },
+    {
+      "start": 32.854,
+      "end": 33.875,
+      "text": "es la rutinización,"
+    },
+    {
+      "start": 34.188,
+      "end": 35.27,
+      "text": "la cristalización del"
+    },
+    {
+      "start": 35.282,
+      "end": 35.931,
+      "text": "uso real."
+    },
+    {
+      "start": 37.37,
+      "end": 38.212,
+      "text": "Como la sintaxis"
+    },
+    {
+      "start": 38.223,
+      "end": 39.365,
+      "text": "simboliza contenidos,"
+    },
+    {
+      "start": 39.654,
+      "end": 40.507,
+      "text": "la lingüística se"
+    },
+    {
+      "start": 40.519,
+      "end": 41.012,
+      "text": "nutre de la"
+    },
+    {
+      "start": 41.024,
+      "end": 41.733,
+      "text": "sociología,"
+    },
+    {
+      "start": 42.022,
+      "end": 42.839,
+      "text": "la antropología,"
+    },
+    {
+      "start": 43.103,
+      "end": 44.041,
+      "text": "la filosofía y"
+    },
+    {
+      "start": 44.053,
+      "end": 44.69,
+      "text": "la historia."
+    },
+    {
+      "start": 45.529,
+      "end": 46.298,
+      "text": "El significado"
+    },
+    {
+      "start": 46.31,
+      "end": 46.779,
+      "text": "equivale a"
+    },
+    {
+      "start": 46.791,
+      "end": 47.801,
+      "text": "conceptualización y"
+    },
+    {
+      "start": 47.813,
+      "end": 49.027,
+      "text": "exige una semántica"
+    },
+    {
+      "start": 49.039,
+      "end": 49.616,
+      "text": "enriquecida:"
+    },
+    {
+      "start": 49.904,
+      "end": 50.757,
+      "text": "no alcanza con"
+    },
+    {
+      "start": 50.77,
+      "end": 51.467,
+      "text": "el diccionario;"
+    },
+    {
+      "start": 51.767,
+      "end": 52.825,
+      "text": "cuentan la pragmática,"
+    },
+    {
+      "start": 53.149,
+      "end": 53.679,
+      "text": "los géneros"
+    },
+    {
+      "start": 53.69,
+      "end": 54.652,
+      "text": "discursivos y la"
+    },
+    {
+      "start": 54.664,
+      "end": 55.494,
+      "text": "visión de mundo."
+    },
+    {
+      "start": 57.146,
+      "end": 58.108,
+      "text": "Segundo principio:"
+    },
+    {
+      "start": 58.42,
+      "end": 59.165,
+      "text": "las categorías"
+    },
+    {
+      "start": 59.177,
+      "end": 60.391,
+      "text": "lingüísticas no son"
+    },
+    {
+      "start": 60.403,
+      "end": 61.124,
+      "text": "discretas."
+    },
+    {
+      "start": 61.952,
+      "end": 62.516,
+      "text": "No son cajas"
+    },
+    {
+      "start": 62.529,
+      "end": 63.551,
+      "text": "cerradas ni binarias"
+    },
+    {
+      "start": 63.562,
+      "end": 64.464,
+      "text": "donde una palabra"
+    },
+    {
+      "start": 64.476,
+      "end": 64.872,
+      "text": "es o no"
+    },
+    {
+      "start": 64.885,
+      "end": 65.907,
+      "text": "es sustantivo según"
+    },
+    {
+      "start": 65.918,
+      "end": 66.772,
+      "text": "una lista fija"
+    },
+    {
+      "start": 66.784,
+      "end": 67.457,
+      "text": "de rasgos."
+    },
+    {
+      "start": 68.298,
+      "end": 69.175,
+      "text": "Son abiertas,"
+    },
+    {
+      "start": 69.428,
+      "end": 70.161,
+      "text": "heterogéneas,"
+    },
+    {
+      "start": 70.377,
+      "end": 71.375,
+      "text": "conforman un continuum"
+    },
+    {
+      "start": 71.387,
+      "end": 72.18,
+      "text": "categorial y se"
+    },
+    {
+      "start": 72.192,
+      "end": 73.202,
+      "text": "definen siempre en"
+    },
+    {
+      "start": 73.214,
+      "end": 73.947,
+      "text": "el uso real"
+    },
+    {
+      "start": 73.959,
+      "end": 74.752,
+      "text": "entre hablante y"
+    },
+    {
+      "start": 74.764,
+      "end": 75.233,
+      "text": "oyente."
+    },
+    {
+      "start": 76.682,
+      "end": 77.392,
+      "text": "En este enfoque"
+    },
+    {
+      "start": 77.403,
+      "end": 78.172,
+      "text": "de prototipos,"
+    },
+    {
+      "start": 78.485,
+      "end": 79.566,
+      "text": "cada categoría tiene"
+    },
+    {
+      "start": 79.579,
+      "end": 80.432,
+      "text": "un foco central"
+    },
+    {
+      "start": 80.444,
+      "end": 80.949,
+      "text": "difuso."
+    },
+    {
+      "start": 81.776,
+      "end": 82.678,
+      "text": "En los sustantivos,"
+    },
+    {
+      "start": 82.954,
+      "end": 83.783,
+      "text": "el prototipo son"
+    },
+    {
+      "start": 83.796,
+      "end": 84.937,
+      "text": "entidades concretas,"
+    },
+    {
+      "start": 85.166,
+      "end": 85.851,
+      "text": "tangibles y"
+    },
+    {
+      "start": 85.863,
+      "end": 86.692,
+      "text": "delimitables,"
+    },
+    {
+      "start": 86.945,
+      "end": 87.534,
+      "text": "como mesa,"
+    },
+    {
+      "start": 87.798,
+      "end": 88.736,
+      "text": "silla o árbol."
+    },
+    {
+      "start": 89.565,
+      "end": 90.082,
+      "text": "En cambio,"
+    },
+    {
+      "start": 90.358,
+      "end": 90.935,
+      "text": "esperanza,"
+    },
+    {
+      "start": 91.211,
+      "end": 91.969,
+      "text": "amor o salida"
+    },
+    {
+      "start": 91.981,
+      "end": 92.798,
+      "text": "quedan lejos del"
+    },
+    {
+      "start": 92.81,
+      "end": 93.183,
+      "text": "foco:"
+    },
+    {
+      "start": 93.423,
+      "end": 94.192,
+      "text": "al alejarse del"
+    },
+    {
+      "start": 94.204,
+      "end": 94.733,
+      "text": "prototipo,"
+    },
+    {
+      "start": 94.985,
+      "end": 95.862,
+      "text": "las palabras pierden"
+    },
+    {
+      "start": 95.875,
+      "end": 96.8,
+      "text": "rasgos típicos y"
+    },
+    {
+      "start": 96.812,
+      "end": 97.834,
+      "text": "muestran propiedades"
+    },
+    {
+      "start": 97.846,
+      "end": 99.048,
+      "text": "de otras categorías."
+    },
+    {
+      "start": 100.49,
+      "end": 101.055,
+      "text": "Además,"
+    },
+    {
+      "start": 101.319,
+      "end": 102.377,
+      "text": "como la categorialidad"
+    },
+    {
+      "start": 102.389,
+      "end": 102.918,
+      "text": "se asigna en"
+    },
+    {
+      "start": 102.93,
+      "end": 103.675,
+      "text": "el discurso y"
+    },
+    {
+      "start": 103.687,
+      "end": 104.517,
+      "text": "no en abstracto,"
+    },
+    {
+      "start": 104.769,
+      "end": 105.539,
+      "text": "incluso palabras"
+    },
+    {
+      "start": 105.55,
+      "end": 106.656,
+      "text": "cercanas al prototipo"
+    },
+    {
+      "start": 106.668,
+      "end": 107.774,
+      "text": "sufren deslizamientos"
+    },
+    {
+      "start": 107.786,
+      "end": 108.519,
+      "text": "categoriales,"
+    },
+    {
+      "start": 108.807,
+      "end": 109.853,
+      "text": "como decir fulanito"
+    },
+    {
+      "start": 109.865,
+      "end": 110.611,
+      "text": "es una piedra"
+    },
+    {
+      "start": 110.622,
+      "end": 111.019,
+      "text": "o le dio"
+    },
+    {
+      "start": 111.031,
+      "end": 111.56,
+      "text": "un llegue."
+    },
+    {
+      "start": 112.399,
+      "end": 113.312,
+      "text": "¿Qué conecta todo"
+    },
+    {
+      "start": 113.325,
+      "end": 114.202,
+      "text": "este continuum?"
+    },
+    {
+      "start": 115.043,
+      "end": 115.801,
+      "text": "Las extensiones"
+    },
+    {
+      "start": 115.813,
+      "end": 116.618,
+      "text": "metafóricas:"
+    },
+    {
+      "start": 116.906,
+      "end": 117.495,
+      "text": "no como un"
+    },
+    {
+      "start": 117.507,
+      "end": 118.361,
+      "text": "adorno poético,"
+    },
+    {
+      "start": 118.601,
+      "end": 119.202,
+      "text": "sino como una"
+    },
+    {
+      "start": 119.214,
+      "end": 120.296,
+      "text": "herramienta cognitiva"
+    },
+    {
+      "start": 120.308,
+      "end": 121.45,
+      "text": "básica de asociación"
+    },
+    {
+      "start": 121.462,
+      "end": 121.859,
+      "text": "humana."
+    }
+  ]
+}

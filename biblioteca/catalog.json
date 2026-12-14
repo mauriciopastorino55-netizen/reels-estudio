@@ -11725,6 +11725,2258 @@
         }
       ],
       "videos": []
+    },
+    {
+      "name": "Lingüística",
+      "path": "Lingüística",
+      "folders": [
+        {
+          "name": "Examen 1",
+          "path": "Lingüística/Examen 1",
+          "folders": [],
+          "videos": [
+            {
+              "kind": "reel",
+              "id": "company_funcionalismo",
+              "title": "Paradigma funcionalista",
+              "subtitle": "Pregunta 1 · Company Company (2018)",
+              "duration": 123.0,
+              "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/01_company_funcionalismo/",
+              "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/01_company_funcionalismo/assets/apertura.jpg",
+              "reel": {
+                "id": "company_funcionalismo",
+                "title": "Paradigma funcionalista",
+                "work": "Pregunta 1 · Company Company (2018)",
+                "author": "Examen 1 · Lingüística",
+                "folder": "Lingüística",
+                "critics": "Concepción Company Company (2018)",
+                "duration": 123.0,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 11.64,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Paradigma funcionalista",
+                    "badgeSub": "Company Company (2018) · Dos principios",
+                    "badgeAt": 1.91
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 11.64,
+                    "end": 37.272,
+                    "title": "No existe <span>sintaxis</span> autónoma",
+                    "left": {
+                      "img": "assets/engranajes.png",
+                      "aura": "night",
+                      "title": "Reglas automáticas",
+                      "sub": "Generativismo · módulo aislado",
+                      "at": 16.06,
+                      "dimAt": 20.56
+                    },
+                    "right": {
+                      "img": "assets/simbolo.png",
+                      "aura": "gold",
+                      "title": "Simbolización",
+                      "sub": "Rasgos semánticos y pragmáticos",
+                      "at": 21.98
+                    },
+                    "arrow": {
+                      "label": "Quiebre",
+                      "at": 20.56
+                    },
+                    "pill": {
+                      "text": "Gramática = cristalización del uso real",
+                      "at": 33.13
+                    }
+                  },
+                  {
+                    "type": "constelacion",
+                    "start": 37.272,
+                    "end": 57.048,
+                    "title": "<span>Semántica</span> enriquecida",
+                    "core": {
+                      "img": "assets/prisma.png",
+                      "aura": "teal",
+                      "title": "Significado",
+                      "sub": "Conceptualización",
+                      "at": 38.22
+                    },
+                    "satellites": [
+                      {
+                        "label": "Otras disciplinas",
+                        "sub": "Sociología, antropología, historia",
+                        "at": 41.02
+                      },
+                      {
+                        "label": "Léxico",
+                        "sub": "No alcanza con el diccionario",
+                        "at": 50.88
+                      },
+                      {
+                        "label": "Pragmática",
+                        "sub": "Uso e interacción real",
+                        "at": 52.19
+                      },
+                      {
+                        "label": "Géneros y cultura",
+                        "sub": "Discursos y visión de mundo",
+                        "at": 53.31
+                      }
+                    ],
+                    "pill": {
+                      "text": "Significado = conceptualización en uso",
+                      "at": 46.79
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 57.048,
+                    "end": 76.584,
+                    "title": "Categorías <span>no discretas</span>",
+                    "left": {
+                      "img": "assets/cajas.png",
+                      "aura": "night",
+                      "title": "Cajas binarias",
+                      "sub": "Cerradas · lista fija de rasgos",
+                      "at": 62.25,
+                      "dimAt": 68.55
+                    },
+                    "right": {
+                      "img": "assets/continuum.png",
+                      "aura": "teal",
+                      "title": "Continuum abierto",
+                      "sub": "Heterogéneo y en el uso",
+                      "at": 68.55
+                    },
+                    "arrow": {
+                      "label": "Enfoque",
+                      "at": 68.3
+                    },
+                    "pill": {
+                      "text": "Se definen entre hablante y oyente",
+                      "at": 73.37
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "start": 76.584,
+                    "end": 100.392,
+                    "title": "Foco <span>prototípico</span> y borde",
+                    "origin": {
+                      "img": "assets/continuum.png",
+                      "aura": "gold",
+                      "title": "Sustantivo",
+                      "sub": "Foco central difuso",
+                      "at": 77.51
+                    },
+                    "splitAt": 83.07,
+                    "left": {
+                      "img": "assets/mesa.png",
+                      "aura": "gold",
+                      "title": "Prototipo",
+                      "sub": "Mesa, silla, árbol · concretos",
+                      "at": 83.07
+                    },
+                    "right": {
+                      "img": "assets/nube.png",
+                      "aura": "crimson",
+                      "title": "Lejos del foco",
+                      "sub": "Esperanza, amor, salida",
+                      "at": 90.36
+                    },
+                    "pill": {
+                      "text": "Al alejarse, pérdida de categorialidad",
+                      "at": 94.2
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 100.392,
+                    "end": 123.0,
+                    "critic": "Company Company (2018) · Uso discursivo",
+                    "img": "assets/piedra.png",
+                    "aura": "gold",
+                    "title": "<span>Deslizamientos</span> y metáfora",
+                    "points": [
+                      {
+                        "label": "En el discurso",
+                        "text": "La categorialidad no se asigna en abstracto.",
+                        "at": 101.62
+                      },
+                      {
+                        "label": "Deslizamiento",
+                        "text": "«Fulanito es una piedra» o «le dio un llegue».",
+                        "at": 107.04
+                      },
+                      {
+                        "label": "Metáfora cognitiva",
+                        "text": "Herramienta básica de asociación que une el continuum.",
+                        "at": 115.22
+                      }
+                    ],
+                    "pill": {
+                      "text": "Funcionalismo · Uso, prototipo y asociación",
+                      "at": 119.21
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 1.072,
+                    "text": "Concepción Company"
+                  },
+                  {
+                    "start": 1.084,
+                    "end": 1.901,
+                    "text": "Company ubica al"
+                  },
+                  {
+                    "start": 1.913,
+                    "end": 3.019,
+                    "text": "funcionalismo como el"
+                  },
+                  {
+                    "start": 3.031,
+                    "end": 3.956,
+                    "text": "quinto paradigma de"
+                  },
+                  {
+                    "start": 3.968,
+                    "end": 4.857,
+                    "text": "la lingüística."
+                  },
+                  {
+                    "start": 5.685,
+                    "end": 6.298,
+                    "text": "Para entenderlo,"
+                  },
+                  {
+                    "start": 6.647,
+                    "end": 7.716,
+                    "text": "bastan dos principios"
+                  },
+                  {
+                    "start": 7.728,
+                    "end": 8.558,
+                    "text": "clave que rompen"
+                  },
+                  {
+                    "start": 8.57,
+                    "end": 9.375,
+                    "text": "con la gramática"
+                  },
+                  {
+                    "start": 9.387,
+                    "end": 10.06,
+                    "text": "tradicional."
+                  },
+                  {
+                    "start": 11.738,
+                    "end": 12.568,
+                    "text": "Primer principio:"
+                  },
+                  {
+                    "start": 12.904,
+                    "end": 13.685,
+                    "text": "no existe una"
+                  },
+                  {
+                    "start": 13.697,
+                    "end": 14.875,
+                    "text": "sintaxis autónoma."
+                  },
+                  {
+                    "start": 15.714,
+                    "end": 16.051,
+                    "text": "Frente al"
+                  },
+                  {
+                    "start": 16.063,
+                    "end": 16.868,
+                    "text": "generativismo,"
+                  },
+                  {
+                    "start": 17.169,
+                    "end": 17.493,
+                    "text": "que ve la"
+                  },
+                  {
+                    "start": 17.505,
+                    "end": 18.455,
+                    "text": "sintaxis como un"
+                  },
+                  {
+                    "start": 18.467,
+                    "end": 19.405,
+                    "text": "sistema de reglas"
+                  },
+                  {
+                    "start": 19.416,
+                    "end": 20.197,
+                    "text": "automáticas,"
+                  },
+                  {
+                    "start": 20.45,
+                    "end": 21.363,
+                    "text": "el funcionalismo la"
+                  },
+                  {
+                    "start": 21.376,
+                    "end": 21.964,
+                    "text": "entiende como"
+                  },
+                  {
+                    "start": 21.977,
+                    "end": 22.842,
+                    "text": "simbolización de"
+                  },
+                  {
+                    "start": 22.854,
+                    "end": 23.599,
+                    "text": "contenidos."
+                  },
+                  {
+                    "start": 24.44,
+                    "end": 25.426,
+                    "text": "Construir una oración"
+                  },
+                  {
+                    "start": 25.438,
+                    "end": 26.015,
+                    "text": "es elegir y"
+                  },
+                  {
+                    "start": 26.027,
+                    "end": 26.833,
+                    "text": "poner de relieve"
+                  },
+                  {
+                    "start": 26.844,
+                    "end": 27.614,
+                    "text": "ciertos rasgos"
+                  },
+                  {
+                    "start": 27.626,
+                    "end": 28.287,
+                    "text": "semánticos y"
+                  },
+                  {
+                    "start": 28.299,
+                    "end": 29.176,
+                    "text": "pragmáticos."
+                  },
+                  {
+                    "start": 30.005,
+                    "end": 30.317,
+                    "text": "Así,"
+                  },
+                  {
+                    "start": 30.654,
+                    "end": 31.459,
+                    "text": "la gramática no"
+                  },
+                  {
+                    "start": 31.472,
+                    "end": 32.097,
+                    "text": "viene dada de"
+                  },
+                  {
+                    "start": 32.109,
+                    "end": 32.566,
+                    "text": "antemano:"
+                  },
+                  {
+                    "start": 32.854,
+                    "end": 33.875,
+                    "text": "es la rutinización,"
+                  },
+                  {
+                    "start": 34.188,
+                    "end": 35.27,
+                    "text": "la cristalización del"
+                  },
+                  {
+                    "start": 35.282,
+                    "end": 35.931,
+                    "text": "uso real."
+                  },
+                  {
+                    "start": 37.37,
+                    "end": 38.212,
+                    "text": "Como la sintaxis"
+                  },
+                  {
+                    "start": 38.223,
+                    "end": 39.365,
+                    "text": "simboliza contenidos,"
+                  },
+                  {
+                    "start": 39.654,
+                    "end": 40.507,
+                    "text": "la lingüística se"
+                  },
+                  {
+                    "start": 40.519,
+                    "end": 41.012,
+                    "text": "nutre de la"
+                  },
+                  {
+                    "start": 41.024,
+                    "end": 41.733,
+                    "text": "sociología,"
+                  },
+                  {
+                    "start": 42.022,
+                    "end": 42.839,
+                    "text": "la antropología,"
+                  },
+                  {
+                    "start": 43.103,
+                    "end": 44.041,
+                    "text": "la filosofía y"
+                  },
+                  {
+                    "start": 44.053,
+                    "end": 44.69,
+                    "text": "la historia."
+                  },
+                  {
+                    "start": 45.529,
+                    "end": 46.298,
+                    "text": "El significado"
+                  },
+                  {
+                    "start": 46.31,
+                    "end": 46.779,
+                    "text": "equivale a"
+                  },
+                  {
+                    "start": 46.791,
+                    "end": 47.801,
+                    "text": "conceptualización y"
+                  },
+                  {
+                    "start": 47.813,
+                    "end": 49.027,
+                    "text": "exige una semántica"
+                  },
+                  {
+                    "start": 49.039,
+                    "end": 49.616,
+                    "text": "enriquecida:"
+                  },
+                  {
+                    "start": 49.904,
+                    "end": 50.757,
+                    "text": "no alcanza con"
+                  },
+                  {
+                    "start": 50.77,
+                    "end": 51.467,
+                    "text": "el diccionario;"
+                  },
+                  {
+                    "start": 51.767,
+                    "end": 52.825,
+                    "text": "cuentan la pragmática,"
+                  },
+                  {
+                    "start": 53.149,
+                    "end": 53.679,
+                    "text": "los géneros"
+                  },
+                  {
+                    "start": 53.69,
+                    "end": 54.652,
+                    "text": "discursivos y la"
+                  },
+                  {
+                    "start": 54.664,
+                    "end": 55.494,
+                    "text": "visión de mundo."
+                  },
+                  {
+                    "start": 57.146,
+                    "end": 58.108,
+                    "text": "Segundo principio:"
+                  },
+                  {
+                    "start": 58.42,
+                    "end": 59.165,
+                    "text": "las categorías"
+                  },
+                  {
+                    "start": 59.177,
+                    "end": 60.391,
+                    "text": "lingüísticas no son"
+                  },
+                  {
+                    "start": 60.403,
+                    "end": 61.124,
+                    "text": "discretas."
+                  },
+                  {
+                    "start": 61.952,
+                    "end": 62.516,
+                    "text": "No son cajas"
+                  },
+                  {
+                    "start": 62.529,
+                    "end": 63.551,
+                    "text": "cerradas ni binarias"
+                  },
+                  {
+                    "start": 63.562,
+                    "end": 64.464,
+                    "text": "donde una palabra"
+                  },
+                  {
+                    "start": 64.476,
+                    "end": 64.872,
+                    "text": "es o no"
+                  },
+                  {
+                    "start": 64.885,
+                    "end": 65.907,
+                    "text": "es sustantivo según"
+                  },
+                  {
+                    "start": 65.918,
+                    "end": 66.772,
+                    "text": "una lista fija"
+                  },
+                  {
+                    "start": 66.784,
+                    "end": 67.457,
+                    "text": "de rasgos."
+                  },
+                  {
+                    "start": 68.298,
+                    "end": 69.175,
+                    "text": "Son abiertas,"
+                  },
+                  {
+                    "start": 69.428,
+                    "end": 70.161,
+                    "text": "heterogéneas,"
+                  },
+                  {
+                    "start": 70.377,
+                    "end": 71.375,
+                    "text": "conforman un continuum"
+                  },
+                  {
+                    "start": 71.387,
+                    "end": 72.18,
+                    "text": "categorial y se"
+                  },
+                  {
+                    "start": 72.192,
+                    "end": 73.202,
+                    "text": "definen siempre en"
+                  },
+                  {
+                    "start": 73.214,
+                    "end": 73.947,
+                    "text": "el uso real"
+                  },
+                  {
+                    "start": 73.959,
+                    "end": 74.752,
+                    "text": "entre hablante y"
+                  },
+                  {
+                    "start": 74.764,
+                    "end": 75.233,
+                    "text": "oyente."
+                  },
+                  {
+                    "start": 76.682,
+                    "end": 77.392,
+                    "text": "En este enfoque"
+                  },
+                  {
+                    "start": 77.403,
+                    "end": 78.172,
+                    "text": "de prototipos,"
+                  },
+                  {
+                    "start": 78.485,
+                    "end": 79.566,
+                    "text": "cada categoría tiene"
+                  },
+                  {
+                    "start": 79.579,
+                    "end": 80.432,
+                    "text": "un foco central"
+                  },
+                  {
+                    "start": 80.444,
+                    "end": 80.949,
+                    "text": "difuso."
+                  },
+                  {
+                    "start": 81.776,
+                    "end": 82.678,
+                    "text": "En los sustantivos,"
+                  },
+                  {
+                    "start": 82.954,
+                    "end": 83.783,
+                    "text": "el prototipo son"
+                  },
+                  {
+                    "start": 83.796,
+                    "end": 84.937,
+                    "text": "entidades concretas,"
+                  },
+                  {
+                    "start": 85.166,
+                    "end": 85.851,
+                    "text": "tangibles y"
+                  },
+                  {
+                    "start": 85.863,
+                    "end": 86.692,
+                    "text": "delimitables,"
+                  },
+                  {
+                    "start": 86.945,
+                    "end": 87.534,
+                    "text": "como mesa,"
+                  },
+                  {
+                    "start": 87.798,
+                    "end": 88.736,
+                    "text": "silla o árbol."
+                  },
+                  {
+                    "start": 89.565,
+                    "end": 90.082,
+                    "text": "En cambio,"
+                  },
+                  {
+                    "start": 90.358,
+                    "end": 90.935,
+                    "text": "esperanza,"
+                  },
+                  {
+                    "start": 91.211,
+                    "end": 91.969,
+                    "text": "amor o salida"
+                  },
+                  {
+                    "start": 91.981,
+                    "end": 92.798,
+                    "text": "quedan lejos del"
+                  },
+                  {
+                    "start": 92.81,
+                    "end": 93.183,
+                    "text": "foco:"
+                  },
+                  {
+                    "start": 93.423,
+                    "end": 94.192,
+                    "text": "al alejarse del"
+                  },
+                  {
+                    "start": 94.204,
+                    "end": 94.733,
+                    "text": "prototipo,"
+                  },
+                  {
+                    "start": 94.985,
+                    "end": 95.862,
+                    "text": "las palabras pierden"
+                  },
+                  {
+                    "start": 95.875,
+                    "end": 96.8,
+                    "text": "rasgos típicos y"
+                  },
+                  {
+                    "start": 96.812,
+                    "end": 97.834,
+                    "text": "muestran propiedades"
+                  },
+                  {
+                    "start": 97.846,
+                    "end": 99.048,
+                    "text": "de otras categorías."
+                  },
+                  {
+                    "start": 100.49,
+                    "end": 101.055,
+                    "text": "Además,"
+                  },
+                  {
+                    "start": 101.319,
+                    "end": 102.377,
+                    "text": "como la categorialidad"
+                  },
+                  {
+                    "start": 102.389,
+                    "end": 102.918,
+                    "text": "se asigna en"
+                  },
+                  {
+                    "start": 102.93,
+                    "end": 103.675,
+                    "text": "el discurso y"
+                  },
+                  {
+                    "start": 103.687,
+                    "end": 104.517,
+                    "text": "no en abstracto,"
+                  },
+                  {
+                    "start": 104.769,
+                    "end": 105.539,
+                    "text": "incluso palabras"
+                  },
+                  {
+                    "start": 105.55,
+                    "end": 106.656,
+                    "text": "cercanas al prototipo"
+                  },
+                  {
+                    "start": 106.668,
+                    "end": 107.774,
+                    "text": "sufren deslizamientos"
+                  },
+                  {
+                    "start": 107.786,
+                    "end": 108.519,
+                    "text": "categoriales,"
+                  },
+                  {
+                    "start": 108.807,
+                    "end": 109.853,
+                    "text": "como decir fulanito"
+                  },
+                  {
+                    "start": 109.865,
+                    "end": 110.611,
+                    "text": "es una piedra"
+                  },
+                  {
+                    "start": 110.622,
+                    "end": 111.019,
+                    "text": "o le dio"
+                  },
+                  {
+                    "start": 111.031,
+                    "end": 111.56,
+                    "text": "un llegue."
+                  },
+                  {
+                    "start": 112.399,
+                    "end": 113.312,
+                    "text": "¿Qué conecta todo"
+                  },
+                  {
+                    "start": 113.325,
+                    "end": 114.202,
+                    "text": "este continuum?"
+                  },
+                  {
+                    "start": 115.043,
+                    "end": 115.801,
+                    "text": "Las extensiones"
+                  },
+                  {
+                    "start": 115.813,
+                    "end": 116.618,
+                    "text": "metafóricas:"
+                  },
+                  {
+                    "start": 116.906,
+                    "end": 117.495,
+                    "text": "no como un"
+                  },
+                  {
+                    "start": 117.507,
+                    "end": 118.361,
+                    "text": "adorno poético,"
+                  },
+                  {
+                    "start": 118.601,
+                    "end": 119.202,
+                    "text": "sino como una"
+                  },
+                  {
+                    "start": 119.214,
+                    "end": 120.296,
+                    "text": "herramienta cognitiva"
+                  },
+                  {
+                    "start": 120.308,
+                    "end": 121.45,
+                    "text": "básica de asociación"
+                  },
+                  {
+                    "start": 121.462,
+                    "end": 121.859,
+                    "text": "humana."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "sperber_wilson_relevancia",
+              "title": "Ostensión e inferencia",
+              "subtitle": "Pregunta 2 · Sperber y Wilson (1994)",
+              "duration": 123.624,
+              "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/02_sperber_wilson_relevancia/",
+              "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/02_sperber_wilson_relevancia/assets/apertura.jpg",
+              "reel": {
+                "id": "sperber_wilson_relevancia",
+                "title": "Ostensión e inferencia",
+                "work": "Pregunta 2 · Sperber y Wilson (1994)",
+                "author": "Examen 1 · Lingüística",
+                "folder": "Lingüística",
+                "critics": "Dan Sperber y Deirdre Wilson (1994)",
+                "duration": 123.624,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 15.528,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Ostensión e inferencia",
+                    "badgeSub": "Sperber y Wilson (1994) · Más allá del código",
+                    "badgeAt": 2.12
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 15.528,
+                    "end": 37.032,
+                    "title": "Límite del <span>modelo del código</span>",
+                    "left": {
+                      "img": "assets/telegrafo.png",
+                      "aura": "night",
+                      "title": "Solo código",
+                      "sub": "Codificar señal → descodificar",
+                      "at": 18.29,
+                      "dimAt": 30.32
+                    },
+                    "right": {
+                      "img": "assets/codigo_inferencia.png",
+                      "aura": "gold",
+                      "title": "Código + inferencia",
+                      "sub": "Dos mecanismos independientes",
+                      "at": 32.56
+                    },
+                    "arrow": {
+                      "label": "Supera",
+                      "at": 30.32
+                    },
+                    "pill": {
+                      "text": "No descartan el código: es insuficiente solo",
+                      "at": 28.68
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "start": 37.032,
+                    "end": 61.512,
+                    "title": "El <span>vacío</span> oración / enunciado",
+                    "origin": {
+                      "img": "assets/telegrafo.png",
+                      "aura": "crimson",
+                      "title": "Vacío explicativo",
+                      "sub": "Lo dicho vs. lo comunicado",
+                      "at": 40.09
+                    },
+                    "splitAt": 45.78,
+                    "left": {
+                      "img": "assets/oracion.png",
+                      "aura": "night",
+                      "title": "Oración (gramática)",
+                      "sub": "Núcleo lingüístico común",
+                      "at": 45.78,
+                      "dimAt": 48.55
+                    },
+                    "right": {
+                      "img": "assets/enunciado.png",
+                      "aura": "teal",
+                      "title": "Enunciado (pragmática)",
+                      "sub": "Contexto, lugar e intenciones",
+                      "at": 48.55
+                    },
+                    "pill": {
+                      "text": "Deícticos, ambigüedad, ironía e implícitos",
+                      "at": 54.74
+                    }
+                  },
+                  {
+                    "type": "revelacion",
+                    "start": 61.512,
+                    "end": 80.016,
+                    "title": "Refutación del <span>conocimiento mutuo</span>",
+                    "surface": {
+                      "img": "assets/espejo_mentes.png",
+                      "aura": "night",
+                      "tag": "Hipótesis clásica",
+                      "title": "Conocimiento mutuo",
+                      "sub": "Premisas idénticas en ambos",
+                      "at": 66.05
+                    },
+                    "depth": {
+                      "img": "assets/cerradura_mente.png",
+                      "aura": "crimson",
+                      "tag": "Refutación",
+                      "title": "Mentes opacas",
+                      "sub": "Sin acceso directo al otro"
+                    },
+                    "revealAt": 72.68,
+                    "pill": {
+                      "text": "Nadie verifica con certeza qué sabe el otro",
+                      "at": 74.67
+                    }
+                  },
+                  {
+                    "type": "convergencia",
+                    "start": 80.016,
+                    "end": 104.28,
+                    "title": "El principio de <span>relevancia</span>",
+                    "left": {
+                      "img": "assets/faro.png",
+                      "aura": "gold",
+                      "title": "Hablante · Ostensión",
+                      "sub": "Presunción de relevancia óptima",
+                      "at": 86.05
+                    },
+                    "right": {
+                      "img": "assets/balanza.png",
+                      "aura": "teal",
+                      "title": "Oyente · Inferencia",
+                      "sub": "Mayor efecto, menor esfuerzo",
+                      "at": 95.89
+                    },
+                    "arrow": {
+                      "label": "Relevancia",
+                      "at": 96.88
+                    },
+                    "convergeAt": 98.56,
+                    "pill": {
+                      "text": "Combina lo descodificado con el contexto",
+                      "at": 99.85
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 104.28,
+                    "end": 123.624,
+                    "critic": "Sperber y Wilson (1994) · Modelo realista",
+                    "img": "assets/codigo_inferencia.png",
+                    "aura": "gold",
+                    "title": "Por qué es <span>superador</span>",
+                    "points": [
+                      {
+                        "label": "Comprensión cotidiana",
+                        "text": "Explica cómo nos entendemos sin certezas absolutas.",
+                        "at": 106.69
+                      },
+                      {
+                        "label": "Malentendidos sin ruido",
+                        "text": "Surgen si el oyente elige otro contexto.",
+                        "at": 110.8
+                      },
+                      {
+                        "label": "Sin garantías",
+                        "text": "Los mecanismos posibilitan el éxito, no lo aseguran.",
+                        "at": 119.7
+                      }
+                    ],
+                    "pill": {
+                      "text": "Modelo ostensivo-inferencial · Éxito no garantizado",
+                      "at": 121.31
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.795,
+                    "text": "Dan Sperber y"
+                  },
+                  {
+                    "start": 0.807,
+                    "end": 1.517,
+                    "text": "Deirdre Wilson"
+                  },
+                  {
+                    "start": 1.528,
+                    "end": 2.466,
+                    "text": "proponen el modelo"
+                  },
+                  {
+                    "start": 2.478,
+                    "end": 3.548,
+                    "text": "ostensivo-inferencial"
+                  },
+                  {
+                    "start": 3.56,
+                    "end": 4.305,
+                    "text": "para explicar la"
+                  },
+                  {
+                    "start": 4.317,
+                    "end": 5.423,
+                    "text": "comunicación humana."
+                  },
+                  {
+                    "start": 6.25,
+                    "end": 7.02,
+                    "text": "Su enfoque supera"
+                  },
+                  {
+                    "start": 7.031,
+                    "end": 7.909,
+                    "text": "al clásico modelo"
+                  },
+                  {
+                    "start": 7.921,
+                    "end": 8.714,
+                    "text": "del código porque"
+                  },
+                  {
+                    "start": 8.726,
+                    "end": 9.399,
+                    "text": "explica cómo"
+                  },
+                  {
+                    "start": 9.411,
+                    "end": 10.108,
+                    "text": "interpretamos"
+                  },
+                  {
+                    "start": 10.12,
+                    "end": 11.118,
+                    "text": "enunciados reales,"
+                  },
+                  {
+                    "start": 11.382,
+                    "end": 12.019,
+                    "text": "sin reducir el"
+                  },
+                  {
+                    "start": 12.031,
+                    "end": 12.548,
+                    "text": "lenguaje a"
+                  },
+                  {
+                    "start": 12.56,
+                    "end": 13.966,
+                    "text": "descodificar señales."
+                  },
+                  {
+                    "start": 15.626,
+                    "end": 16.275,
+                    "text": "El modelo del"
+                  },
+                  {
+                    "start": 16.287,
+                    "end": 17.164,
+                    "text": "código piensa la"
+                  },
+                  {
+                    "start": 17.177,
+                    "end": 18.282,
+                    "text": "comunicación como un"
+                  },
+                  {
+                    "start": 18.294,
+                    "end": 18.823,
+                    "text": "telégrafo:"
+                  },
+                  {
+                    "start": 19.064,
+                    "end": 19.628,
+                    "text": "codificar un"
+                  },
+                  {
+                    "start": 19.64,
+                    "end": 20.482,
+                    "text": "pensamiento en una"
+                  },
+                  {
+                    "start": 20.494,
+                    "end": 21.804,
+                    "text": "señal y descodificarlo"
+                  },
+                  {
+                    "start": 21.816,
+                    "end": 22.514,
+                    "text": "con un código"
+                  },
+                  {
+                    "start": 22.525,
+                    "end": 23.09,
+                    "text": "idéntico."
+                  },
+                  {
+                    "start": 23.929,
+                    "end": 24.434,
+                    "text": "Si no hay"
+                  },
+                  {
+                    "start": 24.446,
+                    "end": 24.795,
+                    "text": "ruido,"
+                  },
+                  {
+                    "start": 25.083,
+                    "end": 26.057,
+                    "text": "el éxito estaría"
+                  },
+                  {
+                    "start": 26.069,
+                    "end": 26.706,
+                    "text": "asegurado."
+                  },
+                  {
+                    "start": 27.535,
+                    "end": 28.533,
+                    "text": "Sperber y Wilson"
+                  },
+                  {
+                    "start": 28.545,
+                    "end": 29.278,
+                    "text": "no descartan la"
+                  },
+                  {
+                    "start": 29.29,
+                    "end": 29.999,
+                    "text": "codificación,"
+                  },
+                  {
+                    "start": 30.167,
+                    "end": 30.852,
+                    "text": "pero sostienen que"
+                  },
+                  {
+                    "start": 30.865,
+                    "end": 31.898,
+                    "text": "la comunicación verbal"
+                  },
+                  {
+                    "start": 31.91,
+                    "end": 33.16,
+                    "text": "combina dos mecanismos"
+                  },
+                  {
+                    "start": 33.172,
+                    "end": 34.013,
+                    "text": "independientes:"
+                  },
+                  {
+                    "start": 34.254,
+                    "end": 35.011,
+                    "text": "codificación e"
+                  },
+                  {
+                    "start": 35.023,
+                    "end": 35.672,
+                    "text": "inferencia."
+                  },
+                  {
+                    "start": 37.13,
+                    "end": 37.587,
+                    "text": "¿Por qué no"
+                  },
+                  {
+                    "start": 37.599,
+                    "end": 38.645,
+                    "text": "alcanza el código?"
+                  },
+                  {
+                    "start": 39.472,
+                    "end": 40.073,
+                    "text": "Porque existe un"
+                  },
+                  {
+                    "start": 40.085,
+                    "end": 40.818,
+                    "text": "vacío entre la"
+                  },
+                  {
+                    "start": 40.83,
+                    "end": 41.539,
+                    "text": "representación"
+                  },
+                  {
+                    "start": 41.551,
+                    "end": 42.296,
+                    "text": "semántica de la"
+                  },
+                  {
+                    "start": 42.308,
+                    "end": 42.909,
+                    "text": "oración y el"
+                  },
+                  {
+                    "start": 42.921,
+                    "end": 44.123,
+                    "text": "pensamiento realmente"
+                  },
+                  {
+                    "start": 44.135,
+                    "end": 44.796,
+                    "text": "comunicado."
+                  },
+                  {
+                    "start": 45.626,
+                    "end": 46.395,
+                    "text": "La oración solo"
+                  },
+                  {
+                    "start": 46.407,
+                    "end": 47.248,
+                    "text": "aporta un núcleo"
+                  },
+                  {
+                    "start": 47.26,
+                    "end": 48.162,
+                    "text": "gramatical común;"
+                  },
+                  {
+                    "start": 48.462,
+                    "end": 49.399,
+                    "text": "el enunciado suma"
+                  },
+                  {
+                    "start": 49.412,
+                    "end": 49.917,
+                    "text": "momento,"
+                  },
+                  {
+                    "start": 50.133,
+                    "end": 50.433,
+                    "text": "lugar,"
+                  },
+                  {
+                    "start": 50.722,
+                    "end": 51.936,
+                    "text": "hablante e intención."
+                  },
+                  {
+                    "start": 52.777,
+                    "end": 53.198,
+                    "text": "Por eso la"
+                  },
+                  {
+                    "start": 53.21,
+                    "end": 54.279,
+                    "text": "gramática sola no"
+                  },
+                  {
+                    "start": 54.292,
+                    "end": 55.457,
+                    "text": "resuelve deícticos,"
+                  },
+                  {
+                    "start": 55.662,
+                    "end": 56.479,
+                    "text": "ambigüedades,"
+                  },
+                  {
+                    "start": 56.707,
+                    "end": 57.212,
+                    "text": "ironía,"
+                  },
+                  {
+                    "start": 57.537,
+                    "end": 58.666,
+                    "text": "sentido figurado ni"
+                  },
+                  {
+                    "start": 58.679,
+                    "end": 60.073,
+                    "text": "contenidos implícitos."
+                  },
+                  {
+                    "start": 61.61,
+                    "end": 62.187,
+                    "text": "Para salvar al"
+                  },
+                  {
+                    "start": 62.199,
+                    "end": 63.101,
+                    "text": "modelo del código"
+                  },
+                  {
+                    "start": 63.113,
+                    "end": 64.074,
+                    "text": "y garantizar cero"
+                  },
+                  {
+                    "start": 64.086,
+                    "end": 64.951,
+                    "text": "malentendidos,"
+                  },
+                  {
+                    "start": 65.168,
+                    "end": 66.033,
+                    "text": "habría que suponer"
+                  },
+                  {
+                    "start": 66.045,
+                    "end": 67.055,
+                    "text": "conocimiento mutuo:"
+                  },
+                  {
+                    "start": 67.343,
+                    "end": 67.992,
+                    "text": "que hablante y"
+                  },
+                  {
+                    "start": 68.004,
+                    "end": 68.846,
+                    "text": "oyente comparten"
+                  },
+                  {
+                    "start": 68.858,
+                    "end": 70.192,
+                    "text": "exactamente las mismas"
+                  },
+                  {
+                    "start": 70.204,
+                    "end": 70.841,
+                    "text": "premisas."
+                  },
+                  {
+                    "start": 71.68,
+                    "end": 72.666,
+                    "text": "Sperber y Wilson"
+                  },
+                  {
+                    "start": 72.678,
+                    "end": 73.928,
+                    "text": "refutan esa hipótesis:"
+                  },
+                  {
+                    "start": 74.192,
+                    "end": 75.034,
+                    "text": "nadie tiene acceso"
+                  },
+                  {
+                    "start": 75.046,
+                    "end": 75.598,
+                    "text": "directo a la"
+                  },
+                  {
+                    "start": 75.611,
+                    "end": 76.295,
+                    "text": "mente del otro"
+                  },
+                  {
+                    "start": 76.308,
+                    "end": 77.077,
+                    "text": "para comprobar qué"
+                  },
+                  {
+                    "start": 77.089,
+                    "end": 77.75,
+                    "text": "sabe y con"
+                  },
+                  {
+                    "start": 77.762,
+                    "end": 78.555,
+                    "text": "qué profundidad."
+                  },
+                  {
+                    "start": 80.114,
+                    "end": 80.751,
+                    "text": "¿Cómo se llena"
+                  },
+                  {
+                    "start": 80.763,
+                    "end": 81.869,
+                    "text": "entonces el vacío?"
+                  },
+                  {
+                    "start": 82.708,
+                    "end": 83.478,
+                    "text": "Con el principio"
+                  },
+                  {
+                    "start": 83.49,
+                    "end": 84.271,
+                    "text": "de relevancia."
+                  },
+                  {
+                    "start": 85.1,
+                    "end": 85.929,
+                    "text": "El hablante emite"
+                  },
+                  {
+                    "start": 85.942,
+                    "end": 87.023,
+                    "text": "un estímulo ostensivo"
+                  },
+                  {
+                    "start": 87.035,
+                    "end": 87.852,
+                    "text": "para modificar el"
+                  },
+                  {
+                    "start": 87.865,
+                    "end": 88.946,
+                    "text": "entorno cognitivo del"
+                  },
+                  {
+                    "start": 88.958,
+                    "end": 89.727,
+                    "text": "oyente y hacer"
+                  },
+                  {
+                    "start": 89.74,
+                    "end": 90.437,
+                    "text": "manifiesta su"
+                  },
+                  {
+                    "start": 90.449,
+                    "end": 91.482,
+                    "text": "intención informativa,"
+                  },
+                  {
+                    "start": 91.687,
+                    "end": 92.913,
+                    "text": "presumiendo relevancia"
+                  },
+                  {
+                    "start": 92.925,
+                    "end": 93.382,
+                    "text": "óptima."
+                  },
+                  {
+                    "start": 94.211,
+                    "end": 94.8,
+                    "text": "El oyente,"
+                  },
+                  {
+                    "start": 95.052,
+                    "end": 95.604,
+                    "text": "a su vez,"
+                  },
+                  {
+                    "start": 95.893,
+                    "end": 96.867,
+                    "text": "infiere esa intención"
+                  },
+                  {
+                    "start": 96.879,
+                    "end": 97.444,
+                    "text": "combinando lo"
+                  },
+                  {
+                    "start": 97.456,
+                    "end": 98.549,
+                    "text": "descodificado con un"
+                  },
+                  {
+                    "start": 98.562,
+                    "end": 99.319,
+                    "text": "contexto que le"
+                  },
+                  {
+                    "start": 99.331,
+                    "end": 100.245,
+                    "text": "dé mayores efectos"
+                  },
+                  {
+                    "start": 100.256,
+                    "end": 101.218,
+                    "text": "contextuales con el"
+                  },
+                  {
+                    "start": 101.23,
+                    "end": 102.071,
+                    "text": "menor esfuerzo de"
+                  },
+                  {
+                    "start": 102.083,
+                    "end": 102.828,
+                    "text": "procesamiento."
+                  },
+                  {
+                    "start": 104.378,
+                    "end": 104.775,
+                    "text": "Por eso el"
+                  },
+                  {
+                    "start": 104.787,
+                    "end": 105.809,
+                    "text": "modelo es superador:"
+                  },
+                  {
+                    "start": 106.121,
+                    "end": 107.167,
+                    "text": "explica la comprensión"
+                  },
+                  {
+                    "start": 107.179,
+                    "end": 108.333,
+                    "text": "cotidiana sin exigir"
+                  },
+                  {
+                    "start": 108.344,
+                    "end": 109.702,
+                    "text": "certezas inalcanzables"
+                  },
+                  {
+                    "start": 109.715,
+                    "end": 110.616,
+                    "text": "y también explica"
+                  },
+                  {
+                    "start": 110.628,
+                    "end": 111.721,
+                    "text": "los malentendidos."
+                  },
+                  {
+                    "start": 112.561,
+                    "end": 113.234,
+                    "text": "Aunque no haya"
+                  },
+                  {
+                    "start": 113.246,
+                    "end": 113.715,
+                    "text": "ruido en el"
+                  },
+                  {
+                    "start": 113.727,
+                    "end": 114.052,
+                    "text": "canal,"
+                  },
+                  {
+                    "start": 114.376,
+                    "end": 115.001,
+                    "text": "fallamos si el"
+                  },
+                  {
+                    "start": 115.013,
+                    "end": 116.071,
+                    "text": "oyente selecciona un"
+                  },
+                  {
+                    "start": 116.083,
+                    "end": 117.14,
+                    "text": "contexto distinto al"
+                  },
+                  {
+                    "start": 117.153,
+                    "end": 117.838,
+                    "text": "previsto por el"
+                  },
+                  {
+                    "start": 117.85,
+                    "end": 118.343,
+                    "text": "hablante."
+                  },
+                  {
+                    "start": 119.184,
+                    "end": 120.338,
+                    "text": "Comunicar posibilita"
+                  },
+                  {
+                    "start": 120.35,
+                    "end": 120.855,
+                    "text": "el éxito,"
+                  },
+                  {
+                    "start": 121.107,
+                    "end": 121.78,
+                    "text": "pero nunca lo"
+                  },
+                  {
+                    "start": 121.792,
+                    "end": 122.429,
+                    "text": "garantiza."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "lyons_lexemas_sintagmaticos",
+              "title": "Sintagmas simples y complejos",
+              "subtitle": "Pregunta 3 · John Lyons (1997)",
+              "duration": 101.616,
+              "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/03_lyons_lexemas_sintagmaticos/",
+              "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/03_lyons_lexemas_sintagmaticos/assets/apertura.jpg",
+              "reel": {
+                "id": "lyons_lexemas_sintagmaticos",
+                "title": "Sintagmas simples y complejos",
+                "work": "Pregunta 3 · John Lyons (1997)",
+                "author": "Examen 1 · Lingüística",
+                "folder": "Lingüística",
+                "critics": "John Lyons (1997)",
+                "duration": 101.616,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 16.344,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Sintagmas simples y complejos",
+                    "badgeSub": "John Lyons (1997) · Léxico y gramática",
+                    "badgeAt": 1.31
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 16.344,
+                    "end": 33.408,
+                    "title": "El <span>criterio</span> de Lyons",
+                    "left": {
+                      "img": "assets/bloque_unidad.png",
+                      "aura": "gold",
+                      "title": "Léxicamente simples",
+                      "sub": "Unidad única · conjunto finito",
+                      "at": 18.53
+                    },
+                    "right": {
+                      "img": "assets/piezas_regla.png",
+                      "aura": "teal",
+                      "title": "Léxicamente complejas",
+                      "sub": "Por reglas · conjunto infinito",
+                      "at": 19.71
+                    },
+                    "arrow": {
+                      "label": "Criterio",
+                      "at": 21.47
+                    },
+                    "pill": {
+                      "text": "¿Surge de sus partes? ¿Va al diccionario?",
+                      "at": 23.71
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "start": 33.408,
+                    "end": 59.136,
+                    "title": "Léxicamente <span>simples</span>",
+                    "img": "assets/diccionario.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Lexemas sintagmáticos · Conjunto finito en diccionario",
+                      "at": 36.38
+                    },
+                    "pill": {
+                      "text": "Significado NO deducible de sus partes",
+                      "at": 42.53
+                    },
+                    "arrowAt": 47.47,
+                    "verse": {
+                      "text": "«Pasar por alto» (omitir) · «Seguir la pista₁» (espiar) · «Pasar por la izquierda» (ilegal)",
+                      "work": "Ejemplos · Lexemas sintagmáticos",
+                      "at": 47.69
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "start": 59.136,
+                    "end": 84.984,
+                    "title": "Léxicamente <span>complejas</span>",
+                    "verse": {
+                      "text": "«Pasar el examen» · «Seguir la pista₂» (camino de montaña) · «Pasar por la izquierda» (espacial)",
+                      "work": "Ejemplos · Sintagmas composicionales",
+                      "at": 76.72
+                    },
+                    "left": {
+                      "img": "assets/piezas_regla.png",
+                      "aura": "teal",
+                      "title": "Reglas productivas",
+                      "sub": "Infinitos · no van al diccionario",
+                      "at": 65.96
+                    },
+                    "right": {
+                      "img": "assets/sendero.png",
+                      "aura": "gold",
+                      "title": "Sentido literal",
+                      "sub": "Determinable desde sus partes",
+                      "at": 72.69
+                    },
+                    "arrow": {
+                      "label": "Regla",
+                      "at": 69.77
+                    },
+                    "pill": {
+                      "text": "Mayoría de sintagmas · Significado composicional",
+                      "at": 62.63
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 84.984,
+                    "end": 101.616,
+                    "critic": "John Lyons (1997) · Léxico vs. gramática",
+                    "img": "assets/bloque_unidad.png",
+                    "aura": "teal",
+                    "title": "Una distinción <span>indispensable</span>",
+                    "points": [
+                      {
+                        "label": "Casos límite",
+                        "text": "En la práctica hay zonas grises entre léxico y gramática.",
+                        "at": 86.97
+                      },
+                      {
+                        "label": "Modelo gramatical",
+                        "text": "La frontera exacta depende del enfoque adoptado.",
+                        "at": 90.85
+                      },
+                      {
+                        "label": "Valor analítico",
+                        "text": "Distinguir simples y complejos es clave en semántica.",
+                        "at": 94.07
+                      }
+                    ],
+                    "pill": {
+                      "text": "Indispensable para el análisis gramatical y semántico",
+                      "at": 97.28
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.904,
+                    "text": "Para John Lyons,"
+                  },
+                  {
+                    "start": 1.204,
+                    "end": 1.757,
+                    "text": "una expresión"
+                  },
+                  {
+                    "start": 1.769,
+                    "end": 2.766,
+                    "text": "sintagmática es una"
+                  },
+                  {
+                    "start": 2.778,
+                    "end": 3.403,
+                    "text": "combinación de"
+                  },
+                  {
+                    "start": 3.415,
+                    "end": 4.341,
+                    "text": "palabras con forma"
+                  },
+                  {
+                    "start": 4.353,
+                    "end": 5.338,
+                    "text": "y significado que,"
+                  },
+                  {
+                    "start": 5.519,
+                    "end": 6.3,
+                    "text": "como las palabras"
+                  },
+                  {
+                    "start": 6.312,
+                    "end": 6.781,
+                    "text": "simples,"
+                  },
+                  {
+                    "start": 7.021,
+                    "end": 7.791,
+                    "text": "admite formas"
+                  },
+                  {
+                    "start": 7.802,
+                    "end": 8.475,
+                    "text": "flexivas:"
+                  },
+                  {
+                    "start": 8.752,
+                    "end": 9.497,
+                    "text": "paso por alto,"
+                  },
+                  {
+                    "start": 9.749,
+                    "end": 10.531,
+                    "text": "pasa por alto,"
+                  },
+                  {
+                    "start": 10.771,
+                    "end": 11.684,
+                    "text": "pasaba por alto."
+                  },
+                  {
+                    "start": 12.524,
+                    "end": 13.222,
+                    "text": "Pero no todos"
+                  },
+                  {
+                    "start": 13.233,
+                    "end": 13.882,
+                    "text": "los sintagmas"
+                  },
+                  {
+                    "start": 13.894,
+                    "end": 14.784,
+                    "text": "funcionan igual."
+                  },
+                  {
+                    "start": 16.442,
+                    "end": 17.211,
+                    "text": "La distinción entre"
+                  },
+                  {
+                    "start": 17.223,
+                    "end": 17.764,
+                    "text": "expresiones"
+                  },
+                  {
+                    "start": 17.776,
+                    "end": 18.521,
+                    "text": "sintagmáticas"
+                  },
+                  {
+                    "start": 18.533,
+                    "end": 19.699,
+                    "text": "léxicamente simples y"
+                  },
+                  {
+                    "start": 19.711,
+                    "end": 20.925,
+                    "text": "léxicamente complejas"
+                  },
+                  {
+                    "start": 20.937,
+                    "end": 21.694,
+                    "text": "depende de dos"
+                  },
+                  {
+                    "start": 21.706,
+                    "end": 22.271,
+                    "text": "preguntas:"
+                  },
+                  {
+                    "start": 22.548,
+                    "end": 23.461,
+                    "text": "si su significado"
+                  },
+                  {
+                    "start": 23.473,
+                    "end": 24.423,
+                    "text": "puede deducirse por"
+                  },
+                  {
+                    "start": 24.435,
+                    "end": 25.577,
+                    "text": "reglas gramaticales a"
+                  },
+                  {
+                    "start": 25.589,
+                    "end": 26.274,
+                    "text": "partir de sus"
+                  },
+                  {
+                    "start": 26.286,
+                    "end": 26.779,
+                    "text": "partes,"
+                  },
+                  {
+                    "start": 27.029,
+                    "end": 27.449,
+                    "text": "y si son"
+                  },
+                  {
+                    "start": 27.462,
+                    "end": 28.015,
+                    "text": "unidades de"
+                  },
+                  {
+                    "start": 28.027,
+                    "end": 28.724,
+                    "text": "vocabulario,"
+                  },
+                  {
+                    "start": 29.012,
+                    "end": 29.469,
+                    "text": "es decir,"
+                  },
+                  {
+                    "start": 29.818,
+                    "end": 30.658,
+                    "text": "lexemas que deben"
+                  },
+                  {
+                    "start": 30.671,
+                    "end": 31.32,
+                    "text": "figurar en el"
+                  },
+                  {
+                    "start": 31.332,
+                    "end": 32.029,
+                    "text": "diccionario."
+                  },
+                  {
+                    "start": 33.506,
+                    "end": 34.251,
+                    "text": "Las expresiones"
+                  },
+                  {
+                    "start": 34.263,
+                    "end": 35.405,
+                    "text": "léxicamente simples"
+                  },
+                  {
+                    "start": 35.657,
+                    "end": 36.366,
+                    "text": "que Lyons llama"
+                  },
+                  {
+                    "start": 36.379,
+                    "end": 37.64,
+                    "text": "lexemas sintagmáticos"
+                  },
+                  {
+                    "start": 37.941,
+                    "end": 38.771,
+                    "text": "forman un conjunto"
+                  },
+                  {
+                    "start": 38.783,
+                    "end": 39.551,
+                    "text": "finito y deben"
+                  },
+                  {
+                    "start": 39.564,
+                    "end": 40.634,
+                    "text": "figurar como entradas"
+                  },
+                  {
+                    "start": 40.645,
+                    "end": 41.475,
+                    "text": "en el diccionario,"
+                  },
+                  {
+                    "start": 41.727,
+                    "end": 42.521,
+                    "text": "porque su sentido"
+                  },
+                  {
+                    "start": 42.532,
+                    "end": 43.181,
+                    "text": "no surge de"
+                  },
+                  {
+                    "start": 43.194,
+                    "end": 44.324,
+                    "text": "sumar sus partes."
+                  },
+                  {
+                    "start": 45.163,
+                    "end": 46.088,
+                    "text": "Pasa en expresiones"
+                  },
+                  {
+                    "start": 46.1,
+                    "end": 47.158,
+                    "text": "sin correlato literal,"
+                  },
+                  {
+                    "start": 47.47,
+                    "end": 48.191,
+                    "text": "como pasar por"
+                  },
+                  {
+                    "start": 48.204,
+                    "end": 48.516,
+                    "text": "alto,"
+                  },
+                  {
+                    "start": 48.805,
+                    "end": 49.947,
+                    "text": "que significa omitir"
+                  },
+                  {
+                    "start": 49.958,
+                    "end": 50.44,
+                    "text": "u olvidar;"
+                  },
+                  {
+                    "start": 50.74,
+                    "end": 51.244,
+                    "text": "y también en"
+                  },
+                  {
+                    "start": 51.257,
+                    "end": 52.458,
+                    "text": "giros idiomáticos como"
+                  },
+                  {
+                    "start": 52.47,
+                    "end": 53.264,
+                    "text": "seguir la pista"
+                  },
+                  {
+                    "start": 53.276,
+                    "end": 53.601,
+                    "text": "uno,"
+                  },
+                  {
+                    "start": 53.901,
+                    "end": 54.73,
+                    "text": "espiar a alguien,"
+                  },
+                  {
+                    "start": 54.983,
+                    "end": 55.535,
+                    "text": "o pasar por"
+                  },
+                  {
+                    "start": 55.547,
+                    "end": 56.065,
+                    "text": "la izquierda,"
+                  },
+                  {
+                    "start": 56.353,
+                    "end": 57.207,
+                    "text": "actuar de modo"
+                  },
+                  {
+                    "start": 57.218,
+                    "end": 57.675,
+                    "text": "ilegal."
+                  },
+                  {
+                    "start": 59.234,
+                    "end": 60.015,
+                    "text": "Las expresiones"
+                  },
+                  {
+                    "start": 60.027,
+                    "end": 61.325,
+                    "text": "léxicamente complejas,"
+                  },
+                  {
+                    "start": 61.542,
+                    "end": 62.059,
+                    "text": "en cambio,"
+                  },
+                  {
+                    "start": 62.371,
+                    "end": 63.092,
+                    "text": "son la mayoría"
+                  },
+                  {
+                    "start": 63.104,
+                    "end": 63.946,
+                    "text": "de los sintagmas"
+                  },
+                  {
+                    "start": 63.958,
+                    "end": 64.715,
+                    "text": "de una lengua."
+                  },
+                  {
+                    "start": 65.542,
+                    "end": 66.432,
+                    "text": "Forman un conjunto"
+                  },
+                  {
+                    "start": 66.444,
+                    "end": 67.153,
+                    "text": "potencialmente"
+                  },
+                  {
+                    "start": 67.165,
+                    "end": 67.958,
+                    "text": "infinito y no"
+                  },
+                  {
+                    "start": 67.97,
+                    "end": 68.848,
+                    "text": "van al diccionario:"
+                  },
+                  {
+                    "start": 69.172,
+                    "end": 69.761,
+                    "text": "se arman por"
+                  },
+                  {
+                    "start": 69.773,
+                    "end": 70.819,
+                    "text": "reglas sintácticas y"
+                  },
+                  {
+                    "start": 70.831,
+                    "end": 71.564,
+                    "text": "morfológicas"
+                  },
+                  {
+                    "start": 71.576,
+                    "end": 72.273,
+                    "text": "productivas,"
+                  },
+                  {
+                    "start": 72.513,
+                    "end": 73.391,
+                    "text": "y su significado"
+                  },
+                  {
+                    "start": 73.403,
+                    "end": 74.052,
+                    "text": "sí surge de"
+                  },
+                  {
+                    "start": 74.064,
+                    "end": 75.013,
+                    "text": "sus componentes."
+                  },
+                  {
+                    "start": 75.855,
+                    "end": 76.432,
+                    "text": "Por ejemplo,"
+                  },
+                  {
+                    "start": 76.72,
+                    "end": 77.634,
+                    "text": "pasar el examen,"
+                  },
+                  {
+                    "start": 77.946,
+                    "end": 78.703,
+                    "text": "seguir la pista"
+                  },
+                  {
+                    "start": 78.715,
+                    "end": 79.605,
+                    "text": "dos ir por"
+                  },
+                  {
+                    "start": 79.617,
+                    "end": 80.182,
+                    "text": "un camino de"
+                  },
+                  {
+                    "start": 80.194,
+                    "end": 81.336,
+                    "text": "montaña o pasar"
+                  },
+                  {
+                    "start": 81.348,
+                    "end": 82.045,
+                    "text": "por la izquierda"
+                  },
+                  {
+                    "start": 82.057,
+                    "end": 83.055,
+                    "text": "en sentido espacial"
+                  },
+                  {
+                    "start": 83.066,
+                    "end": 83.523,
+                    "text": "literal."
+                  },
+                  {
+                    "start": 85.082,
+                    "end": 85.911,
+                    "text": "Lyons aclara que"
+                  },
+                  {
+                    "start": 85.923,
+                    "end": 86.513,
+                    "text": "en la práctica"
+                  },
+                  {
+                    "start": 86.524,
+                    "end": 87.679,
+                    "text": "existen casos límite"
+                  },
+                  {
+                    "start": 87.69,
+                    "end": 87.955,
+                    "text": "y que la"
+                  },
+                  {
+                    "start": 87.967,
+                    "end": 88.952,
+                    "text": "frontera exacta entre"
+                  },
+                  {
+                    "start": 88.964,
+                    "end": 90.046,
+                    "text": "léxico y gramática"
+                  },
+                  {
+                    "start": 90.058,
+                    "end": 90.839,
+                    "text": "varía según el"
+                  },
+                  {
+                    "start": 90.851,
+                    "end": 91.837,
+                    "text": "modelo gramatical"
+                  },
+                  {
+                    "start": 91.849,
+                    "end": 92.426,
+                    "text": "elegido."
+                  },
+                  {
+                    "start": 93.253,
+                    "end": 93.794,
+                    "text": "Aun así,"
+                  },
+                  {
+                    "start": 94.071,
+                    "end": 94.683,
+                    "text": "distinguir entre"
+                  },
+                  {
+                    "start": 94.696,
+                    "end": 95.873,
+                    "text": "sintagmas léxicamente"
+                  },
+                  {
+                    "start": 95.885,
+                    "end": 96.883,
+                    "text": "simples y complejos"
+                  },
+                  {
+                    "start": 96.895,
+                    "end": 97.989,
+                    "text": "resulta indispensable"
+                  },
+                  {
+                    "start": 98.001,
+                    "end": 99.023,
+                    "text": "para todo análisis"
+                  },
+                  {
+                    "start": 99.034,
+                    "end": 99.707,
+                    "text": "gramatical y"
+                  },
+                  {
+                    "start": 99.72,
+                    "end": 100.393,
+                    "text": "semántico."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "videos": []
     }
   ],
   "videos": []
