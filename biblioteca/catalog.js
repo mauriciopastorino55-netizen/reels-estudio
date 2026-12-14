@@ -13312,7 +13312,7 @@ window.REELS_CATALOG = {
               "id": "lyons_lexemas_sintagmaticos",
               "title": "Sintagmas simples y complejos",
               "subtitle": "Pregunta 3 · John Lyons (1997)",
-              "duration": 101.616,
+              "duration": 91.68,
               "baseUrl": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/03_lyons_lexemas_sintagmaticos/",
               "cover": "./biblioteca/Ling%C3%BC%C3%ADstica/Examen%201/03_lyons_lexemas_sintagmaticos/assets/apertura.jpg",
               "reel": {
@@ -13322,653 +13322,568 @@ window.REELS_CATALOG = {
                 "author": "Examen 1 · Lingüística",
                 "folder": "Lingüística",
                 "critics": "John Lyons (1997)",
-                "duration": 101.616,
+                "duration": 91.68,
                 "audio": "audio.mp3",
                 "cover": "assets/apertura.jpg",
                 "scenes": [
                   {
                     "type": "apertura",
                     "start": 0.0,
-                    "end": 16.344,
+                    "end": 14.16,
                     "img": "assets/apertura.jpg",
                     "badgeTitle": "Sintagmas simples y complejos",
-                    "badgeSub": "John Lyons (1997) · Léxico y gramática",
-                    "badgeAt": 1.31
+                    "badgeSub": "John Lyons (1997) · La prueba fácil",
+                    "badgeAt": 1.13
                   },
                   {
                     "type": "duelo",
-                    "start": 16.344,
-                    "end": 33.408,
-                    "title": "El <span>criterio</span> de Lyons",
+                    "start": 14.16,
+                    "end": 29.904,
+                    "title": "La <span>prueba</span> para distinguirlos",
                     "left": {
                       "img": "assets/bloque_unidad.png",
                       "aura": "gold",
-                      "title": "Léxicamente simples",
-                      "sub": "Unidad única · conjunto finito",
-                      "at": 18.53
+                      "title": "Léxicamente simple",
+                      "sub": "NO se deduce · va al diccionario",
+                      "at": 20.05
                     },
                     "right": {
                       "img": "assets/piezas_regla.png",
                       "aura": "teal",
-                      "title": "Léxicamente complejas",
-                      "sub": "Por reglas · conjunto infinito",
-                      "at": 19.71
+                      "title": "Léxicamente compleja",
+                      "sub": "SÍ se deduce · NO va al diccionario",
+                      "at": 24.72
                     },
                     "arrow": {
-                      "label": "Criterio",
-                      "at": 21.47
+                      "label": "Prueba",
+                      "at": 15.52
                     },
                     "pill": {
-                      "text": "¿Surge de sus partes? ¿Va al diccionario?",
-                      "at": 23.71
+                      "text": "¿El sentido sale de sumar sus palabras?",
+                      "at": 15.84
                     }
                   },
                   {
                     "type": "foco",
-                    "start": 33.408,
-                    "end": 59.136,
+                    "start": 29.904,
+                    "end": 55.296,
                     "title": "Léxicamente <span>simples</span>",
                     "img": "assets/diccionario.png",
                     "aura": "gold",
                     "caption": {
-                      "text": "Lexemas sintagmáticos · Conjunto finito en diccionario",
-                      "at": 36.38
+                      "text": "Lexemas sintagmáticos · Bloque cerrado en el diccionario",
+                      "at": 32.37
                     },
                     "pill": {
-                      "text": "Significado NO deducible de sus partes",
-                      "at": 42.53
+                      "text": "Grupo finito · NO sale de sumar sus partes",
+                      "at": 35.95
                     },
-                    "arrowAt": 47.47,
+                    "arrowAt": 38.89,
                     "verse": {
                       "text": "«Pasar por alto» (omitir) · «Seguir la pista₁» (espiar) · «Pasar por la izquierda» (ilegal)",
-                      "work": "Ejemplos · Lexemas sintagmáticos",
-                      "at": 47.69
+                      "work": "Ejemplos · Van al diccionario",
+                      "at": 39.78
                     }
                   },
                   {
                     "type": "contraste",
-                    "start": 59.136,
-                    "end": 84.984,
+                    "start": 55.296,
+                    "end": 77.616,
                     "title": "Léxicamente <span>complejas</span>",
                     "verse": {
                       "text": "«Pasar el examen» · «Seguir la pista₂» (camino de montaña) · «Pasar por la izquierda» (espacial)",
-                      "work": "Ejemplos · Sintagmas composicionales",
-                      "at": 76.72
+                      "work": "Ejemplos · NO van al diccionario",
+                      "at": 65.64
                     },
                     "left": {
                       "img": "assets/piezas_regla.png",
                       "aura": "teal",
-                      "title": "Reglas productivas",
-                      "sub": "Infinitos · no van al diccionario",
-                      "at": 65.96
+                      "title": "Por reglas",
+                      "sub": "SÍ sale de sumar sus palabras",
+                      "at": 60.54
                     },
                     "right": {
                       "img": "assets/sendero.png",
                       "aura": "gold",
-                      "title": "Sentido literal",
-                      "sub": "Determinable desde sus partes",
-                      "at": 72.69
+                      "title": "Infinitas frases",
+                      "sub": "Mayoría del idioma · sin diccionario",
+                      "at": 73.38
                     },
                     "arrow": {
-                      "label": "Regla",
-                      "at": 69.77
+                      "label": "Reglas",
+                      "at": 61.41
                     },
                     "pill": {
-                      "text": "Mayoría de sintagmas · Significado composicional",
-                      "at": 62.63
+                      "text": "Reglas gramaticales productivas · Conjunto infinito",
+                      "at": 58.32
                     }
                   },
                   {
                     "type": "clave",
-                    "start": 84.984,
-                    "end": 101.616,
-                    "critic": "John Lyons (1997) · Léxico vs. gramática",
+                    "start": 77.616,
+                    "end": 91.68,
+                    "critic": "John Lyons (1997) · Aclaración final",
                     "img": "assets/bloque_unidad.png",
                     "aura": "teal",
-                    "title": "Una distinción <span>indispensable</span>",
+                    "title": "Lo que <span>aclara</span> Lyons",
                     "points": [
                       {
                         "label": "Casos límite",
-                        "text": "En la práctica hay zonas grises entre léxico y gramática.",
-                        "at": 86.97
+                        "text": "En la práctica existen zonas grises.",
+                        "at": 80.66
                       },
                       {
-                        "label": "Modelo gramatical",
-                        "text": "La frontera exacta depende del enfoque adoptado.",
-                        "at": 90.85
+                        "label": "Según el modelo",
+                        "text": "El borde entre léxico y gramática cambia según la teoría.",
+                        "at": 83.34
                       },
                       {
-                        "label": "Valor analítico",
-                        "text": "Distinguir simples y complejos es clave en semántica.",
-                        "at": 94.07
+                        "label": "Por qué sirve",
+                        "text": "Es clave para analizar cómo significan las frases.",
+                        "at": 86.91
                       }
                     ],
                     "pill": {
-                      "text": "Indispensable para el análisis gramatical y semántico",
-                      "at": 97.28
+                      "text": "Simple = diccionario · Compleja = reglas",
+                      "at": 87.62
                     }
                   }
                 ],
                 "subtitles": [
                   {
-                    "start": 0.098,
-                    "end": 0.904,
-                    "text": "Para John Lyons,"
+                    "start": 0.1,
+                    "end": 0.97,
+                    "text": "John Lyons divide"
                   },
                   {
-                    "start": 1.204,
-                    "end": 1.757,
-                    "text": "una expresión"
+                    "start": 0.982,
+                    "end": 2.061,
+                    "text": "los sintagmas es"
                   },
                   {
-                    "start": 1.769,
-                    "end": 2.766,
-                    "text": "sintagmática es una"
+                    "start": 2.073,
+                    "end": 2.367,
+                    "text": "decir,"
                   },
                   {
-                    "start": 2.778,
-                    "end": 3.403,
-                    "text": "combinación de"
+                    "start": 2.698,
+                    "end": 3.249,
+                    "text": "los grupos de"
                   },
                   {
-                    "start": 3.415,
-                    "end": 4.341,
-                    "text": "palabras con forma"
+                    "start": 3.261,
+                    "end": 4.401,
+                    "text": "palabras en dos"
                   },
                   {
-                    "start": 4.353,
-                    "end": 5.338,
-                    "text": "y significado que,"
+                    "start": 4.413,
+                    "end": 4.83,
+                    "text": "tipos:"
                   },
                   {
-                    "start": 5.519,
-                    "end": 6.3,
-                    "text": "como las palabras"
+                    "start": 5.149,
+                    "end": 5.994,
+                    "text": "los léxicamente"
                   },
                   {
-                    "start": 6.312,
-                    "end": 6.781,
-                    "text": "simples,"
+                    "start": 6.006,
+                    "end": 6.742,
+                    "text": "simples y los"
                   },
                   {
-                    "start": 7.021,
-                    "end": 7.791,
-                    "text": "admite formas"
+                    "start": 6.754,
+                    "end": 8.2,
+                    "text": "léxicamente complejos."
                   },
                   {
-                    "start": 7.802,
-                    "end": 8.475,
-                    "text": "flexivas:"
+                    "start": 9.056,
+                    "end": 10.245,
+                    "text": "¿Cómo los distinguís?"
                   },
                   {
-                    "start": 8.752,
-                    "end": 9.497,
-                    "text": "paso por alto,"
+                    "start": 11.103,
+                    "end": 11.801,
+                    "text": "Con una prueba"
                   },
                   {
-                    "start": 9.749,
-                    "end": 10.531,
-                    "text": "pasa por alto,"
+                    "start": 11.814,
+                    "end": 12.573,
+                    "text": "muy fácil."
                   },
                   {
-                    "start": 10.771,
-                    "end": 11.684,
-                    "text": "pasaba por alto."
+                    "start": 14.259,
+                    "end": 15.227,
+                    "text": "Preguntate esto:"
                   },
                   {
-                    "start": 12.524,
-                    "end": 13.222,
-                    "text": "Pero no todos"
+                    "start": 15.521,
+                    "end": 16.379,
+                    "text": "¿podés deducir qué"
                   },
                   {
-                    "start": 13.233,
-                    "end": 13.882,
-                    "text": "los sintagmas"
+                    "start": 16.391,
+                    "end": 17.42,
+                    "text": "significa la frase"
                   },
                   {
-                    "start": 13.894,
-                    "end": 14.784,
-                    "text": "funcionan igual."
+                    "start": 17.433,
+                    "end": 18.561,
+                    "text": "sumando sus palabras"
                   },
                   {
-                    "start": 16.442,
-                    "end": 17.211,
-                    "text": "La distinción entre"
+                    "start": 18.573,
+                    "end": 19.21,
+                    "text": "una por una?"
                   },
                   {
-                    "start": 17.223,
-                    "end": 17.764,
-                    "text": "expresiones"
+                    "start": 20.055,
+                    "end": 20.79,
+                    "text": "Si no podés,"
                   },
                   {
-                    "start": 17.776,
-                    "end": 18.521,
-                    "text": "sintagmáticas"
+                    "start": 21.121,
+                    "end": 22.383,
+                    "text": "es léxicamente simple"
                   },
                   {
-                    "start": 18.533,
-                    "end": 19.699,
-                    "text": "léxicamente simples y"
+                    "start": 22.395,
+                    "end": 22.935,
+                    "text": "y tiene que"
                   },
                   {
-                    "start": 19.711,
-                    "end": 20.925,
-                    "text": "léxicamente complejas"
+                    "start": 22.947,
+                    "end": 23.878,
+                    "text": "ir al diccionario."
                   },
                   {
-                    "start": 20.937,
-                    "end": 21.694,
-                    "text": "depende de dos"
+                    "start": 24.724,
+                    "end": 25.435,
+                    "text": "Si sí podés,"
                   },
                   {
-                    "start": 21.706,
-                    "end": 22.271,
-                    "text": "preguntas:"
+                    "start": 25.753,
+                    "end": 26.599,
+                    "text": "es léxicamente"
                   },
                   {
-                    "start": 22.548,
-                    "end": 23.461,
-                    "text": "si su significado"
+                    "start": 26.611,
+                    "end": 27.469,
+                    "text": "compleja y no"
                   },
                   {
-                    "start": 23.473,
-                    "end": 24.423,
-                    "text": "puede deducirse por"
+                    "start": 27.481,
+                    "end": 28.461,
+                    "text": "va al diccionario."
                   },
                   {
-                    "start": 24.435,
-                    "end": 25.577,
-                    "text": "reglas gramaticales a"
+                    "start": 30.003,
+                    "end": 30.848,
+                    "text": "Las léxicamente"
                   },
                   {
-                    "start": 25.589,
-                    "end": 26.274,
-                    "text": "partir de sus"
+                    "start": 30.861,
+                    "end": 32.086,
+                    "text": "simples que Lyons"
                   },
                   {
-                    "start": 26.286,
-                    "end": 26.779,
-                    "text": "partes,"
+                    "start": 32.099,
+                    "end": 32.834,
+                    "text": "llama lexemas"
                   },
                   {
-                    "start": 27.029,
-                    "end": 27.449,
-                    "text": "y si son"
+                    "start": 32.846,
+                    "end": 33.655,
+                    "text": "sintagmáticos"
                   },
                   {
-                    "start": 27.462,
-                    "end": 28.015,
-                    "text": "unidades de"
+                    "start": 33.937,
+                    "end": 34.881,
+                    "text": "funcionan como un"
                   },
                   {
-                    "start": 28.027,
-                    "end": 28.724,
-                    "text": "vocabulario,"
+                    "start": 34.893,
+                    "end": 35.628,
+                    "text": "bloque cerrado:"
                   },
                   {
-                    "start": 29.012,
-                    "end": 29.469,
-                    "text": "es decir,"
+                    "start": 35.947,
+                    "end": 36.78,
+                    "text": "su sentido no"
                   },
                   {
-                    "start": 29.818,
-                    "end": 30.658,
-                    "text": "lexemas que deben"
+                    "start": 36.792,
+                    "end": 37.467,
+                    "text": "sale de sus"
                   },
                   {
-                    "start": 30.671,
-                    "end": 31.32,
-                    "text": "figurar en el"
+                    "start": 37.478,
+                    "end": 38.029,
+                    "text": "partes."
                   },
                   {
-                    "start": 31.332,
-                    "end": 32.029,
-                    "text": "diccionario."
-                  },
-                  {
-                    "start": 33.506,
-                    "end": 34.251,
-                    "text": "Las expresiones"
-                  },
-                  {
-                    "start": 34.263,
-                    "end": 35.405,
-                    "text": "léxicamente simples"
-                  },
-                  {
-                    "start": 35.657,
-                    "end": 36.366,
-                    "text": "que Lyons llama"
-                  },
-                  {
-                    "start": 36.379,
-                    "end": 37.64,
-                    "text": "lexemas sintagmáticos"
-                  },
-                  {
-                    "start": 37.941,
-                    "end": 38.771,
-                    "text": "forman un conjunto"
-                  },
-                  {
-                    "start": 38.783,
-                    "end": 39.551,
-                    "text": "finito y deben"
-                  },
-                  {
-                    "start": 39.564,
-                    "end": 40.634,
-                    "text": "figurar como entradas"
-                  },
-                  {
-                    "start": 40.645,
-                    "end": 41.475,
-                    "text": "en el diccionario,"
-                  },
-                  {
-                    "start": 41.727,
-                    "end": 42.521,
-                    "text": "porque su sentido"
-                  },
-                  {
-                    "start": 42.532,
-                    "end": 43.181,
-                    "text": "no surge de"
-                  },
-                  {
-                    "start": 43.194,
-                    "end": 44.324,
-                    "text": "sumar sus partes."
-                  },
-                  {
-                    "start": 45.163,
-                    "end": 46.088,
-                    "text": "Pasa en expresiones"
-                  },
-                  {
-                    "start": 46.1,
-                    "end": 47.158,
-                    "text": "sin correlato literal,"
-                  },
-                  {
-                    "start": 47.47,
-                    "end": 48.191,
-                    "text": "como pasar por"
-                  },
-                  {
-                    "start": 48.204,
-                    "end": 48.516,
-                    "text": "alto,"
-                  },
-                  {
-                    "start": 48.805,
-                    "end": 49.947,
-                    "text": "que significa omitir"
-                  },
-                  {
-                    "start": 49.958,
-                    "end": 50.44,
-                    "text": "u olvidar;"
-                  },
-                  {
-                    "start": 50.74,
-                    "end": 51.244,
-                    "text": "y también en"
-                  },
-                  {
-                    "start": 51.257,
-                    "end": 52.458,
-                    "text": "giros idiomáticos como"
-                  },
-                  {
-                    "start": 52.47,
-                    "end": 53.264,
-                    "text": "seguir la pista"
-                  },
-                  {
-                    "start": 53.276,
-                    "end": 53.601,
-                    "text": "uno,"
-                  },
-                  {
-                    "start": 53.901,
-                    "end": 54.73,
-                    "text": "espiar a alguien,"
-                  },
-                  {
-                    "start": 54.983,
-                    "end": 55.535,
-                    "text": "o pasar por"
-                  },
-                  {
-                    "start": 55.547,
-                    "end": 56.065,
-                    "text": "la izquierda,"
-                  },
-                  {
-                    "start": 56.353,
-                    "end": 57.207,
-                    "text": "actuar de modo"
-                  },
-                  {
-                    "start": 57.218,
-                    "end": 57.675,
-                    "text": "ilegal."
-                  },
-                  {
-                    "start": 59.234,
-                    "end": 60.015,
-                    "text": "Las expresiones"
-                  },
-                  {
-                    "start": 60.027,
-                    "end": 61.325,
-                    "text": "léxicamente complejas,"
-                  },
-                  {
-                    "start": 61.542,
-                    "end": 62.059,
-                    "text": "en cambio,"
-                  },
-                  {
-                    "start": 62.371,
-                    "end": 63.092,
-                    "text": "son la mayoría"
-                  },
-                  {
-                    "start": 63.104,
-                    "end": 63.946,
-                    "text": "de los sintagmas"
-                  },
-                  {
-                    "start": 63.958,
-                    "end": 64.715,
-                    "text": "de una lengua."
-                  },
-                  {
-                    "start": 65.542,
-                    "end": 66.432,
-                    "text": "Forman un conjunto"
-                  },
-                  {
-                    "start": 66.444,
-                    "end": 67.153,
-                    "text": "potencialmente"
-                  },
-                  {
-                    "start": 67.165,
-                    "end": 67.958,
-                    "text": "infinito y no"
-                  },
-                  {
-                    "start": 67.97,
-                    "end": 68.848,
-                    "text": "van al diccionario:"
-                  },
-                  {
-                    "start": 69.172,
-                    "end": 69.761,
-                    "text": "se arman por"
-                  },
-                  {
-                    "start": 69.773,
-                    "end": 70.819,
-                    "text": "reglas sintácticas y"
-                  },
-                  {
-                    "start": 70.831,
-                    "end": 71.564,
-                    "text": "morfológicas"
-                  },
-                  {
-                    "start": 71.576,
-                    "end": 72.273,
-                    "text": "productivas,"
-                  },
-                  {
-                    "start": 72.513,
-                    "end": 73.391,
-                    "text": "y su significado"
-                  },
-                  {
-                    "start": 73.403,
-                    "end": 74.052,
-                    "text": "sí surge de"
-                  },
-                  {
-                    "start": 74.064,
-                    "end": 75.013,
-                    "text": "sus componentes."
-                  },
-                  {
-                    "start": 75.855,
-                    "end": 76.432,
+                    "start": 38.887,
+                    "end": 39.463,
                     "text": "Por ejemplo,"
                   },
                   {
-                    "start": 76.72,
-                    "end": 77.634,
+                    "start": 39.781,
+                    "end": 40.529,
+                    "text": "pasar por alto"
+                  },
+                  {
+                    "start": 40.541,
+                    "end": 41.62,
+                    "text": "significa omitir u"
+                  },
+                  {
+                    "start": 41.632,
+                    "end": 42.012,
+                    "text": "olvidar,"
+                  },
+                  {
+                    "start": 42.367,
+                    "end": 42.944,
+                    "text": "nada que ver"
+                  },
+                  {
+                    "start": 42.955,
+                    "end": 43.63,
+                    "text": "con pasar ni"
+                  },
+                  {
+                    "start": 43.642,
+                    "end": 44.12,
+                    "text": "con alto."
+                  },
+                  {
+                    "start": 44.978,
+                    "end": 45.725,
+                    "text": "Igual seguir la"
+                  },
+                  {
+                    "start": 45.737,
+                    "end": 46.399,
+                    "text": "pista uno,"
+                  },
+                  {
+                    "start": 46.693,
+                    "end": 47.368,
+                    "text": "que es espiar,"
+                  },
+                  {
+                    "start": 47.674,
+                    "end": 48.213,
+                    "text": "o pasar por"
+                  },
+                  {
+                    "start": 48.225,
+                    "end": 48.789,
+                    "text": "la izquierda,"
+                  },
+                  {
+                    "start": 49.083,
+                    "end": 49.782,
+                    "text": "que es actuar"
+                  },
+                  {
+                    "start": 49.794,
+                    "end": 50.688,
+                    "text": "de modo ilegal."
+                  },
+                  {
+                    "start": 51.546,
+                    "end": 52.146,
+                    "text": "Son un grupo"
+                  },
+                  {
+                    "start": 52.159,
+                    "end": 53.004,
+                    "text": "finito y van"
+                  },
+                  {
+                    "start": 53.017,
+                    "end": 53.85,
+                    "text": "al diccionario."
+                  },
+                  {
+                    "start": 55.395,
+                    "end": 56.314,
+                    "text": "En las léxicamente"
+                  },
+                  {
+                    "start": 56.326,
+                    "end": 57.27,
+                    "text": "complejas pasa lo"
+                  },
+                  {
+                    "start": 57.282,
+                    "end": 57.772,
+                    "text": "contrario:"
+                  },
+                  {
+                    "start": 58.054,
+                    "end": 58.765,
+                    "text": "son la mayoría"
+                  },
+                  {
+                    "start": 58.777,
+                    "end": 59.354,
+                    "text": "de las frases"
+                  },
+                  {
+                    "start": 59.366,
+                    "end": 59.942,
+                    "text": "del idioma y"
+                  },
+                  {
+                    "start": 59.954,
+                    "end": 60.665,
+                    "text": "su sentido sí"
+                  },
+                  {
+                    "start": 60.677,
+                    "end": 61.4,
+                    "text": "se deduce por"
+                  },
+                  {
+                    "start": 61.412,
+                    "end": 62.576,
+                    "text": "reglas gramaticales a"
+                  },
+                  {
+                    "start": 62.589,
+                    "end": 63.275,
+                    "text": "partir de sus"
+                  },
+                  {
+                    "start": 63.287,
+                    "end": 63.9,
+                    "text": "palabras."
+                  },
+                  {
+                    "start": 64.757,
+                    "end": 65.345,
+                    "text": "Por ejemplo,"
+                  },
+                  {
+                    "start": 65.639,
+                    "end": 66.57,
                     "text": "pasar el examen,"
                   },
                   {
-                    "start": 77.946,
-                    "end": 78.703,
+                    "start": 66.889,
+                    "end": 67.661,
                     "text": "seguir la pista"
                   },
                   {
-                    "start": 78.715,
-                    "end": 79.605,
-                    "text": "dos ir por"
+                    "start": 67.673,
+                    "end": 68.163,
+                    "text": "dos por un"
                   },
                   {
-                    "start": 79.617,
-                    "end": 80.182,
-                    "text": "un camino de"
+                    "start": 68.176,
+                    "end": 69.07,
+                    "text": "camino de montaña,"
                   },
                   {
-                    "start": 80.194,
-                    "end": 81.336,
-                    "text": "montaña o pasar"
+                    "start": 69.352,
+                    "end": 69.904,
+                    "text": "o pasar por"
                   },
                   {
-                    "start": 81.348,
-                    "end": 82.045,
-                    "text": "por la izquierda"
+                    "start": 69.916,
+                    "end": 70.627,
+                    "text": "la izquierda en"
                   },
                   {
-                    "start": 82.057,
-                    "end": 83.055,
-                    "text": "en sentido espacial"
+                    "start": 70.639,
+                    "end": 71.607,
+                    "text": "sentido espacial."
                   },
                   {
-                    "start": 83.066,
-                    "end": 83.523,
-                    "text": "literal."
+                    "start": 72.465,
+                    "end": 73.372,
+                    "text": "Como podés crear"
                   },
                   {
-                    "start": 85.082,
-                    "end": 85.911,
-                    "text": "Lyons aclara que"
+                    "start": 73.384,
+                    "end": 74.635,
+                    "text": "infinitas frases así,"
                   },
                   {
-                    "start": 85.923,
-                    "end": 86.513,
+                    "start": 74.965,
+                    "end": 75.455,
+                    "text": "no van al"
+                  },
+                  {
+                    "start": 75.468,
+                    "end": 76.154,
+                    "text": "diccionario."
+                  },
+                  {
+                    "start": 77.715,
+                    "end": 78.659,
+                    "text": "Un último detalle"
+                  },
+                  {
+                    "start": 78.671,
+                    "end": 79.553,
+                    "text": "que aclara Lyons:"
+                  },
+                  {
+                    "start": 79.786,
+                    "end": 80.521,
                     "text": "en la práctica"
                   },
                   {
-                    "start": 86.524,
-                    "end": 87.679,
-                    "text": "existen casos límite"
+                    "start": 80.534,
+                    "end": 81.404,
+                    "text": "hay casos límite"
                   },
                   {
-                    "start": 87.69,
-                    "end": 87.955,
-                    "text": "y que la"
+                    "start": 81.416,
+                    "end": 81.955,
+                    "text": "y el borde"
                   },
                   {
-                    "start": 87.967,
-                    "end": 88.952,
-                    "text": "frontera exacta entre"
+                    "start": 81.967,
+                    "end": 82.727,
+                    "text": "entre léxico y"
                   },
                   {
-                    "start": 88.964,
-                    "end": 90.046,
-                    "text": "léxico y gramática"
+                    "start": 82.74,
+                    "end": 83.953,
+                    "text": "gramática depende del"
                   },
                   {
-                    "start": 90.058,
-                    "end": 90.839,
-                    "text": "varía según el"
+                    "start": 83.965,
+                    "end": 85.019,
+                    "text": "modelo gramatical."
                   },
                   {
-                    "start": 90.851,
-                    "end": 91.837,
-                    "text": "modelo gramatical"
-                  },
-                  {
-                    "start": 91.849,
-                    "end": 92.426,
-                    "text": "elegido."
-                  },
-                  {
-                    "start": 93.253,
-                    "end": 93.794,
+                    "start": 85.876,
+                    "end": 86.415,
                     "text": "Aun así,"
                   },
                   {
-                    "start": 94.071,
-                    "end": 94.683,
-                    "text": "distinguir entre"
+                    "start": 86.734,
+                    "end": 87.604,
+                    "text": "esta distinción es"
                   },
                   {
-                    "start": 94.696,
-                    "end": 95.873,
-                    "text": "sintagmas léxicamente"
+                    "start": 87.616,
+                    "end": 88.768,
+                    "text": "clave para analizar"
                   },
                   {
-                    "start": 95.885,
-                    "end": 96.883,
-                    "text": "simples y complejos"
+                    "start": 88.78,
+                    "end": 89.846,
+                    "text": "cómo significan las"
                   },
                   {
-                    "start": 96.895,
-                    "end": 97.989,
-                    "text": "resulta indispensable"
-                  },
-                  {
-                    "start": 98.001,
-                    "end": 99.023,
-                    "text": "para todo análisis"
-                  },
-                  {
-                    "start": 99.034,
-                    "end": 99.707,
-                    "text": "gramatical y"
-                  },
-                  {
-                    "start": 99.72,
-                    "end": 100.393,
-                    "text": "semántico."
+                    "start": 89.859,
+                    "end": 90.435,
+                    "text": "frases."
                   }
                 ]
               }
