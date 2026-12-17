@@ -1,0 +1,529 @@
+{
+  "id": "prologo_los_lanzallamas",
+  "title": "Prólogo a Los lanzallamas",
+  "work": "Palabras del autor (1931)",
+  "author": "Roberto Arlt",
+  "folder": "Literatura Argentina II",
+  "critics": "Laura Juárez · Sylvia Saítta",
+  "duration": 70.78,
+  "audio": "audio.mp3",
+  "cover": "assets/apertura.jpg",
+  "scenes": [
+    {
+      "type": "apertura",
+      "start": 0.0,
+      "end": 5.712,
+      "img": "assets/apertura.jpg",
+      "badgeTitle": "Prólogo a Los lanzallamas",
+      "badgeSub": "Palabras del autor (1931) · Roberto Arlt",
+      "badgeAt": 0.5
+    },
+    {
+      "type": "duelo",
+      "start": 5.712,
+      "end": 23.52,
+      "title": "Un <span>cross</span> a la mandíbula",
+      "left": {
+        "img": "assets/guante_boxeo.png",
+        "aura": "crimson",
+        "title": "Escritura violenta",
+        "sub": "Un libro tras otro, sin tertulias",
+        "at": 6.1,
+        "dimAt": 14.7
+      },
+      "right": {
+        "img": "assets/monoculo_roto.png",
+        "aura": "night",
+        "title": "«Que los eunucos bufen»",
+        "sub": "Desafío a detractores (eco de Darío)",
+        "at": 18.2
+      },
+      "arrow": {
+        "label": "Impacto",
+        "at": 12.6
+      },
+      "pill": {
+        "text": "Laura Juárez · Eco de Rubén Darío",
+        "at": 19.5
+      }
+    },
+    {
+      "type": "foco",
+      "start": 23.52,
+      "end": 39.552,
+      "title": "La <span>prepotencia</span> de trabajo",
+      "img": "assets/underwood.png",
+      "aura": "gold",
+      "caption": {
+        "text": "«Sudor de tinta y rechinar de dientes»",
+        "at": 32.7
+      },
+      "pill": {
+        "text": "Sin rentas ni tiempo · Redacciones",
+        "at": 27.0
+      },
+      "arrowAt": 34.9,
+      "verse": {
+        "text": "«Frente a la “Underwood”, que golpeamos con manos fatigadas, hora tras hora»",
+        "work": "Palabras del autor (1931)",
+        "at": 35.0
+      }
+    },
+    {
+      "type": "contraste",
+      "start": 39.552,
+      "end": 56.184,
+      "title": "Urgencia vs. <span>estilo</span>",
+      "verse": {
+        "text": "«Entre los ruidos de un edificio social que se desmorona, no es posible pensar en bordados»",
+        "work": "Rechazo al estilo tipo Flaubert",
+        "at": 44.5
+      },
+      "left": {
+        "img": "assets/edificio_grietas.png",
+        "aura": "crimson",
+        "title": "Edificio que se desmorona",
+        "sub": "Urgencia histórica sin tiempo",
+        "at": 40.8,
+        "dimAt": 50.1
+      },
+      "right": {
+        "img": "assets/monoculo_roto.png",
+        "aura": "teal",
+        "title": "«Se dice que escribo mal»",
+        "sub": "Correctos que solo lee su familia",
+        "at": 50.5
+      },
+      "arrow": {
+        "label": "Opone",
+        "at": 51.8
+      },
+      "pill": {
+        "text": "Flaubert vs. escritura de impacto",
+        "at": 42.2
+      }
+    },
+    {
+      "type": "clave",
+      "start": 56.184,
+      "end": 70.776,
+      "critic": "Palabras del autor (1931)",
+      "img": "assets/monoculo_roto.png",
+      "aura": "crimson",
+      "title": "Ruptura con la <span>crítica</span>",
+      "points": [
+        {
+          "label": "Hipocresía",
+          "text": "Escándalo ante Arlt y esnobismo con Joyce",
+          "at": 57.1
+        },
+        {
+          "label": "Ruptura",
+          "text": "No envía libros a reseñas periodísticas",
+          "at": 64.0
+        },
+        {
+          "label": "Rechazo",
+          "text": "Niega ser «un realismo de pésimo gusto»",
+          "at": 67.5
+        }
+      ],
+      "pill": {
+        "text": "Autodefinición antiacadémica",
+        "at": 61.5
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.868,
+      "text": "¿Cómo se define"
+    },
+    {
+      "start": 0.879,
+      "end": 1.684,
+      "text": "la literatura de"
+    },
+    {
+      "start": 1.697,
+      "end": 2.586,
+      "text": "Roberto Arlt en"
+    },
+    {
+      "start": 2.598,
+      "end": 3.175,
+      "text": "el prólogo a"
+    },
+    {
+      "start": 3.187,
+      "end": 4.136,
+      "text": "Los lanzallamas?"
+    },
+    {
+      "start": 5.81,
+      "end": 6.411,
+      "text": "En las Palabras"
+    },
+    {
+      "start": 6.423,
+      "end": 6.988,
+      "text": "del autor de"
+    },
+    {
+      "start": 7.0,
+      "end": 7.853,
+      "text": "mil novecientos"
+    },
+    {
+      "start": 7.865,
+      "end": 8.454,
+      "text": "treinta y uno,"
+    },
+    {
+      "start": 8.671,
+      "end": 9.44,
+      "text": "Arlt define su"
+    },
+    {
+      "start": 9.452,
+      "end": 10.365,
+      "text": "escritura como una"
+    },
+    {
+      "start": 10.377,
+      "end": 11.483,
+      "text": "violencia que golpea"
+    },
+    {
+      "start": 11.495,
+      "end": 12.012,
+      "text": "al lector con"
+    },
+    {
+      "start": 12.024,
+      "end": 12.625,
+      "text": "la fuerza de"
+    },
+    {
+      "start": 12.637,
+      "end": 13.142,
+      "text": "un cross a"
+    },
+    {
+      "start": 13.154,
+      "end": 13.851,
+      "text": "la mandíbula."
+    },
+    {
+      "start": 14.678,
+      "end": 15.111,
+      "text": "Frente a las"
+    },
+    {
+      "start": 15.123,
+      "end": 16.217,
+      "text": "tertulias literarias,"
+    },
+    {
+      "start": 16.505,
+      "end": 17.359,
+      "text": "promete producir un"
+    },
+    {
+      "start": 17.371,
+      "end": 18.14,
+      "text": "libro tras otro"
+    },
+    {
+      "start": 18.152,
+      "end": 18.777,
+      "text": "y desafía a"
+    },
+    {
+      "start": 18.789,
+      "end": 19.51,
+      "text": "los detractores"
+    },
+    {
+      "start": 19.522,
+      "end": 20.4,
+      "text": "retomando a Rubén"
+    },
+    {
+      "start": 20.412,
+      "end": 20.749,
+      "text": "Darío:"
+    },
+    {
+      "start": 21.024,
+      "end": 21.806,
+      "text": "que los eunucos"
+    },
+    {
+      "start": 21.818,
+      "end": 22.227,
+      "text": "bufen."
+    },
+    {
+      "start": 23.618,
+      "end": 24.712,
+      "text": "Esta poética nace"
+    },
+    {
+      "start": 24.724,
+      "end": 25.565,
+      "text": "de la prepotencia"
+    },
+    {
+      "start": 25.577,
+      "end": 26.202,
+      "text": "de trabajo."
+    },
+    {
+      "start": 27.042,
+      "end": 27.727,
+      "text": "Sin rentas ni"
+    },
+    {
+      "start": 27.739,
+      "end": 28.604,
+      "text": "empleos sedantes,"
+    },
+    {
+      "start": 28.917,
+      "end": 29.866,
+      "text": "escribir ficción es"
+    },
+    {
+      "start": 29.878,
+      "end": 30.864,
+      "text": "un lujo conquistado"
+    },
+    {
+      "start": 30.876,
+      "end": 31.681,
+      "text": "entre redacciones"
+    },
+    {
+      "start": 31.693,
+      "end": 32.498,
+      "text": "estrepitosas,"
+    },
+    {
+      "start": 32.739,
+      "end": 33.34,
+      "text": "con sudor de"
+    },
+    {
+      "start": 33.352,
+      "end": 34.193,
+      "text": "tinta y rechinar"
+    },
+    {
+      "start": 34.205,
+      "end": 34.77,
+      "text": "de dientes,"
+    },
+    {
+      "start": 34.986,
+      "end": 35.864,
+      "text": "golpeando la máquina"
+    },
+    {
+      "start": 35.876,
+      "end": 36.861,
+      "text": "Underwood con manos"
+    },
+    {
+      "start": 36.873,
+      "end": 37.967,
+      "text": "fatigadas hora tras"
+    },
+    {
+      "start": 37.979,
+      "end": 38.255,
+      "text": "hora."
+    },
+    {
+      "start": 39.65,
+      "end": 40.263,
+      "text": "Por esa falta"
+    },
+    {
+      "start": 40.275,
+      "end": 40.816,
+      "text": "de tiempo y"
+    },
+    {
+      "start": 40.828,
+      "end": 41.513,
+      "text": "por la urgencia"
+    },
+    {
+      "start": 41.525,
+      "end": 41.97,
+      "text": "histórica,"
+    },
+    {
+      "start": 42.234,
+      "end": 43.1,
+      "text": "rechaza el estilo"
+    },
+    {
+      "start": 43.112,
+      "end": 44.278,
+      "text": "pulido tipo Flaubert:"
+    },
+    {
+      "start": 44.542,
+      "end": 45.264,
+      "text": "entre los ruidos"
+    },
+    {
+      "start": 45.275,
+      "end": 46.009,
+      "text": "de un edificio"
+    },
+    {
+      "start": 46.02,
+      "end": 46.621,
+      "text": "social que se"
+    },
+    {
+      "start": 46.633,
+      "end": 47.126,
+      "text": "desmorona,"
+    },
+    {
+      "start": 47.403,
+      "end": 48.1,
+      "text": "no es posible"
+    },
+    {
+      "start": 48.112,
+      "end": 49.241,
+      "text": "pensar en bordados."
+    },
+    {
+      "start": 50.081,
+      "end": 50.513,
+      "text": "A quienes lo"
+    },
+    {
+      "start": 50.526,
+      "end": 51.319,
+      "text": "acusan de escribir"
+    },
+    {
+      "start": 51.331,
+      "end": 51.535,
+      "text": "mal,"
+    },
+    {
+      "start": 51.86,
+      "end": 52.785,
+      "text": "les opone escritores"
+    },
+    {
+      "start": 52.797,
+      "end": 53.566,
+      "text": "correctos a los"
+    },
+    {
+      "start": 53.578,
+      "end": 54.227,
+      "text": "que solo lee"
+    },
+    {
+      "start": 54.24,
+      "end": 54.889,
+      "text": "su familia."
+    },
+    {
+      "start": 56.282,
+      "end": 56.883,
+      "text": "Finalmente,"
+    },
+    {
+      "start": 57.147,
+      "end": 57.616,
+      "text": "rompe con las"
+    },
+    {
+      "start": 57.628,
+      "end": 58.205,
+      "text": "columnas de la"
+    },
+    {
+      "start": 58.217,
+      "end": 58.866,
+      "text": "sociedad que se"
+    },
+    {
+      "start": 58.878,
+      "end": 59.804,
+      "text": "escandalizan con su"
+    },
+    {
+      "start": 59.816,
+      "end": 60.729,
+      "text": "brutalidad mientras"
+    },
+    {
+      "start": 60.741,
+      "end": 61.558,
+      "text": "celebran por puro"
+    },
+    {
+      "start": 61.571,
+      "end": 62.689,
+      "text": "esnobismo el Ulises"
+    },
+    {
+      "start": 62.7,
+      "end": 63.218,
+      "text": "de Joyce."
+    },
+    {
+      "start": 64.057,
+      "end": 64.681,
+      "text": "Y decide no"
+    },
+    {
+      "start": 64.694,
+      "end": 65.306,
+      "text": "enviar más sus"
+    },
+    {
+      "start": 65.319,
+      "end": 65.787,
+      "text": "libros a la"
+    },
+    {
+      "start": 65.799,
+      "end": 66.881,
+      "text": "crítica periodística"
+    },
+    {
+      "start": 66.893,
+      "end": 67.494,
+      "text": "para no quedar"
+    },
+    {
+      "start": 67.506,
+      "end": 68.299,
+      "text": "reducido a un"
+    },
+    {
+      "start": 68.311,
+      "end": 69.381,
+      "text": "realismo de pésimo"
+    },
+    {
+      "start": 69.393,
+      "end": 69.766,
+      "text": "gusto."
+    }
+  ]
+}

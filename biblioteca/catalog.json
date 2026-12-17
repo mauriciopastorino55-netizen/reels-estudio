@@ -15332,6 +15332,1787 @@
         }
       ],
       "videos": []
+    },
+    {
+      "name": "Literatura Argentina II",
+      "path": "Literatura Argentina II",
+      "folders": [
+        {
+          "name": "Roberto Arlt",
+          "path": "Literatura Argentina II/Roberto Arlt",
+          "folders": [],
+          "videos": [
+            {
+              "kind": "reel",
+              "id": "prologo_los_lanzallamas",
+              "title": "Prólogo a Los lanzallamas",
+              "subtitle": "Palabras del autor (1931)",
+              "duration": 70.78,
+              "baseUrl": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/01_prologo_los_lanzallamas/",
+              "cover": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/01_prologo_los_lanzallamas/assets/apertura.jpg",
+              "reel": {
+                "id": "prologo_los_lanzallamas",
+                "title": "Prólogo a Los lanzallamas",
+                "work": "Palabras del autor (1931)",
+                "author": "Roberto Arlt",
+                "folder": "Literatura Argentina II",
+                "critics": "Laura Juárez · Sylvia Saítta",
+                "duration": 70.78,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 5.712,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "Prólogo a Los lanzallamas",
+                    "badgeSub": "Palabras del autor (1931) · Roberto Arlt",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 5.712,
+                    "end": 23.52,
+                    "title": "Un <span>cross</span> a la mandíbula",
+                    "left": {
+                      "img": "assets/guante_boxeo.png",
+                      "aura": "crimson",
+                      "title": "Escritura violenta",
+                      "sub": "Un libro tras otro, sin tertulias",
+                      "at": 6.1,
+                      "dimAt": 14.7
+                    },
+                    "right": {
+                      "img": "assets/monoculo_roto.png",
+                      "aura": "night",
+                      "title": "«Que los eunucos bufen»",
+                      "sub": "Desafío a detractores (eco de Darío)",
+                      "at": 18.2
+                    },
+                    "arrow": {
+                      "label": "Impacto",
+                      "at": 12.6
+                    },
+                    "pill": {
+                      "text": "Laura Juárez · Eco de Rubén Darío",
+                      "at": 19.5
+                    }
+                  },
+                  {
+                    "type": "foco",
+                    "start": 23.52,
+                    "end": 39.552,
+                    "title": "La <span>prepotencia</span> de trabajo",
+                    "img": "assets/underwood.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "«Sudor de tinta y rechinar de dientes»",
+                      "at": 32.7
+                    },
+                    "pill": {
+                      "text": "Sin rentas ni tiempo · Redacciones",
+                      "at": 27.0
+                    },
+                    "arrowAt": 34.9,
+                    "verse": {
+                      "text": "«Frente a la “Underwood”, que golpeamos con manos fatigadas, hora tras hora»",
+                      "work": "Palabras del autor (1931)",
+                      "at": 35.0
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "start": 39.552,
+                    "end": 56.184,
+                    "title": "Urgencia vs. <span>estilo</span>",
+                    "verse": {
+                      "text": "«Entre los ruidos de un edificio social que se desmorona, no es posible pensar en bordados»",
+                      "work": "Rechazo al estilo tipo Flaubert",
+                      "at": 44.5
+                    },
+                    "left": {
+                      "img": "assets/edificio_grietas.png",
+                      "aura": "crimson",
+                      "title": "Edificio que se desmorona",
+                      "sub": "Urgencia histórica sin tiempo",
+                      "at": 40.8,
+                      "dimAt": 50.1
+                    },
+                    "right": {
+                      "img": "assets/monoculo_roto.png",
+                      "aura": "teal",
+                      "title": "«Se dice que escribo mal»",
+                      "sub": "Correctos que solo lee su familia",
+                      "at": 50.5
+                    },
+                    "arrow": {
+                      "label": "Opone",
+                      "at": 51.8
+                    },
+                    "pill": {
+                      "text": "Flaubert vs. escritura de impacto",
+                      "at": 42.2
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 56.184,
+                    "end": 70.776,
+                    "critic": "Palabras del autor (1931)",
+                    "img": "assets/monoculo_roto.png",
+                    "aura": "crimson",
+                    "title": "Ruptura con la <span>crítica</span>",
+                    "points": [
+                      {
+                        "label": "Hipocresía",
+                        "text": "Escándalo ante Arlt y esnobismo con Joyce",
+                        "at": 57.1
+                      },
+                      {
+                        "label": "Ruptura",
+                        "text": "No envía libros a reseñas periodísticas",
+                        "at": 64.0
+                      },
+                      {
+                        "label": "Rechazo",
+                        "text": "Niega ser «un realismo de pésimo gusto»",
+                        "at": 67.5
+                      }
+                    ],
+                    "pill": {
+                      "text": "Autodefinición antiacadémica",
+                      "at": 61.5
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.868,
+                    "text": "¿Cómo se define"
+                  },
+                  {
+                    "start": 0.879,
+                    "end": 1.684,
+                    "text": "la literatura de"
+                  },
+                  {
+                    "start": 1.697,
+                    "end": 2.586,
+                    "text": "Roberto Arlt en"
+                  },
+                  {
+                    "start": 2.598,
+                    "end": 3.175,
+                    "text": "el prólogo a"
+                  },
+                  {
+                    "start": 3.187,
+                    "end": 4.136,
+                    "text": "Los lanzallamas?"
+                  },
+                  {
+                    "start": 5.81,
+                    "end": 6.411,
+                    "text": "En las Palabras"
+                  },
+                  {
+                    "start": 6.423,
+                    "end": 6.988,
+                    "text": "del autor de"
+                  },
+                  {
+                    "start": 7.0,
+                    "end": 7.853,
+                    "text": "mil novecientos"
+                  },
+                  {
+                    "start": 7.865,
+                    "end": 8.454,
+                    "text": "treinta y uno,"
+                  },
+                  {
+                    "start": 8.671,
+                    "end": 9.44,
+                    "text": "Arlt define su"
+                  },
+                  {
+                    "start": 9.452,
+                    "end": 10.365,
+                    "text": "escritura como una"
+                  },
+                  {
+                    "start": 10.377,
+                    "end": 11.483,
+                    "text": "violencia que golpea"
+                  },
+                  {
+                    "start": 11.495,
+                    "end": 12.012,
+                    "text": "al lector con"
+                  },
+                  {
+                    "start": 12.024,
+                    "end": 12.625,
+                    "text": "la fuerza de"
+                  },
+                  {
+                    "start": 12.637,
+                    "end": 13.142,
+                    "text": "un cross a"
+                  },
+                  {
+                    "start": 13.154,
+                    "end": 13.851,
+                    "text": "la mandíbula."
+                  },
+                  {
+                    "start": 14.678,
+                    "end": 15.111,
+                    "text": "Frente a las"
+                  },
+                  {
+                    "start": 15.123,
+                    "end": 16.217,
+                    "text": "tertulias literarias,"
+                  },
+                  {
+                    "start": 16.505,
+                    "end": 17.359,
+                    "text": "promete producir un"
+                  },
+                  {
+                    "start": 17.371,
+                    "end": 18.14,
+                    "text": "libro tras otro"
+                  },
+                  {
+                    "start": 18.152,
+                    "end": 18.777,
+                    "text": "y desafía a"
+                  },
+                  {
+                    "start": 18.789,
+                    "end": 19.51,
+                    "text": "los detractores"
+                  },
+                  {
+                    "start": 19.522,
+                    "end": 20.4,
+                    "text": "retomando a Rubén"
+                  },
+                  {
+                    "start": 20.412,
+                    "end": 20.749,
+                    "text": "Darío:"
+                  },
+                  {
+                    "start": 21.024,
+                    "end": 21.806,
+                    "text": "que los eunucos"
+                  },
+                  {
+                    "start": 21.818,
+                    "end": 22.227,
+                    "text": "bufen."
+                  },
+                  {
+                    "start": 23.618,
+                    "end": 24.712,
+                    "text": "Esta poética nace"
+                  },
+                  {
+                    "start": 24.724,
+                    "end": 25.565,
+                    "text": "de la prepotencia"
+                  },
+                  {
+                    "start": 25.577,
+                    "end": 26.202,
+                    "text": "de trabajo."
+                  },
+                  {
+                    "start": 27.042,
+                    "end": 27.727,
+                    "text": "Sin rentas ni"
+                  },
+                  {
+                    "start": 27.739,
+                    "end": 28.604,
+                    "text": "empleos sedantes,"
+                  },
+                  {
+                    "start": 28.917,
+                    "end": 29.866,
+                    "text": "escribir ficción es"
+                  },
+                  {
+                    "start": 29.878,
+                    "end": 30.864,
+                    "text": "un lujo conquistado"
+                  },
+                  {
+                    "start": 30.876,
+                    "end": 31.681,
+                    "text": "entre redacciones"
+                  },
+                  {
+                    "start": 31.693,
+                    "end": 32.498,
+                    "text": "estrepitosas,"
+                  },
+                  {
+                    "start": 32.739,
+                    "end": 33.34,
+                    "text": "con sudor de"
+                  },
+                  {
+                    "start": 33.352,
+                    "end": 34.193,
+                    "text": "tinta y rechinar"
+                  },
+                  {
+                    "start": 34.205,
+                    "end": 34.77,
+                    "text": "de dientes,"
+                  },
+                  {
+                    "start": 34.986,
+                    "end": 35.864,
+                    "text": "golpeando la máquina"
+                  },
+                  {
+                    "start": 35.876,
+                    "end": 36.861,
+                    "text": "Underwood con manos"
+                  },
+                  {
+                    "start": 36.873,
+                    "end": 37.967,
+                    "text": "fatigadas hora tras"
+                  },
+                  {
+                    "start": 37.979,
+                    "end": 38.255,
+                    "text": "hora."
+                  },
+                  {
+                    "start": 39.65,
+                    "end": 40.263,
+                    "text": "Por esa falta"
+                  },
+                  {
+                    "start": 40.275,
+                    "end": 40.816,
+                    "text": "de tiempo y"
+                  },
+                  {
+                    "start": 40.828,
+                    "end": 41.513,
+                    "text": "por la urgencia"
+                  },
+                  {
+                    "start": 41.525,
+                    "end": 41.97,
+                    "text": "histórica,"
+                  },
+                  {
+                    "start": 42.234,
+                    "end": 43.1,
+                    "text": "rechaza el estilo"
+                  },
+                  {
+                    "start": 43.112,
+                    "end": 44.278,
+                    "text": "pulido tipo Flaubert:"
+                  },
+                  {
+                    "start": 44.542,
+                    "end": 45.264,
+                    "text": "entre los ruidos"
+                  },
+                  {
+                    "start": 45.275,
+                    "end": 46.009,
+                    "text": "de un edificio"
+                  },
+                  {
+                    "start": 46.02,
+                    "end": 46.621,
+                    "text": "social que se"
+                  },
+                  {
+                    "start": 46.633,
+                    "end": 47.126,
+                    "text": "desmorona,"
+                  },
+                  {
+                    "start": 47.403,
+                    "end": 48.1,
+                    "text": "no es posible"
+                  },
+                  {
+                    "start": 48.112,
+                    "end": 49.241,
+                    "text": "pensar en bordados."
+                  },
+                  {
+                    "start": 50.081,
+                    "end": 50.513,
+                    "text": "A quienes lo"
+                  },
+                  {
+                    "start": 50.526,
+                    "end": 51.319,
+                    "text": "acusan de escribir"
+                  },
+                  {
+                    "start": 51.331,
+                    "end": 51.535,
+                    "text": "mal,"
+                  },
+                  {
+                    "start": 51.86,
+                    "end": 52.785,
+                    "text": "les opone escritores"
+                  },
+                  {
+                    "start": 52.797,
+                    "end": 53.566,
+                    "text": "correctos a los"
+                  },
+                  {
+                    "start": 53.578,
+                    "end": 54.227,
+                    "text": "que solo lee"
+                  },
+                  {
+                    "start": 54.24,
+                    "end": 54.889,
+                    "text": "su familia."
+                  },
+                  {
+                    "start": 56.282,
+                    "end": 56.883,
+                    "text": "Finalmente,"
+                  },
+                  {
+                    "start": 57.147,
+                    "end": 57.616,
+                    "text": "rompe con las"
+                  },
+                  {
+                    "start": 57.628,
+                    "end": 58.205,
+                    "text": "columnas de la"
+                  },
+                  {
+                    "start": 58.217,
+                    "end": 58.866,
+                    "text": "sociedad que se"
+                  },
+                  {
+                    "start": 58.878,
+                    "end": 59.804,
+                    "text": "escandalizan con su"
+                  },
+                  {
+                    "start": 59.816,
+                    "end": 60.729,
+                    "text": "brutalidad mientras"
+                  },
+                  {
+                    "start": 60.741,
+                    "end": 61.558,
+                    "text": "celebran por puro"
+                  },
+                  {
+                    "start": 61.571,
+                    "end": 62.689,
+                    "text": "esnobismo el Ulises"
+                  },
+                  {
+                    "start": 62.7,
+                    "end": 63.218,
+                    "text": "de Joyce."
+                  },
+                  {
+                    "start": 64.057,
+                    "end": 64.681,
+                    "text": "Y decide no"
+                  },
+                  {
+                    "start": 64.694,
+                    "end": 65.306,
+                    "text": "enviar más sus"
+                  },
+                  {
+                    "start": 65.319,
+                    "end": 65.787,
+                    "text": "libros a la"
+                  },
+                  {
+                    "start": 65.799,
+                    "end": 66.881,
+                    "text": "crítica periodística"
+                  },
+                  {
+                    "start": 66.893,
+                    "end": 67.494,
+                    "text": "para no quedar"
+                  },
+                  {
+                    "start": 67.506,
+                    "end": 68.299,
+                    "text": "reducido a un"
+                  },
+                  {
+                    "start": 68.311,
+                    "end": 69.381,
+                    "text": "realismo de pésimo"
+                  },
+                  {
+                    "start": 69.393,
+                    "end": 69.766,
+                    "text": "gusto."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "ciudad_en_el_mundo",
+              "title": "La ciudad en El Mundo",
+              "subtitle": "Aguafuertes porteñas (1928–1937)",
+              "duration": 82.66,
+              "baseUrl": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/02_ciudad_en_el_mundo/",
+              "cover": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/02_ciudad_en_el_mundo/assets/apertura.jpg",
+              "reel": {
+                "id": "ciudad_en_el_mundo",
+                "title": "La ciudad en El Mundo",
+                "work": "Aguafuertes porteñas (1928–1937)",
+                "author": "Roberto Arlt",
+                "folder": "Literatura Argentina II",
+                "critics": "Laura Juárez · Sylvia Saítta",
+                "duration": 82.66,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 4.896,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "La ciudad en El Mundo",
+                    "badgeSub": "Aguafuertes porteñas · Roberto Arlt",
+                    "badgeAt": 0.4
+                  },
+                  {
+                    "type": "foco",
+                    "start": 4.896,
+                    "end": 23.28,
+                    "title": "El <span>flâneur</span> sin perspectiva",
+                    "img": "assets/flaneur_sombrero.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Mirada inmersa que deforma lo cercano",
+                      "at": 18.5
+                    },
+                    "pill": {
+                      "text": "Laura Juárez · César Aira",
+                      "at": 13.0
+                    },
+                    "arrowAt": 17.5,
+                    "verse": {
+                      "text": "«Un soñador irónico y un poco despierto»",
+                      "work": "El placer de vagabundear · El Mundo",
+                      "at": 11.0
+                    }
+                  },
+                  {
+                    "type": "revelacion",
+                    "start": 23.28,
+                    "end": 36.624,
+                    "title": "Escenario <span>expresionista</span>",
+                    "surface": {
+                      "img": "assets/flaneur_sombrero.png",
+                      "aura": "night",
+                      "tag": "Superficie",
+                      "title": "La calle lisa",
+                      "sub": "Arteria de tráfico cotidiano",
+                      "at": 24.5
+                    },
+                    "depth": {
+                      "img": "assets/ventana_amarilla.png",
+                      "aura": "crimson",
+                      "tag": "Fondo oculto",
+                      "title": "Escenario grotesco",
+                      "sub": "Geometrías nocturnas (Goya)"
+                    },
+                    "revealAt": 29.5,
+                    "verse": {
+                      "text": "«En el cubo negro de la noche… ese rectángulo de luz amarilla»",
+                      "work": "Ventanas iluminadas · El Mundo",
+                      "at": 31.5
+                    },
+                    "pill": {
+                      "text": "Cartones de Goya · Expresionismo",
+                      "at": 27.5
+                    }
+                  },
+                  {
+                    "type": "bifurcacion",
+                    "start": 36.624,
+                    "end": 55.056,
+                    "title": "Tensión de la <span>modernidad</span>",
+                    "origin": {
+                      "img": "assets/flaneur_sombrero.png",
+                      "aura": "night",
+                      "title": "Modernización",
+                      "sub": "Metrópolis contradictoria",
+                      "at": 37.0,
+                      "dimAt": 39.5
+                    },
+                    "splitAt": 39.5,
+                    "left": {
+                      "img": "assets/corrientes_electrica.png",
+                      "aura": "gold",
+                      "title": "Corrientes nocturna",
+                      "sub": "Torbellino eléctrico (vs. Florida)",
+                      "at": 40.5,
+                      "dimAt": 48.0
+                    },
+                    "right": {
+                      "img": "assets/ventana_amarilla.png",
+                      "aura": "crimson",
+                      "title": "Encierro y soledad",
+                      "sub": "Aire calculado y Robinson Crusoe",
+                      "at": 48.5
+                    },
+                    "pill": {
+                      "text": "Vitalidad eléctrica vs. deshumanización",
+                      "at": 44.0
+                    }
+                  },
+                  {
+                    "type": "constelacion",
+                    "start": 55.056,
+                    "end": 68.232,
+                    "title": "Ciudad <span>polifónica</span>",
+                    "core": {
+                      "img": "assets/megafono_voces.png",
+                      "aura": "teal",
+                      "title": "Ventrílocuo",
+                      "sub": "Estallido lingüístico",
+                      "at": 55.5
+                    },
+                    "satellites": [
+                      {
+                        "label": "Voseo",
+                        "sub": "Habla oral",
+                        "at": 60.5
+                      },
+                      {
+                        "label": "Italianismos",
+                        "sub": "Inmigración",
+                        "at": 61.5
+                      },
+                      {
+                        "label": "Lunfardo",
+                        "sub": "Jerga urbana",
+                        "at": 62.5
+                      },
+                      {
+                        "label": "Estafadores",
+                        "sub": "Aguafuerte corrosiva",
+                        "at": 64.5,
+                        "highlightAt": 65.5
+                      }
+                    ],
+                    "pill": {
+                      "text": "Juárez · Peter Fritzsche · Facio Hebequer",
+                      "at": 57.5
+                    }
+                  },
+                  {
+                    "type": "clave",
+                    "start": 68.232,
+                    "end": 82.656,
+                    "critic": "Sylvia Saítta · Laura Juárez",
+                    "img": "assets/megafono_voces.png",
+                    "aura": "crimson",
+                    "title": "Años 30 y <span>extrañamiento</span>",
+                    "points": [
+                      {
+                        "label": "Crisis del 30",
+                        "text": "Desocupados en plazas (Sin laburo…)",
+                        "at": 69.0
+                      },
+                      {
+                        "label": "Denuncia",
+                        "text": "Hospitales en la miseria y Buenos Aires se queja",
+                        "at": 72.0
+                      },
+                      {
+                        "label": "1935–1937",
+                        "text": "Corresponsal y regreso: demoliciones céntricas",
+                        "at": 76.0
+                      }
+                    ],
+                    "pill": {
+                      "text": "Politización y mirada desde el viaje",
+                      "at": 79.0
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.879,
+                    "text": "¿Cómo representa"
+                  },
+                  {
+                    "start": 0.891,
+                    "end": 1.805,
+                    "text": "Roberto Arlt la"
+                  },
+                  {
+                    "start": 1.817,
+                    "end": 2.43,
+                    "text": "ciudad en el"
+                  },
+                  {
+                    "start": 2.442,
+                    "end": 3.32,
+                    "text": "diario El Mundo?"
+                  },
+                  {
+                    "start": 4.994,
+                    "end": 5.643,
+                    "text": "En el tabloide"
+                  },
+                  {
+                    "start": 5.655,
+                    "end": 6.484,
+                    "text": "moderno El Mundo,"
+                  },
+                  {
+                    "start": 6.809,
+                    "end": 7.879,
+                    "text": "desde mil novecientos"
+                  },
+                  {
+                    "start": 7.891,
+                    "end": 8.456,
+                    "text": "veintiocho,"
+                  },
+                  {
+                    "start": 8.672,
+                    "end": 9.513,
+                    "text": "Arlt abandona el"
+                  },
+                  {
+                    "start": 9.525,
+                    "end": 10.595,
+                    "text": "escritorio y camina"
+                  },
+                  {
+                    "start": 10.607,
+                    "end": 11.496,
+                    "text": "Buenos Aires como"
+                  },
+                  {
+                    "start": 11.508,
+                    "end": 12.194,
+                    "text": "un flâneur."
+                  },
+                  {
+                    "start": 13.021,
+                    "end": 13.971,
+                    "text": "Como señala Laura"
+                  },
+                  {
+                    "start": 13.983,
+                    "end": 14.86,
+                    "text": "Juárez retomando a"
+                  },
+                  {
+                    "start": 14.872,
+                    "end": 15.497,
+                    "text": "César Aira,"
+                  },
+                  {
+                    "start": 15.761,
+                    "end": 16.326,
+                    "text": "no mira como"
+                  },
+                  {
+                    "start": 16.338,
+                    "end": 17.179,
+                    "text": "turista ni desde"
+                  },
+                  {
+                    "start": 17.192,
+                    "end": 17.793,
+                    "text": "las orillas de"
+                  },
+                  {
+                    "start": 17.805,
+                    "end": 18.262,
+                    "text": "Borges,"
+                  },
+                  {
+                    "start": 18.526,
+                    "end": 19.054,
+                    "text": "sino con una"
+                  },
+                  {
+                    "start": 19.067,
+                    "end": 19.944,
+                    "text": "mirada inmersa y"
+                  },
+                  {
+                    "start": 19.956,
+                    "end": 20.893,
+                    "text": "sin perspectiva que"
+                  },
+                  {
+                    "start": 20.906,
+                    "end": 21.975,
+                    "text": "deforma lo cercano."
+                  },
+                  {
+                    "start": 23.378,
+                    "end": 24.208,
+                    "text": "Bajo ese prisma,"
+                  },
+                  {
+                    "start": 24.532,
+                    "end": 25.23,
+                    "text": "la calle lisa"
+                  },
+                  {
+                    "start": 25.241,
+                    "end": 25.758,
+                    "text": "se vuelve un"
+                  },
+                  {
+                    "start": 25.77,
+                    "end": 26.9,
+                    "text": "escaparate grotesco,"
+                  },
+                  {
+                    "start": 27.176,
+                    "end": 27.549,
+                    "text": "como en los"
+                  },
+                  {
+                    "start": 27.561,
+                    "end": 28.439,
+                    "text": "cartones de Goya,"
+                  },
+                  {
+                    "start": 28.703,
+                    "end": 29.171,
+                    "text": "y la noche"
+                  },
+                  {
+                    "start": 29.183,
+                    "end": 30.205,
+                    "text": "aparece recortada en"
+                  },
+                  {
+                    "start": 30.217,
+                    "end": 30.782,
+                    "text": "geometrías"
+                  },
+                  {
+                    "start": 30.794,
+                    "end": 31.719,
+                    "text": "expresionistas:"
+                  },
+                  {
+                    "start": 31.972,
+                    "end": 33.03,
+                    "text": "ventanas iluminadas"
+                  },
+                  {
+                    "start": 33.042,
+                    "end": 33.871,
+                    "text": "con luz amarilla"
+                  },
+                  {
+                    "start": 33.883,
+                    "end": 34.411,
+                    "text": "en el cubo"
+                  },
+                  {
+                    "start": 34.424,
+                    "end": 35.325,
+                    "text": "negro nocturno."
+                  },
+                  {
+                    "start": 36.722,
+                    "end": 37.419,
+                    "text": "Su mirada se"
+                  },
+                  {
+                    "start": 37.431,
+                    "end": 38.357,
+                    "text": "bifurca ante la"
+                  },
+                  {
+                    "start": 38.369,
+                    "end": 39.222,
+                    "text": "modernización."
+                  },
+                  {
+                    "start": 40.049,
+                    "end": 40.602,
+                    "text": "Por un lado,"
+                  },
+                  {
+                    "start": 40.867,
+                    "end": 41.564,
+                    "text": "Corrientes por la"
+                  },
+                  {
+                    "start": 41.576,
+                    "end": 42.477,
+                    "text": "noche seduce como"
+                  },
+                  {
+                    "start": 42.489,
+                    "end": 43.115,
+                    "text": "un torbellino"
+                  },
+                  {
+                    "start": 43.126,
+                    "end": 43.98,
+                    "text": "eléctrico donde se"
+                  },
+                  {
+                    "start": 43.992,
+                    "end": 44.905,
+                    "text": "mezclan todas las"
+                  },
+                  {
+                    "start": 44.917,
+                    "end": 45.374,
+                    "text": "clases,"
+                  },
+                  {
+                    "start": 45.578,
+                    "end": 46.696,
+                    "text": "aunque Florida expulse"
+                  },
+                  {
+                    "start": 46.708,
+                    "end": 47.693,
+                    "text": "a los desdichados."
+                  },
+                  {
+                    "start": 48.535,
+                    "end": 48.919,
+                    "text": "Por otro,"
+                  },
+                  {
+                    "start": 49.244,
+                    "end": 50.134,
+                    "text": "denuncia el encierro"
+                  },
+                  {
+                    "start": 50.146,
+                    "end": 51.059,
+                    "text": "en departamentos con"
+                  },
+                  {
+                    "start": 51.071,
+                    "end": 51.9,
+                    "text": "aire calculado y"
+                  },
+                  {
+                    "start": 51.912,
+                    "end": 52.633,
+                    "text": "la soledad en"
+                  },
+                  {
+                    "start": 52.646,
+                    "end": 53.126,
+                    "text": "medio de la"
+                  },
+                  {
+                    "start": 53.138,
+                    "end": 53.751,
+                    "text": "multitud."
+                  },
+                  {
+                    "start": 55.154,
+                    "end": 56.151,
+                    "text": "También construye una"
+                  },
+                  {
+                    "start": 56.164,
+                    "end": 57.161,
+                    "text": "ciudad polifónica,"
+                  },
+                  {
+                    "start": 57.45,
+                    "end": 58.448,
+                    "text": "según observa Juárez"
+                  },
+                  {
+                    "start": 58.459,
+                    "end": 59.325,
+                    "text": "citando a Fritzsche:"
+                  },
+                  {
+                    "start": 59.601,
+                    "end": 60.25,
+                    "text": "un ventrílocuo"
+                  },
+                  {
+                    "start": 60.262,
+                    "end": 61.272,
+                    "text": "callejero que mezcla"
+                  },
+                  {
+                    "start": 61.284,
+                    "end": 61.717,
+                    "text": "voseo,"
+                  },
+                  {
+                    "start": 62.005,
+                    "end": 62.81,
+                    "text": "italianismos y"
+                  },
+                  {
+                    "start": 62.822,
+                    "end": 63.315,
+                    "text": "lunfardo,"
+                  },
+                  {
+                    "start": 63.58,
+                    "end": 64.252,
+                    "text": "y retrata con"
+                  },
+                  {
+                    "start": 64.265,
+                    "end": 65.057,
+                    "text": "corrosión tipos"
+                  },
+                  {
+                    "start": 65.07,
+                    "end": 66.296,
+                    "text": "urbanos y estafadores"
+                  },
+                  {
+                    "start": 66.308,
+                    "end": 66.933,
+                    "text": "impunes."
+                  },
+                  {
+                    "start": 68.33,
+                    "end": 68.991,
+                    "text": "Finalmente,"
+                  },
+                  {
+                    "start": 69.304,
+                    "end": 69.977,
+                    "text": "tras la crisis"
+                  },
+                  {
+                    "start": 69.989,
+                    "end": 70.47,
+                    "text": "del treinta,"
+                  },
+                  {
+                    "start": 70.698,
+                    "end": 71.311,
+                    "text": "la crónica se"
+                  },
+                  {
+                    "start": 71.323,
+                    "end": 72.02,
+                    "text": "politiza para"
+                  },
+                  {
+                    "start": 72.032,
+                    "end": 73.234,
+                    "text": "denunciar desocupados"
+                  },
+                  {
+                    "start": 73.246,
+                    "end": 73.943,
+                    "text": "y hospitales en"
+                  },
+                  {
+                    "start": 73.955,
+                    "end": 74.58,
+                    "text": "la miseria."
+                  },
+                  {
+                    "start": 75.42,
+                    "end": 76.008,
+                    "text": "Y tras viajar"
+                  },
+                  {
+                    "start": 76.02,
+                    "end": 76.585,
+                    "text": "a España y"
+                  },
+                  {
+                    "start": 76.597,
+                    "end": 76.934,
+                    "text": "África,"
+                  },
+                  {
+                    "start": 77.186,
+                    "end": 78.208,
+                    "text": "Buenos Aires regresa"
+                  },
+                  {
+                    "start": 78.22,
+                    "end": 79.097,
+                    "text": "en mil novecientos"
+                  },
+                  {
+                    "start": 79.109,
+                    "end": 79.77,
+                    "text": "treinta y siete"
+                  },
+                  {
+                    "start": 79.782,
+                    "end": 80.828,
+                    "text": "irreconocible por las"
+                  },
+                  {
+                    "start": 80.84,
+                    "end": 81.693,
+                    "text": "demoliciones."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "reel",
+              "id": "literatura_en_el_juguete_rabioso",
+              "title": "La literatura en El juguete rabioso",
+              "subtitle": "El juguete rabioso (1926)",
+              "duration": 85.51,
+              "baseUrl": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/03_literatura_en_el_juguete_rabioso/",
+              "cover": "./biblioteca/Literatura%20Argentina%20II/Roberto%20Arlt/03_literatura_en_el_juguete_rabioso/assets/apertura.jpg",
+              "reel": {
+                "id": "literatura_en_el_juguete_rabioso",
+                "title": "La literatura en El juguete rabioso",
+                "work": "El juguete rabioso (1926)",
+                "author": "Roberto Arlt",
+                "folder": "Literatura Argentina II",
+                "critics": "Ricardo Piglia · Sylvia Saítta · Laura Juárez · Josefina Ludmer",
+                "duration": 85.51,
+                "audio": "audio.mp3",
+                "cover": "assets/apertura.jpg",
+                "scenes": [
+                  {
+                    "type": "apertura",
+                    "start": 0.0,
+                    "end": 5.904,
+                    "img": "assets/apertura.jpg",
+                    "badgeTitle": "La literatura en El juguete rabioso",
+                    "badgeSub": "El juguete rabioso (1926) · Roberto Arlt",
+                    "badgeAt": 0.5
+                  },
+                  {
+                    "type": "foco",
+                    "start": 5.904,
+                    "end": 24.048,
+                    "title": "<span>Bovarismo</span> y mundo compensatorio",
+                    "img": "assets/folletin_rocambole.png",
+                    "aura": "gold",
+                    "caption": {
+                      "text": "Club Media Noche · Los miserables · Aviación",
+                      "at": 16.5
+                    },
+                    "pill": {
+                      "text": "Ricardo Piglia · Sylvia Saítta",
+                      "at": 11.5
+                    },
+                    "arrowAt": 16.0,
+                    "verse": {
+                      "text": "«Me inició en los deleites y afanes de la literatura bandoleresca un viejo zapatero andaluz»",
+                      "work": "El juguete rabioso · Parte 1",
+                      "at": 6.5
+                    }
+                  },
+                  {
+                    "type": "contraste",
+                    "start": 24.048,
+                    "end": 40.488,
+                    "title": "Exclusión y <span>robo</span> escolar",
+                    "verse": {
+                      "text": "«Lugones: diez pesos (ajuste vanguardista) · Cálculo: útil · Baudelaire: hermoso»",
+                      "work": "Escrutinio en la biblioteca · Parte 1",
+                      "at": 30.5
+                    },
+                    "left": {
+                      "img": "assets/monedas_libros.png",
+                      "aura": "crimson",
+                      "title": "Leyes del mercado",
+                      "sub": "Alquiler a cinco centavos",
+                      "at": 24.5,
+                      "dimAt": 36.5
+                    },
+                    "right": {
+                      "img": "assets/folletin_rocambole.png",
+                      "aura": "teal",
+                      "title": "Belleza vs. precio",
+                      "sub": "Juárez · Piglia",
+                      "at": 37.0
+                    },
+                    "arrow": {
+                      "label": "Tasa",
+                      "at": 31.5
+                    },
+                    "pill": {
+                      "text": "Mito liberal desmentido (Piglia)",
+                      "at": 26.5
+                    }
+                  },
+                  {
+                    "type": "duelo",
+                    "start": 40.488,
+                    "end": 55.368,
+                    "title": "La librería de <span>don Gaetano</span>",
+                    "left": {
+                      "img": "assets/monedas_libros.png",
+                      "aura": "night",
+                      "title": "Aura destruida",
+                      "sub": "Trabajo y cencerro en la calle",
+                      "at": 41.5,
+                      "dimAt": 50.0
+                    },
+                    "right": {
+                      "img": "assets/cencerro_fuego.png",
+                      "aura": "crimson",
+                      "title": "Intento de incendio",
+                      "sub": "Contra el poder del dinero (Piglia)",
+                      "at": 50.5
+                    },
+                    "arrow": {
+                      "label": "Quiebra",
+                      "at": 49.5
+                    },
+                    "pill": {
+                      "text": "Parte 2 · Reverso mercantil",
+                      "at": 45.0
+                    }
+                  },
+                  {
+                    "type": "revelacion",
+                    "start": 55.368,
+                    "end": 71.304,
+                    "title": "La delación del <span>Rengo</span>",
+                    "surface": {
+                      "img": "assets/folletin_rocambole.png",
+                      "aura": "gold",
+                      "tag": "Cita folletinesca",
+                      "title": "Rocambole arrepentido",
+                      "sub": "Mirando la biblioteca de Vitri (Saítta)",
+                      "at": 56.0
+                    },
+                    "depth": {
+                      "img": "assets/pluma_silla.png",
+                      "aura": "crimson",
+                      "tag": "Fracaso",
+                      "title": "Desprecio clasista",
+                      "sub": "Repudio de Vitri y tropiezo con la silla"
+                    },
+                    "revealAt": 64.0,
+                    "verse": {
+                      "text": "«Porque a usted sólo se le puede pagar… Tropecé con una silla y salí»",
+                      "work": "El juguete rabioso · Parte 4",
+                      "at": 66.0
+                    },
+                    "pill": {
+                      "text": "Sylvia Saítta · Quiebre del modelo",
+                      "at": 59.5
+                    }
+                  },
+                  {
+                    "type": "metamorfosis",
+                    "start": 71.304,
+                    "end": 85.512,
+                    "title": "Nacimiento del <span>escritor</span>",
+                    "from": {
+                      "img": "assets/cencerro_fuego.png",
+                      "aura": "night",
+                      "title": "Lector bovarista",
+                      "sub": "Del «zapatero cojo»",
+                      "at": 72.0
+                    },
+                    "to": {
+                      "img": "assets/pluma_silla.png",
+                      "aura": "teal",
+                      "title": "Memorias y lengua nueva",
+                      "sub": "Al «Rengo» (Ludmer · Juárez)"
+                    },
+                    "morphAt": 77.5,
+                    "bridgeLabel": "Apropiación",
+                    "verse": {
+                      "text": "«Incrusta la cita de Rocambole y forja una lengua nueva»",
+                      "work": "Ricardo Piglia · Josefina Ludmer",
+                      "at": 79.0
+                    },
+                    "pill": {
+                      "text": "Apropiación legal de la escritura",
+                      "at": 75.0
+                    }
+                  }
+                ],
+                "subtitles": [
+                  {
+                    "start": 0.098,
+                    "end": 0.915,
+                    "text": "¿Cómo funciona la"
+                  },
+                  {
+                    "start": 0.927,
+                    "end": 1.805,
+                    "text": "literatura en El"
+                  },
+                  {
+                    "start": 1.817,
+                    "end": 2.802,
+                    "text": "juguete rabioso,"
+                  },
+                  {
+                    "start": 3.079,
+                    "end": 3.559,
+                    "text": "y cómo se"
+                  },
+                  {
+                    "start": 3.572,
+                    "end": 4.353,
+                    "text": "ejemplifica?"
+                  },
+                  {
+                    "start": 6.002,
+                    "end": 6.651,
+                    "text": "Desde la primera"
+                  },
+                  {
+                    "start": 6.663,
+                    "end": 7.348,
+                    "text": "oración con el"
+                  },
+                  {
+                    "start": 7.36,
+                    "end": 8.346,
+                    "text": "zapatero andaluz y"
+                  },
+                  {
+                    "start": 8.358,
+                    "end": 8.875,
+                    "text": "Rocambole,"
+                  },
+                  {
+                    "start": 9.175,
+                    "end": 10.136,
+                    "text": "la literatura guía"
+                  },
+                  {
+                    "start": 10.149,
+                    "end": 10.99,
+                    "text": "las decisiones de"
+                  },
+                  {
+                    "start": 11.002,
+                    "end": 11.856,
+                    "text": "Silvio Astier."
+                  },
+                  {
+                    "start": 12.695,
+                    "end": 13.355,
+                    "text": "Piglia lo llama"
+                  },
+                  {
+                    "start": 13.368,
+                    "end": 14.474,
+                    "text": "bovarismo y Saítta"
+                  },
+                  {
+                    "start": 14.486,
+                    "end": 15.387,
+                    "text": "destaca su mundo"
+                  },
+                  {
+                    "start": 15.399,
+                    "end": 16.132,
+                    "text": "compensatorio:"
+                  },
+                  {
+                    "start": 16.421,
+                    "end": 17.082,
+                    "text": "así funda el"
+                  },
+                  {
+                    "start": 17.094,
+                    "end": 17.49,
+                    "text": "Club de la"
+                  },
+                  {
+                    "start": 17.503,
+                    "end": 18.091,
+                    "text": "Media Noche,"
+                  },
+                  {
+                    "start": 18.344,
+                    "end": 19.221,
+                    "text": "Enrique cita Los"
+                  },
+                  {
+                    "start": 19.233,
+                    "end": 20.23,
+                    "text": "miserables al robar,"
+                  },
+                  {
+                    "start": 20.543,
+                    "end": 21.445,
+                    "text": "y Silvio invoca"
+                  },
+                  {
+                    "start": 21.457,
+                    "end": 22.19,
+                    "text": "a Rocambole en"
+                  },
+                  {
+                    "start": 22.202,
+                    "end": 22.743,
+                    "text": "Aviación."
+                  },
+                  {
+                    "start": 24.146,
+                    "end": 25.036,
+                    "text": "Pero leer depende"
+                  },
+                  {
+                    "start": 25.048,
+                    "end": 25.601,
+                    "text": "del dinero:"
+                  },
+                  {
+                    "start": 25.853,
+                    "end": 26.562,
+                    "text": "Silvio alquila"
+                  },
+                  {
+                    "start": 26.574,
+                    "end": 27.619,
+                    "text": "folletines por cinco"
+                  },
+                  {
+                    "start": 27.632,
+                    "end": 28.605,
+                    "text": "centavos y roba"
+                  },
+                  {
+                    "start": 28.617,
+                    "end": 29.783,
+                    "text": "la biblioteca escolar."
+                  },
+                  {
+                    "start": 30.61,
+                    "end": 31.26,
+                    "text": "Allí tasan a"
+                  },
+                  {
+                    "start": 31.272,
+                    "end": 32.005,
+                    "text": "Lugones por su"
+                  },
+                  {
+                    "start": 32.017,
+                    "end": 32.858,
+                    "text": "reventa de diez"
+                  },
+                  {
+                    "start": 32.87,
+                    "end": 33.339,
+                    "text": "pesos,"
+                  },
+                  {
+                    "start": 33.591,
+                    "end": 34.577,
+                    "text": "ajuste vanguardista"
+                  },
+                  {
+                    "start": 34.589,
+                    "end": 35.346,
+                    "text": "según Juárez,"
+                  },
+                  {
+                    "start": 35.574,
+                    "end": 36.464,
+                    "text": "valoran cálculo por"
+                  },
+                  {
+                    "start": 36.476,
+                    "end": 37.45,
+                    "text": "utilidad y Silvio"
+                  },
+                  {
+                    "start": 37.461,
+                    "end": 37.918,
+                    "text": "se lleva a"
+                  },
+                  {
+                    "start": 37.93,
+                    "end": 38.663,
+                    "text": "Baudelaire por"
+                  },
+                  {
+                    "start": 38.675,
+                    "end": 39.18,
+                    "text": "belleza."
+                  },
+                  {
+                    "start": 40.586,
+                    "end": 41.139,
+                    "text": "En la segunda"
+                  },
+                  {
+                    "start": 41.151,
+                    "end": 41.463,
+                    "text": "parte,"
+                  },
+                  {
+                    "start": 41.776,
+                    "end": 42.954,
+                    "text": "la necesidad económica"
+                  },
+                  {
+                    "start": 42.966,
+                    "end": 43.699,
+                    "text": "rompe el aura:"
+                  },
+                  {
+                    "start": 44.024,
+                    "end": 44.54,
+                    "text": "la madre le"
+                  },
+                  {
+                    "start": 44.552,
+                    "end": 45.454,
+                    "text": "exige trabajar y"
+                  },
+                  {
+                    "start": 45.466,
+                    "end": 46.115,
+                    "text": "en la librería"
+                  },
+                  {
+                    "start": 46.127,
+                    "end": 46.812,
+                    "text": "de don Gaetano"
+                  },
+                  {
+                    "start": 46.824,
+                    "end": 47.521,
+                    "text": "los libros son"
+                  },
+                  {
+                    "start": 47.533,
+                    "end": 48.603,
+                    "text": "mercancía que pregona"
+                  },
+                  {
+                    "start": 48.615,
+                    "end": 49.48,
+                    "text": "con un cencerro."
+                  },
+                  {
+                    "start": 50.32,
+                    "end": 51.341,
+                    "text": "Al no poseerlos,"
+                  },
+                  {
+                    "start": 51.606,
+                    "end": 52.76,
+                    "text": "intenta quemar papeles"
+                  },
+                  {
+                    "start": 52.772,
+                    "end": 53.469,
+                    "text": "contra el poder"
+                  },
+                  {
+                    "start": 53.481,
+                    "end": 54.07,
+                    "text": "del dinero."
+                  },
+                  {
+                    "start": 55.466,
+                    "end": 55.971,
+                    "text": "En la cuarta"
+                  },
+                  {
+                    "start": 55.983,
+                    "end": 56.848,
+                    "text": "parte delata al"
+                  },
+                  {
+                    "start": 56.86,
+                    "end": 57.605,
+                    "text": "Rengo citando a"
+                  },
+                  {
+                    "start": 57.617,
+                    "end": 58.771,
+                    "text": "Rocambole arrepentido"
+                  },
+                  {
+                    "start": 58.783,
+                    "end": 59.469,
+                    "text": "en el presidio,"
+                  },
+                  {
+                    "start": 59.721,
+                    "end": 60.839,
+                    "text": "como explica Saítta,"
+                  },
+                  {
+                    "start": 61.091,
+                    "end": 61.788,
+                    "text": "mientras mira la"
+                  },
+                  {
+                    "start": 61.8,
+                    "end": 62.906,
+                    "text": "biblioteca de Vitri."
+                  },
+                  {
+                    "start": 63.745,
+                    "end": 64.275,
+                    "text": "Pero el libreto"
+                  },
+                  {
+                    "start": 64.286,
+                    "end": 65.452,
+                    "text": "folletinesco fracasa:"
+                  },
+                  {
+                    "start": 65.765,
+                    "end": 66.63,
+                    "text": "Vitri lo repudia"
+                  },
+                  {
+                    "start": 66.642,
+                    "end": 67.748,
+                    "text": "con desprecio clasista"
+                  },
+                  {
+                    "start": 67.76,
+                    "end": 68.722,
+                    "text": "y Silvio tropieza"
+                  },
+                  {
+                    "start": 68.733,
+                    "end": 69.467,
+                    "text": "con una silla"
+                  },
+                  {
+                    "start": 69.479,
+                    "end": 70.008,
+                    "text": "al salir."
+                  },
+                  {
+                    "start": 71.402,
+                    "end": 72.112,
+                    "text": "Pese al fracaso"
+                  },
+                  {
+                    "start": 72.123,
+                    "end": 72.46,
+                    "text": "vital,"
+                  },
+                  {
+                    "start": 72.784,
+                    "end": 73.47,
+                    "text": "Silvio termina"
+                  },
+                  {
+                    "start": 73.481,
+                    "end": 74.154,
+                    "text": "escribiendo sus"
+                  },
+                  {
+                    "start": 74.166,
+                    "end": 75.26,
+                    "text": "memorias e incrusta"
+                  },
+                  {
+                    "start": 75.272,
+                    "end": 75.813,
+                    "text": "la cita de"
+                  },
+                  {
+                    "start": 75.825,
+                    "end": 76.462,
+                    "text": "Rocambole."
+                  },
+                  {
+                    "start": 77.29,
+                    "end": 78.336,
+                    "text": "Como señala Piglia,"
+                  },
+                  {
+                    "start": 78.672,
+                    "end": 79.297,
+                    "text": "se apropia por"
+                  },
+                  {
+                    "start": 79.309,
+                    "end": 79.681,
+                    "text": "fin de la"
+                  },
+                  {
+                    "start": 79.693,
+                    "end": 80.426,
+                    "text": "palabra con una"
+                  },
+                  {
+                    "start": 80.439,
+                    "end": 81.232,
+                    "text": "lengua nueva y"
+                  },
+                  {
+                    "start": 81.244,
+                    "end": 81.785,
+                    "text": "excéntrica:"
+                  },
+                  {
+                    "start": 82.073,
+                    "end": 82.986,
+                    "text": "del zapatero cojo"
+                  },
+                  {
+                    "start": 82.999,
+                    "end": 83.456,
+                    "text": "al Rengo,"
+                  },
+                  {
+                    "start": 83.72,
+                    "end": 84.549,
+                    "text": "según Ludmer."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "videos": []
     }
   ],
   "videos": []
