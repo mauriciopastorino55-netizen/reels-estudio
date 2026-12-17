@@ -1,136 +1,147 @@
 {
-  "id": "prologo_los_lanzallamas",
+  "id": "01_prologo_los_lanzallamas",
   "title": "Prólogo a Los lanzallamas",
-  "work": "Palabras del autor (1931)",
   "author": "Roberto Arlt",
-  "folder": "Literatura Argentina II",
-  "critics": "Laura Juárez · Sylvia Saítta",
-  "duration": 70.78,
   "audio": "audio.mp3",
-  "cover": "assets/apertura.jpg",
+  "duration": 86.616,
   "scenes": [
     {
       "type": "apertura",
       "start": 0.0,
-      "end": 5.712,
+      "end": 15.192,
       "img": "assets/apertura.jpg",
-      "badgeTitle": "Prólogo a Los lanzallamas",
-      "badgeSub": "Palabras del autor (1931) · Roberto Arlt",
-      "badgeAt": 0.5
+      "badgeTitle": "¿Cómo se define la literatura de Arlt?",
+      "badgeSub": "Prólogo a Los lanzallamas · 1931",
+      "badgeAt": 0.3
     },
     {
       "type": "duelo",
-      "start": 5.712,
-      "end": 23.52,
-      "title": "Un <span>cross</span> a la mandíbula",
+      "start": 15.192,
+      "end": 35.28,
+      "title": "Escribir ficción es <span>un lujo</span>",
       "left": {
-        "img": "assets/guante_boxeo.png",
-        "aura": "crimson",
-        "title": "Escritura violenta",
-        "sub": "Un libro tras otro, sin tertulias",
-        "at": 6.1,
-        "dimAt": 14.7
+        "img": "assets/diario_cheque.png",
+        "aura": "gold",
+        "title": "Columna cotidiana",
+        "sub": "Sin rentas ni sedantes empleos",
+        "at": 18.4,
+        "dimAt": 25.8
       },
       "right": {
-        "img": "assets/monoculo_roto.png",
-        "aura": "night",
-        "title": "«Que los eunucos bufen»",
-        "sub": "Desafío a detractores (eco de Darío)",
-        "at": 18.2
+        "img": "assets/underwood.png",
+        "aura": "crimson",
+        "title": "La Underwood",
+        "sub": "Sudor de tinta y manos fatigadas",
+        "at": 30.1
       },
       "arrow": {
-        "label": "Impacto",
-        "at": 12.6
+        "label": "diario vs. ficción",
+        "at": 25.8
       },
       "pill": {
-        "text": "Laura Juárez · Eco de Rubén Darío",
-        "at": 19.5
+        "text": "S. Saítta: tiempo rentado vs. ficción",
+        "at": 26.0
+      },
+      "footer": {
+        "text": "En redacciones estrepitosas · Palabras del autor",
+        "at": 21.0
       }
     },
     {
-      "type": "foco",
-      "start": 23.52,
-      "end": 39.552,
-      "title": "La <span>prepotencia</span> de trabajo",
-      "img": "assets/underwood.png",
-      "aura": "gold",
-      "caption": {
-        "text": "«Sudor de tinta y rechinar de dientes»",
-        "at": 32.7
+      "type": "duelo",
+      "start": 35.28,
+      "end": 56.232,
+      "title": "Belleza vs. <span>urgencia histórica</span>",
+      "left": {
+        "img": "assets/pluma_bordado.png",
+        "aura": "gold",
+        "title": "Bordado del estilo",
+        "sub": "Lienzos de Flaubert · 10 años",
+        "at": 39.8,
+        "dimAt": 44.0
+      },
+      "right": {
+        "img": "assets/edificio_grietas.png",
+        "aura": "crimson",
+        "title": "Edificio que se desmorona",
+        "sub": "Realismo distorsivo (L. Juárez)",
+        "at": 43.2
+      },
+      "arrow": {
+        "label": "urgencia → ruptura",
+        "at": 45.4
       },
       "pill": {
-        "text": "Sin rentas ni tiempo · Redacciones",
-        "at": 27.0
+        "text": "Fuera de Florida y de Boedo",
+        "at": 50.3
       },
-      "arrowAt": 34.9,
-      "verse": {
-        "text": "«Frente a la “Underwood”, que golpeamos con manos fatigadas, hora tras hora»",
-        "work": "Palabras del autor (1931)",
-        "at": 35.0
+      "footer": {
+        "text": "Rechazo a tardar 10 años en 100 páginas",
+        "at": 45.4
       }
     },
     {
       "type": "contraste",
-      "start": 39.552,
-      "end": 56.184,
-      "title": "Urgencia vs. <span>estilo</span>",
+      "start": 56.232,
+      "end": 72.36,
+      "title": "«Se dice de mí que <span>escribo mal</span>»",
       "verse": {
-        "text": "«Entre los ruidos de un edificio social que se desmorona, no es posible pensar en bordados»",
-        "work": "Rechazo al estilo tipo Flaubert",
-        "at": 44.5
+        "text": "Celebran la crudeza de Joyce en inglés, pero censuran la brutalidad local",
+        "work": "Palabras del autor",
+        "at": 61.6
       },
       "left": {
-        "img": "assets/edificio_grietas.png",
-        "aura": "crimson",
-        "title": "Edificio que se desmorona",
-        "sub": "Urgencia histórica sin tiempo",
-        "at": 40.8,
-        "dimAt": 50.1
+        "img": "assets/libro_joyce.png",
+        "aura": "night",
+        "title": "Columnas de la sociedad",
+        "sub": "Crítica de diarios: «pésimo gusto»",
+        "at": 59.3,
+        "dimAt": 66.5
       },
       "right": {
-        "img": "assets/monoculo_roto.png",
-        "aura": "teal",
-        "title": "«Se dice que escribo mal»",
-        "sub": "Correctos que solo lee su familia",
-        "at": 50.5
+        "img": "assets/guante_boxeo.png",
+        "aura": "crimson",
+        "title": "Ruptura con la crítica",
+        "sub": "No envía obras a los diarios",
+        "at": 66.5
       },
       "arrow": {
-        "label": "Opone",
-        "at": 51.8
+        "label": "doble estándar",
+        "at": 63.9
       },
       "pill": {
-        "text": "Flaubert vs. escritura de impacto",
-        "at": 42.2
+        "text": "Lectores de familia vs. público masivo",
+        "at": 68.8
       }
     },
     {
       "type": "clave",
-      "start": 56.184,
-      "end": 70.776,
-      "critic": "Palabras del autor (1931)",
-      "img": "assets/monoculo_roto.png",
+      "start": 72.36,
+      "end": 86.616,
+      "critic": "Manifiesto de poética · 1931",
+      "img": "assets/pila_libros_arlt.png",
       "aura": "crimson",
-      "title": "Ruptura con la <span>crítica</span>",
+      "title": "Por <span>prepotencia de trabajo</span>",
       "points": [
         {
-          "label": "Hipocresía",
-          "text": "Escándalo ante Arlt y esnobismo con Joyce",
-          "at": 57.1
+          "label": "Posición",
+          "text": "Condición material → autoridad de autor",
+          "at": 72.5
         },
         {
-          "label": "Ruptura",
-          "text": "No envía libros a reseñas periodísticas",
-          "at": 64.0
+          "label": "Producción",
+          "text": "Un libro tras otro en orgullosa soledad",
+          "at": 80.5
         },
         {
-          "label": "Rechazo",
-          "text": "Niega ser «un realismo de pésimo gusto»",
-          "at": 67.5
+          "label": "Estética",
+          "text": "Violencia de un «cross» a la mandíbula",
+          "at": 83.2
         }
       ],
       "pill": {
-        "text": "Autodefinición antiacadémica",
-        "at": 61.5
+        "text": "Literatura viva y contrahegemónica",
+        "at": 73.4
       }
     }
   ],
@@ -161,369 +172,414 @@
       "text": "Los lanzallamas?"
     },
     {
-      "start": 5.81,
-      "end": 6.411,
-      "text": "En las Palabras"
+      "start": 4.976,
+      "end": 5.625,
+      "text": "En Palabras del"
     },
     {
-      "start": 6.423,
-      "end": 6.988,
-      "text": "del autor de"
+      "start": 5.637,
+      "end": 5.986,
+      "text": "autor,"
     },
     {
-      "start": 7.0,
-      "end": 7.853,
-      "text": "mil novecientos"
+      "start": 6.322,
+      "end": 7.236,
+      "text": "de mil novecientos"
     },
     {
-      "start": 7.865,
-      "end": 8.454,
+      "start": 7.248,
+      "end": 7.824,
       "text": "treinta y uno,"
     },
     {
-      "start": 8.671,
-      "end": 9.44,
-      "text": "Arlt define su"
+      "start": 8.029,
+      "end": 9.002,
+      "text": "Arlt convierte sus"
     },
     {
-      "start": 9.452,
-      "end": 10.365,
-      "text": "escritura como una"
+      "start": 9.014,
+      "end": 10.036,
+      "text": "condiciones de trabajo"
     },
     {
-      "start": 10.377,
-      "end": 11.483,
-      "text": "violencia que golpea"
+      "start": 10.048,
+      "end": 10.793,
+      "text": "en un manifiesto"
     },
     {
-      "start": 11.495,
-      "end": 12.012,
-      "text": "al lector con"
+      "start": 10.805,
+      "end": 12.055,
+      "text": "poético y construye"
     },
     {
-      "start": 12.024,
-      "end": 12.625,
-      "text": "la fuerza de"
+      "start": 12.067,
+      "end": 12.764,
+      "text": "una figura de"
     },
     {
-      "start": 12.637,
-      "end": 13.142,
-      "text": "un cross a"
+      "start": 12.776,
+      "end": 13.714,
+      "text": "autor combativa."
     },
     {
-      "start": 13.154,
-      "end": 13.851,
-      "text": "la mandíbula."
+      "start": 15.29,
+      "end": 15.723,
+      "text": "Primero,"
     },
     {
-      "start": 14.678,
-      "end": 15.111,
-      "text": "Frente a las"
-    },
-    {
-      "start": 15.123,
-      "end": 16.217,
-      "text": "tertulias literarias,"
-    },
-    {
-      "start": 16.505,
-      "end": 17.359,
-      "text": "promete producir un"
-    },
-    {
-      "start": 17.371,
-      "end": 18.14,
-      "text": "libro tras otro"
-    },
-    {
-      "start": 18.152,
-      "end": 18.777,
-      "text": "y desafía a"
-    },
-    {
-      "start": 18.789,
-      "end": 19.51,
-      "text": "los detractores"
-    },
-    {
-      "start": 19.522,
-      "end": 20.4,
-      "text": "retomando a Rubén"
-    },
-    {
-      "start": 20.412,
-      "end": 20.749,
-      "text": "Darío:"
-    },
-    {
-      "start": 21.024,
-      "end": 21.806,
-      "text": "que los eunucos"
-    },
-    {
-      "start": 21.818,
-      "end": 22.227,
-      "text": "bufen."
-    },
-    {
-      "start": 23.618,
-      "end": 24.712,
-      "text": "Esta poética nace"
-    },
-    {
-      "start": 24.724,
-      "end": 25.565,
-      "text": "de la prepotencia"
-    },
-    {
-      "start": 25.577,
-      "end": 26.202,
-      "text": "de trabajo."
-    },
-    {
-      "start": 27.042,
-      "end": 27.727,
-      "text": "Sin rentas ni"
-    },
-    {
-      "start": 27.739,
-      "end": 28.604,
-      "text": "empleos sedantes,"
-    },
-    {
-      "start": 28.917,
-      "end": 29.866,
+      "start": 16.023,
+      "end": 17.105,
       "text": "escribir ficción es"
     },
     {
-      "start": 29.878,
-      "end": 30.864,
-      "text": "un lujo conquistado"
+      "start": 17.117,
+      "end": 17.61,
+      "text": "un lujo."
     },
     {
-      "start": 30.876,
-      "end": 31.681,
-      "text": "entre redacciones"
+      "start": 18.437,
+      "end": 19.146,
+      "text": "Sin rentas ni"
     },
     {
-      "start": 31.693,
-      "end": 32.498,
+      "start": 19.158,
+      "end": 20.048,
+      "text": "sedantes empleos"
+    },
+    {
+      "start": 20.06,
+      "end": 20.697,
+      "text": "nacionales,"
+    },
+    {
+      "start": 20.973,
+      "end": 22.079,
+      "text": "escribe en redacciones"
+    },
+    {
+      "start": 22.091,
+      "end": 22.884,
       "text": "estrepitosas,"
     },
     {
-      "start": 32.739,
-      "end": 33.34,
-      "text": "con sudor de"
+      "start": 23.173,
+      "end": 23.966,
+      "text": "acosado por la"
     },
     {
-      "start": 33.352,
-      "end": 34.193,
-      "text": "tinta y rechinar"
+      "start": 23.978,
+      "end": 25.036,
+      "text": "columna cotidiana."
     },
     {
-      "start": 34.205,
-      "end": 34.77,
-      "text": "de dientes,"
+      "start": 25.865,
+      "end": 26.911,
+      "text": "Como señala Sylvia"
     },
     {
-      "start": 34.986,
-      "end": 35.864,
-      "text": "golpeando la máquina"
+      "start": 26.923,
+      "end": 27.235,
+      "text": "Saítta,"
     },
     {
-      "start": 35.876,
-      "end": 36.861,
-      "text": "Underwood con manos"
+      "start": 27.536,
+      "end": 28.413,
+      "text": "el tiempo rentado"
     },
     {
-      "start": 36.873,
-      "end": 37.967,
-      "text": "fatigadas hora tras"
+      "start": 28.425,
+      "end": 29.254,
+      "text": "del diario choca"
     },
     {
-      "start": 37.979,
-      "end": 38.255,
-      "text": "hora."
+      "start": 29.267,
+      "end": 29.916,
+      "text": "con la ficción,"
     },
     {
-      "start": 39.65,
-      "end": 40.263,
-      "text": "Por esa falta"
+      "start": 30.108,
+      "end": 30.721,
+      "text": "y la Underwood"
     },
     {
-      "start": 40.275,
-      "end": 40.816,
-      "text": "de tiempo y"
+      "start": 30.733,
+      "end": 31.682,
+      "text": "golpeada con manos"
     },
     {
-      "start": 40.828,
-      "end": 41.513,
-      "text": "por la urgencia"
+      "start": 31.694,
+      "end": 32.68,
+      "text": "fatigadas vuelve el"
     },
     {
-      "start": 41.525,
-      "end": 41.97,
-      "text": "histórica,"
+      "start": 32.692,
+      "end": 33.533,
+      "text": "oficio sudor de"
     },
     {
-      "start": 42.234,
-      "end": 43.1,
-      "text": "rechaza el estilo"
+      "start": 33.545,
+      "end": 33.918,
+      "text": "tinta."
     },
     {
-      "start": 43.112,
-      "end": 44.278,
-      "text": "pulido tipo Flaubert:"
+      "start": 35.378,
+      "end": 35.883,
+      "text": "Segundo,"
     },
     {
-      "start": 44.542,
-      "end": 45.264,
-      "text": "entre los ruidos"
+      "start": 36.171,
+      "end": 37.133,
+      "text": "opone la urgencia"
     },
     {
-      "start": 45.275,
-      "end": 46.009,
-      "text": "de un edificio"
+      "start": 37.145,
+      "end": 38.299,
+      "text": "histórica al bordado"
     },
     {
-      "start": 46.02,
-      "end": 46.621,
-      "text": "social que se"
+      "start": 38.311,
+      "end": 38.948,
+      "text": "del estilo."
     },
     {
-      "start": 46.633,
-      "end": 47.126,
-      "text": "desmorona,"
+      "start": 39.775,
+      "end": 41.013,
+      "text": "Admira los panorámicos"
     },
     {
-      "start": 47.403,
-      "end": 48.1,
-      "text": "no es posible"
+      "start": 41.025,
+      "end": 41.963,
+      "text": "lienzos de Flaubert,"
     },
     {
-      "start": 48.112,
-      "end": 49.241,
-      "text": "pensar en bordados."
+      "start": 42.179,
+      "end": 42.696,
+      "text": "pero entre los"
     },
     {
-      "start": 50.081,
-      "end": 50.513,
-      "text": "A quienes lo"
+      "start": 42.708,
+      "end": 43.261,
+      "text": "ruidos de un"
     },
     {
-      "start": 50.526,
-      "end": 51.319,
-      "text": "acusan de escribir"
+      "start": 43.273,
+      "end": 44.234,
+      "text": "edificio social que"
     },
     {
-      "start": 51.331,
-      "end": 51.535,
-      "text": "mal,"
+      "start": 44.246,
+      "end": 45.388,
+      "text": "se desmorona rechaza"
     },
     {
-      "start": 51.86,
-      "end": 52.785,
-      "text": "les opone escritores"
+      "start": 45.4,
+      "end": 46.41,
+      "text": "tardar diez años"
     },
     {
-      "start": 52.797,
-      "end": 53.566,
-      "text": "correctos a los"
+      "start": 46.422,
+      "end": 47.263,
+      "text": "en cien páginas"
     },
     {
-      "start": 53.578,
-      "end": 54.227,
-      "text": "que solo lee"
+      "start": 47.275,
+      "end": 47.972,
+      "text": "discretas."
     },
     {
-      "start": 54.24,
-      "end": 54.889,
-      "text": "su familia."
+      "start": 48.814,
+      "end": 49.618,
+      "text": "Como marca Laura"
     },
     {
-      "start": 56.282,
-      "end": 56.883,
-      "text": "Finalmente,"
+      "start": 49.631,
+      "end": 50.076,
+      "text": "Juárez,"
     },
     {
-      "start": 57.147,
-      "end": 57.616,
-      "text": "rompe con las"
+      "start": 50.376,
+      "end": 51.446,
+      "text": "practica un realismo"
     },
     {
-      "start": 57.628,
-      "end": 58.205,
-      "text": "columnas de la"
+      "start": 51.458,
+      "end": 52.179,
+      "text": "distorsivo y"
     },
     {
-      "start": 58.217,
-      "end": 58.866,
-      "text": "sociedad que se"
+      "start": 52.191,
+      "end": 52.996,
+      "text": "expresionista,"
     },
     {
-      "start": 58.878,
-      "end": 59.804,
-      "text": "escandalizan con su"
+      "start": 53.321,
+      "end": 54.235,
+      "text": "fuera de Florida"
     },
     {
-      "start": 59.816,
-      "end": 60.729,
-      "text": "brutalidad mientras"
+      "start": 54.246,
+      "end": 54.884,
+      "text": "y de Boedo."
     },
     {
-      "start": 60.741,
-      "end": 61.558,
-      "text": "celebran por puro"
+      "start": 56.33,
+      "end": 56.751,
+      "text": "Tercero,"
     },
     {
-      "start": 61.571,
-      "end": 62.689,
-      "text": "esnobismo el Ulises"
+      "start": 57.087,
+      "end": 57.856,
+      "text": "responde a quienes"
     },
     {
-      "start": 62.7,
-      "end": 63.218,
-      "text": "de Joyce."
+      "start": 57.869,
+      "end": 58.566,
+      "text": "dicen que escribe"
     },
     {
-      "start": 64.057,
-      "end": 64.681,
-      "text": "Y decide no"
+      "start": 58.578,
+      "end": 59.371,
+      "text": "mal y denuncia"
     },
     {
-      "start": 64.694,
-      "end": 65.306,
-      "text": "enviar más sus"
+      "start": 59.383,
+      "end": 60.164,
+      "text": "la hipocresía de"
     },
     {
-      "start": 65.319,
-      "end": 65.787,
-      "text": "libros a la"
+      "start": 60.176,
+      "end": 60.849,
+      "text": "las columnas de"
     },
     {
-      "start": 65.799,
-      "end": 66.881,
-      "text": "crítica periodística"
+      "start": 60.861,
+      "end": 61.415,
+      "text": "la sociedad:"
     },
     {
-      "start": 66.893,
-      "end": 67.494,
-      "text": "para no quedar"
+      "start": 61.679,
+      "end": 62.652,
+      "text": "celebran la crudeza"
     },
     {
-      "start": 67.506,
-      "end": 68.299,
-      "text": "reducido a un"
+      "start": 62.664,
+      "end": 63.181,
+      "text": "de Joyce en"
     },
     {
-      "start": 68.311,
-      "end": 69.381,
-      "text": "realismo de pésimo"
+      "start": 63.193,
+      "end": 63.614,
+      "text": "inglés,"
+    },
+    {
+      "start": 63.902,
+      "end": 64.659,
+      "text": "pero censuran la"
+    },
+    {
+      "start": 64.671,
+      "end": 65.681,
+      "text": "brutalidad local."
+    },
+    {
+      "start": 66.508,
+      "end": 67.278,
+      "text": "Por eso rechaza"
+    },
+    {
+      "start": 67.29,
+      "end": 67.927,
+      "text": "la crítica de"
+    },
+    {
+      "start": 67.939,
+      "end": 68.54,
+      "text": "los diarios,"
+    },
+    {
+      "start": 68.816,
+      "end": 69.382,
+      "text": "que lo tilda"
     },
     {
       "start": 69.393,
-      "end": 69.766,
-      "text": "gusto."
+      "end": 70.138,
+      "text": "de realismo de"
+    },
+    {
+      "start": 70.15,
+      "end": 71.004,
+      "text": "pésimo gusto."
+    },
+    {
+      "start": 72.458,
+      "end": 73.131,
+      "text": "En síntesis,"
+    },
+    {
+      "start": 73.432,
+      "end": 74.538,
+      "text": "define una literatura"
+    },
+    {
+      "start": 74.549,
+      "end": 75.402,
+      "text": "contrahegemónica:"
+    },
+    {
+      "start": 75.703,
+      "end": 76.364,
+      "text": "el futuro es"
+    },
+    {
+      "start": 76.376,
+      "end": 77.482,
+      "text": "suyo por prepotencia"
+    },
+    {
+      "start": 77.494,
+      "end": 78.119,
+      "text": "de trabajo."
+    },
+    {
+      "start": 78.959,
+      "end": 79.728,
+      "text": "No conversando en"
+    },
+    {
+      "start": 79.74,
+      "end": 80.233,
+      "text": "salones,"
+    },
+    {
+      "start": 80.545,
+      "end": 81.314,
+      "text": "sino escribiendo un"
+    },
+    {
+      "start": 81.326,
+      "end": 82.059,
+      "text": "libro tras otro"
+    },
+    {
+      "start": 82.072,
+      "end": 83.105,
+      "text": "en orgullosa soledad,"
+    },
+    {
+      "start": 83.273,
+      "end": 84.031,
+      "text": "con la violencia"
+    },
+    {
+      "start": 84.043,
+      "end": 84.631,
+      "text": "de un cross"
+    },
+    {
+      "start": 84.644,
+      "end": 85.413,
+      "text": "a la mandíbula."
     }
   ]
 }

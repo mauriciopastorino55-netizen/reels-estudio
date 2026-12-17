@@ -1,605 +1,548 @@
 {
-  "id": "literatura_en_el_juguete_rabioso",
+  "id": "03_literatura_en_el_juguete_rabioso",
   "title": "La literatura en El juguete rabioso",
-  "work": "El juguete rabioso (1926)",
   "author": "Roberto Arlt",
-  "folder": "Literatura Argentina II",
-  "critics": "Ricardo Piglia · Sylvia Saítta · Laura Juárez · Josefina Ludmer",
-  "duration": 85.51,
   "audio": "audio.mp3",
-  "cover": "assets/apertura.jpg",
+  "duration": 80.496,
   "scenes": [
     {
       "type": "apertura",
       "start": 0.0,
-      "end": 5.904,
+      "end": 14.448,
       "img": "assets/apertura.jpg",
-      "badgeTitle": "La literatura en El juguete rabioso",
-      "badgeSub": "El juguete rabioso (1926) · Roberto Arlt",
-      "badgeAt": 0.5
+      "badgeTitle": "¿Cómo funciona la literatura en El juguete rabioso?",
+      "badgeSub": "Roberto Arlt · 1926",
+      "badgeAt": 0.3
     },
     {
       "type": "foco",
-      "start": 5.904,
-      "end": 24.048,
-      "title": "<span>Bovarismo</span> y mundo compensatorio",
+      "start": 14.448,
+      "end": 29.496,
+      "title": "Bovarismo <span>popular</span>",
       "img": "assets/folletin_rocambole.png",
-      "aura": "gold",
+      "aura": "crimson",
       "caption": {
-        "text": "Club Media Noche · Los miserables · Aviación",
+        "text": "40 tomos de Rocambole como plan de acción",
+        "at": 17.5
+      },
+      "pill": {
+        "text": "R. Piglia y S. Saítta: el folletín",
         "at": 16.5
       },
-      "pill": {
-        "text": "Ricardo Piglia · Sylvia Saítta",
-        "at": 11.5
-      },
-      "arrowAt": 16.0,
+      "arrowAt": 25.0,
       "verse": {
-        "text": "«Me inició en los deleites y afanes de la literatura bandoleresca un viejo zapatero andaluz»",
-        "work": "El juguete rabioso · Parte 1",
-        "at": 6.5
-      }
-    },
-    {
-      "type": "contraste",
-      "start": 24.048,
-      "end": 40.488,
-      "title": "Exclusión y <span>robo</span> escolar",
-      "verse": {
-        "text": "«Lugones: diez pesos (ajuste vanguardista) · Cálculo: útil · Baudelaire: hermoso»",
-        "work": "Escrutinio en la biblioteca · Parte 1",
-        "at": 30.5
-      },
-      "left": {
-        "img": "assets/monedas_libros.png",
-        "aura": "crimson",
-        "title": "Leyes del mercado",
-        "sub": "Alquiler a cinco centavos",
-        "at": 24.5,
-        "dimAt": 36.5
-      },
-      "right": {
-        "img": "assets/folletin_rocambole.png",
-        "aura": "teal",
-        "title": "Belleza vs. precio",
-        "sub": "Juárez · Piglia",
-        "at": 37.0
-      },
-      "arrow": {
-        "label": "Tasa",
-        "at": 31.5
-      },
-      "pill": {
-        "text": "Mito liberal desmentido (Piglia)",
-        "at": 26.5
+        "text": "Club de los Caballeros de la Medianoche",
+        "work": "Cap. I · Los ladrones",
+        "at": 25.5
       }
     },
     {
       "type": "duelo",
-      "start": 40.488,
-      "end": 55.368,
-      "title": "La librería de <span>don Gaetano</span>",
+      "start": 29.496,
+      "end": 48.456,
+      "title": "Lectura y <span>dinero</span>",
       "left": {
         "img": "assets/monedas_libros.png",
-        "aura": "night",
-        "title": "Aura destruida",
-        "sub": "Trabajo y cencerro en la calle",
-        "at": 41.5,
-        "dimAt": 50.0
+        "aura": "gold",
+        "title": "Alquiler por centavos",
+        "sub": "«Baudelaire... no vale nada»",
+        "at": 31.5,
+        "dimAt": 41.0
       },
       "right": {
-        "img": "assets/cencerro_fuego.png",
+        "img": "assets/biblioteca_candado.png",
         "aura": "crimson",
-        "title": "Intento de incendio",
-        "sub": "Contra el poder del dinero (Piglia)",
-        "at": 50.5
+        "title": "Biblioteca escolar",
+        "sub": "S. Zanetti: templo excluyente",
+        "at": 42.5
       },
       "arrow": {
-        "label": "Quiebra",
-        "at": 49.5
+        "label": "precio → desvío",
+        "at": 36.5
       },
       "pill": {
-        "text": "Parte 2 · Reverso mercantil",
-        "at": 45.0
+        "text": "Cap. I · robo de libros",
+        "at": 33.5
+      },
+      "footer": {
+        "text": "Acceso ilegal frente a la clausura cultural",
+        "at": 44.0
       }
     },
     {
-      "type": "revelacion",
-      "start": 55.368,
-      "end": 71.304,
-      "title": "La delación del <span>Rengo</span>",
-      "surface": {
-        "img": "assets/folletin_rocambole.png",
+      "type": "duelo",
+      "start": 48.456,
+      "end": 65.664,
+      "title": "Del mercado a la <span>traición</span>",
+      "left": {
+        "img": "assets/libreria_llamas.png",
         "aura": "gold",
-        "tag": "Cita folletinesca",
-        "title": "Rocambole arrepentido",
-        "sub": "Mirando la biblioteca de Vitri (Saítta)",
-        "at": 56.0
+        "title": "Librería de Don Gaetano",
+        "sub": "Libros usados e intento de incendio",
+        "at": 51.0,
+        "dimAt": 58.0
       },
-      "depth": {
-        "img": "assets/pluma_silla.png",
+      "right": {
+        "img": "assets/carta_delacion.png",
         "aura": "crimson",
-        "tag": "Fracaso",
-        "title": "Desprecio clasista",
-        "sub": "Repudio de Vitri y tropiezo con la silla"
+        "title": "Delación al Rengo",
+        "sub": "Cita de Rocambole que legitima",
+        "at": 58.5
       },
-      "revealAt": 64.0,
-      "verse": {
-        "text": "«Porque a usted sólo se le puede pagar… Tropecé con una silla y salí»",
-        "work": "El juguete rabioso · Parte 4",
-        "at": 66.0
+      "arrow": {
+        "label": "incendio → cita",
+        "at": 57.0
       },
       "pill": {
-        "text": "Sylvia Saítta · Quiebre del modelo",
-        "at": 59.5
+        "text": "La cita: texto dentro del texto",
+        "at": 62.5
+      },
+      "footer": {
+        "text": "Cap. II y Cap. IV · Judas Iscariote",
+        "at": 50.0
       }
     },
     {
-      "type": "metamorfosis",
-      "start": 71.304,
-      "end": 85.512,
-      "title": "Nacimiento del <span>escritor</span>",
-      "from": {
-        "img": "assets/cencerro_fuego.png",
-        "aura": "night",
-        "title": "Lector bovarista",
-        "sub": "Del «zapatero cojo»",
-        "at": 72.0
-      },
-      "to": {
-        "img": "assets/pluma_silla.png",
-        "aura": "teal",
-        "title": "Memorias y lengua nueva",
-        "sub": "Al «Rengo» (Ludmer · Juárez)"
-      },
-      "morphAt": 77.5,
-      "bridgeLabel": "Apropiación",
-      "verse": {
-        "text": "«Incrusta la cita de Rocambole y forja una lengua nueva»",
-        "work": "Ricardo Piglia · Josefina Ludmer",
-        "at": 79.0
-      },
+      "type": "clave",
+      "start": 65.664,
+      "end": 80.496,
+      "critic": "Ricardo Piglia · cierre del circuito",
+      "img": "assets/pluma_silla.png",
+      "aura": "teal",
+      "title": "De la lectura a la <span>escritura</span>",
+      "points": [
+        {
+          "label": "Inicio",
+          "text": "Entra al delito sostenido por el folletín",
+          "at": 69.5
+        },
+        {
+          "label": "Cierre",
+          "text": "Frente a la biblioteca del ingeniero Vitri",
+          "at": 73.0
+        },
+        {
+          "label": "Pasaje",
+          "text": "Sale del delito escribiendo sus memorias",
+          "at": 76.5
+        }
+      ],
       "pill": {
-        "text": "Apropiación legal de la escritura",
-        "at": 75.0
+        "text": "Lectura desviada → escritura propia",
+        "at": 67.5
       }
     }
   ],
   "subtitles": [
     {
       "start": 0.098,
-      "end": 0.915,
+      "end": 0.927,
       "text": "¿Cómo funciona la"
     },
     {
-      "start": 0.927,
-      "end": 1.805,
+      "start": 0.939,
+      "end": 1.817,
       "text": "literatura en El"
     },
     {
-      "start": 1.817,
-      "end": 2.802,
-      "text": "juguete rabioso,"
+      "start": 1.829,
+      "end": 2.85,
+      "text": "juguete rabioso?"
     },
     {
-      "start": 3.079,
-      "end": 3.559,
-      "text": "y cómo se"
-    },
-    {
-      "start": 3.572,
-      "end": 4.353,
-      "text": "ejemplifica?"
-    },
-    {
-      "start": 6.002,
-      "end": 6.651,
+      "start": 3.678,
+      "end": 4.326,
       "text": "Desde la primera"
     },
     {
-      "start": 6.663,
-      "end": 7.348,
-      "text": "oración con el"
+      "start": 4.339,
+      "end": 4.7,
+      "text": "frase,"
     },
     {
-      "start": 7.36,
-      "end": 8.346,
-      "text": "zapatero andaluz y"
+      "start": 4.964,
+      "end": 5.673,
+      "text": "cuando el zapatero"
     },
     {
-      "start": 8.358,
-      "end": 8.875,
-      "text": "Rocambole,"
+      "start": 5.685,
+      "end": 6.61,
+      "text": "andaluz inicia a"
     },
     {
-      "start": 9.175,
-      "end": 10.136,
-      "text": "la literatura guía"
+      "start": 6.623,
+      "end": 7.356,
+      "text": "Silvio Astier en"
     },
     {
-      "start": 10.149,
-      "end": 10.99,
-      "text": "las decisiones de"
+      "start": 7.368,
+      "end": 8.029,
+      "text": "la literatura"
     },
     {
-      "start": 11.002,
-      "end": 11.856,
-      "text": "Silvio Astier."
+      "start": 8.041,
+      "end": 8.702,
+      "text": "bandoleresca,"
     },
     {
-      "start": 12.695,
-      "end": 13.355,
-      "text": "Piglia lo llama"
+      "start": 8.954,
+      "end": 9.832,
+      "text": "los libros funcionan"
     },
     {
-      "start": 13.368,
-      "end": 14.474,
-      "text": "bovarismo y Saítta"
+      "start": 9.844,
+      "end": 10.469,
+      "text": "como motor de"
     },
     {
-      "start": 14.486,
-      "end": 15.387,
-      "text": "destaca su mundo"
+      "start": 10.481,
+      "end": 11.298,
+      "text": "la experiencia y"
     },
     {
-      "start": 15.399,
-      "end": 16.132,
-      "text": "compensatorio:"
+      "start": 11.31,
+      "end": 12.224,
+      "text": "clave del pasaje"
     },
     {
-      "start": 16.421,
-      "end": 17.082,
-      "text": "así funda el"
+      "start": 12.236,
+      "end": 12.945,
+      "text": "a la escritura."
     },
     {
-      "start": 17.094,
-      "end": 17.49,
-      "text": "Club de la"
+      "start": 14.546,
+      "end": 14.955,
+      "text": "Primero,"
     },
     {
-      "start": 17.503,
-      "end": 18.091,
-      "text": "Media Noche,"
+      "start": 15.243,
+      "end": 16.024,
+      "text": "la lectura como"
     },
     {
-      "start": 18.344,
-      "end": 19.221,
-      "text": "Enrique cita Los"
+      "start": 16.036,
+      "end": 16.83,
+      "text": "plan de acción."
     },
     {
-      "start": 19.233,
-      "end": 20.23,
-      "text": "miserables al robar,"
+      "start": 17.657,
+      "end": 18.751,
+      "text": "Como señalan Ricardo"
     },
     {
-      "start": 20.543,
-      "end": 21.445,
-      "text": "y Silvio invoca"
+      "start": 18.763,
+      "end": 19.629,
+      "text": "Piglia y Sylvia"
     },
     {
-      "start": 21.457,
-      "end": 22.19,
-      "text": "a Rocambole en"
+      "start": 19.64,
+      "end": 20.073,
+      "text": "Saítta,"
     },
     {
-      "start": 22.202,
-      "end": 22.743,
-      "text": "Aviación."
+      "start": 20.361,
+      "end": 21.251,
+      "text": "Silvio practica un"
     },
     {
-      "start": 24.146,
-      "end": 25.036,
-      "text": "Pero leer depende"
+      "start": 21.263,
+      "end": 22.356,
+      "text": "bovarismo popular con"
     },
     {
-      "start": 25.048,
-      "end": 25.601,
-      "text": "del dinero:"
+      "start": 22.369,
+      "end": 23.234,
+      "text": "los cuarenta tomos"
     },
     {
-      "start": 25.853,
-      "end": 26.562,
-      "text": "Silvio alquila"
+      "start": 23.246,
+      "end": 23.871,
+      "text": "de Rocambole:"
     },
     {
-      "start": 26.574,
-      "end": 27.619,
-      "text": "folletines por cinco"
+      "start": 24.099,
+      "end": 24.544,
+      "text": "quiere ser un"
     },
     {
-      "start": 27.632,
-      "end": 28.605,
-      "text": "centavos y roba"
+      "start": 24.556,
+      "end": 25.325,
+      "text": "bandido de alta"
     },
     {
-      "start": 28.617,
-      "end": 29.783,
-      "text": "la biblioteca escolar."
+      "start": 25.337,
+      "end": 26.166,
+      "text": "escuela y funda"
     },
     {
-      "start": 30.61,
-      "end": 31.26,
-      "text": "Allí tasan a"
+      "start": 26.179,
+      "end": 26.599,
+      "text": "el Club de"
     },
     {
-      "start": 31.272,
-      "end": 32.005,
-      "text": "Lugones por su"
+      "start": 26.611,
+      "end": 27.357,
+      "text": "los Caballeros de"
     },
     {
-      "start": 32.017,
-      "end": 32.858,
-      "text": "reventa de diez"
+      "start": 27.369,
+      "end": 28.162,
+      "text": "la Medianoche."
     },
     {
-      "start": 32.87,
-      "end": 33.339,
-      "text": "pesos,"
+      "start": 29.594,
+      "end": 30.147,
+      "text": "Segundo,"
     },
     {
-      "start": 33.591,
-      "end": 34.577,
-      "text": "ajuste vanguardista"
+      "start": 30.399,
+      "end": 31.397,
+      "text": "lectura y dinero."
     },
     {
-      "start": 34.589,
-      "end": 35.346,
-      "text": "según Juárez,"
+      "start": 32.224,
+      "end": 33.246,
+      "text": "Astier debe alquilar"
     },
     {
-      "start": 35.574,
-      "end": 36.464,
-      "text": "valoran cálculo por"
+      "start": 33.258,
+      "end": 34.328,
+      "text": "libros por centavos,"
     },
     {
-      "start": 36.476,
-      "end": 37.45,
-      "text": "utilidad y Silvio"
+      "start": 34.58,
+      "end": 35.181,
+      "text": "y cuando roba"
     },
     {
-      "start": 37.461,
-      "end": 37.918,
-      "text": "se lleva a"
+      "start": 35.193,
+      "end": 36.191,
+      "text": "la biblioteca escolar,"
     },
     {
-      "start": 37.93,
-      "end": 38.663,
-      "text": "Baudelaire por"
+      "start": 36.491,
+      "end": 37.44,
+      "text": "Enrique tasa cada"
     },
     {
-      "start": 38.675,
-      "end": 39.18,
-      "text": "belleza."
+      "start": 37.453,
+      "end": 38.162,
+      "text": "volumen por su"
     },
     {
-      "start": 40.586,
-      "end": 41.139,
-      "text": "En la segunda"
+      "start": 38.174,
+      "end": 38.523,
+      "text": "precio,"
     },
     {
-      "start": 41.151,
-      "end": 41.463,
-      "text": "parte,"
+      "start": 38.799,
+      "end": 39.304,
+      "text": "rechazando a"
     },
     {
-      "start": 41.776,
-      "end": 42.954,
-      "text": "la necesidad económica"
+      "start": 39.316,
+      "end": 40.433,
+      "text": "Baudelaire porque no"
     },
     {
-      "start": 42.966,
-      "end": 43.699,
-      "text": "rompe el aura:"
+      "start": 40.446,
+      "end": 41.095,
+      "text": "vale nada."
     },
     {
-      "start": 44.024,
-      "end": 44.54,
-      "text": "la madre le"
+      "start": 41.924,
+      "end": 42.85,
+      "text": "Como marca Susana"
     },
     {
-      "start": 44.552,
-      "end": 45.454,
-      "text": "exige trabajar y"
+      "start": 42.861,
+      "end": 43.282,
+      "text": "Zanetti,"
     },
     {
-      "start": 45.466,
-      "end": 46.115,
-      "text": "en la librería"
+      "start": 43.607,
+      "end": 44.412,
+      "text": "la biblioteca es"
     },
     {
-      "start": 46.127,
-      "end": 46.812,
-      "text": "de don Gaetano"
+      "start": 44.424,
+      "end": 45.421,
+      "text": "un templo excluyente"
     },
     {
-      "start": 46.824,
-      "end": 47.521,
-      "text": "los libros son"
+      "start": 45.434,
+      "end": 45.95,
+      "text": "al que solo"
     },
     {
-      "start": 47.533,
-      "end": 48.603,
-      "text": "mercancía que pregona"
+      "start": 45.962,
+      "end": 46.647,
+      "text": "se accede por"
     },
     {
-      "start": 48.615,
-      "end": 49.48,
-      "text": "con un cencerro."
+      "start": 46.659,
+      "end": 47.116,
+      "text": "desvío."
     },
     {
-      "start": 50.32,
-      "end": 51.341,
-      "text": "Al no poseerlos,"
+      "start": 48.554,
+      "end": 49.047,
+      "text": "Tercero,"
     },
     {
-      "start": 51.606,
-      "end": 52.76,
-      "text": "intenta quemar papeles"
+      "start": 49.299,
+      "end": 50.032,
+      "text": "del mercado a"
     },
     {
-      "start": 52.772,
-      "end": 53.469,
-      "text": "contra el poder"
+      "start": 50.044,
+      "end": 50.694,
+      "text": "la traición."
     },
     {
-      "start": 53.481,
-      "end": 54.07,
-      "text": "del dinero."
+      "start": 51.521,
+      "end": 52.182,
+      "text": "En la librería"
     },
     {
-      "start": 55.466,
-      "end": 55.971,
-      "text": "En la cuarta"
+      "start": 52.194,
+      "end": 52.903,
+      "text": "de Don Gaetano,"
     },
     {
-      "start": 55.983,
-      "end": 56.848,
-      "text": "parte delata al"
+      "start": 53.216,
+      "end": 54.057,
+      "text": "los libros usados"
     },
     {
-      "start": 56.86,
-      "end": 57.605,
-      "text": "Rengo citando a"
+      "start": 54.069,
+      "end": 55.091,
+      "text": "son pura mercancía"
     },
     {
-      "start": 57.617,
-      "end": 58.771,
-      "text": "Rocambole arrepentido"
+      "start": 55.103,
+      "end": 55.932,
+      "text": "y Silvio intenta"
     },
     {
-      "start": 58.783,
-      "end": 59.469,
-      "text": "en el presidio,"
+      "start": 55.944,
+      "end": 56.761,
+      "text": "incendiarla para"
     },
     {
-      "start": 59.721,
-      "end": 60.839,
-      "text": "como explica Saítta,"
+      "start": 56.773,
+      "end": 57.578,
+      "text": "poseerlos."
     },
     {
-      "start": 61.091,
-      "end": 61.788,
-      "text": "mientras mira la"
+      "start": 58.42,
+      "end": 58.913,
+      "text": "Al final,"
     },
     {
-      "start": 61.8,
-      "end": 62.906,
-      "text": "biblioteca de Vitri."
+      "start": 59.225,
+      "end": 60.283,
+      "text": "justifica la delación"
     },
     {
-      "start": 63.745,
-      "end": 64.275,
-      "text": "Pero el libreto"
+      "start": 60.295,
+      "end": 61.161,
+      "text": "al Rengo citando"
     },
     {
-      "start": 64.286,
-      "end": 65.452,
-      "text": "folletinesco fracasa:"
+      "start": 61.172,
+      "end": 61.821,
+      "text": "un pasaje de"
     },
     {
-      "start": 65.765,
-      "end": 66.63,
-      "text": "Vitri lo repudia"
+      "start": 61.833,
+      "end": 62.386,
+      "text": "Rocambole:"
     },
     {
-      "start": 66.642,
-      "end": 67.748,
-      "text": "con desprecio clasista"
+      "start": 62.663,
+      "end": 63.672,
+      "text": "la cita legitima"
     },
     {
-      "start": 67.76,
-      "end": 68.722,
-      "text": "y Silvio tropieza"
+      "start": 63.684,
+      "end": 64.298,
+      "text": "la traición."
     },
     {
-      "start": 68.733,
-      "end": 69.467,
-      "text": "con una silla"
+      "start": 65.762,
+      "end": 66.519,
+      "text": "En síntesis,"
     },
     {
-      "start": 69.479,
-      "end": 70.008,
-      "text": "al salir."
+      "start": 66.784,
+      "end": 67.89,
+      "text": "como concluye Piglia,"
     },
     {
-      "start": 71.402,
-      "end": 72.112,
-      "text": "Pese al fracaso"
+      "start": 68.226,
+      "end": 69.175,
+      "text": "la literatura abre"
     },
     {
-      "start": 72.123,
-      "end": 72.46,
-      "text": "vital,"
+      "start": 69.188,
+      "end": 69.716,
+      "text": "y cierra el"
     },
     {
-      "start": 72.784,
-      "end": 73.47,
-      "text": "Silvio termina"
+      "start": 69.728,
+      "end": 70.233,
+      "text": "circuito:"
     },
     {
-      "start": 73.481,
-      "end": 74.154,
-      "text": "escribiendo sus"
+      "start": 70.522,
+      "end": 71.183,
+      "text": "Silvio entra al"
     },
     {
-      "start": 74.166,
-      "end": 75.26,
-      "text": "memorias e incrusta"
+      "start": 71.195,
+      "end": 71.736,
+      "text": "delito por el"
     },
     {
-      "start": 75.272,
-      "end": 75.813,
-      "text": "la cita de"
+      "start": 71.748,
+      "end": 72.577,
+      "text": "folletín y sale"
     },
     {
-      "start": 75.825,
-      "end": 76.462,
-      "text": "Rocambole."
+      "start": 72.589,
+      "end": 73.551,
+      "text": "del delito escribiendo"
     },
     {
-      "start": 77.29,
-      "end": 78.336,
-      "text": "Como señala Piglia,"
+      "start": 73.563,
+      "end": 74.5,
+      "text": "sus memorias frente"
     },
     {
-      "start": 78.672,
-      "end": 79.297,
-      "text": "se apropia por"
+      "start": 74.512,
+      "end": 75.221,
+      "text": "a la biblioteca"
     },
     {
-      "start": 79.309,
-      "end": 79.681,
-      "text": "fin de la"
+      "start": 75.233,
+      "end": 76.206,
+      "text": "del ingeniero Vitri,"
     },
     {
-      "start": 79.693,
-      "end": 80.426,
-      "text": "palabra con una"
+      "start": 76.445,
+      "end": 77.226,
+      "text": "transformando la"
     },
     {
-      "start": 80.439,
-      "end": 81.232,
-      "text": "lengua nueva y"
+      "start": 77.239,
+      "end": 78.344,
+      "text": "lectura desviada en"
     },
     {
-      "start": 81.244,
-      "end": 81.785,
-      "text": "excéntrica:"
-    },
-    {
-      "start": 82.073,
-      "end": 82.986,
-      "text": "del zapatero cojo"
-    },
-    {
-      "start": 82.999,
-      "end": 83.456,
-      "text": "al Rengo,"
-    },
-    {
-      "start": 83.72,
-      "end": 84.549,
-      "text": "según Ludmer."
+      "start": 78.356,
+      "end": 79.306,
+      "text": "escritura propia."
     }
   ]
 }

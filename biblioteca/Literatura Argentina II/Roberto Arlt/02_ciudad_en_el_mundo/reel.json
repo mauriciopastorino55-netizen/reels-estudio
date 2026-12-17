@@ -1,178 +1,135 @@
 {
-  "id": "ciudad_en_el_mundo",
-  "title": "La ciudad en El Mundo",
-  "work": "Aguafuertes porteñas (1928–1937)",
+  "id": "02_ciudad_en_el_mundo",
+  "title": "La ciudad en el diario El Mundo",
   "author": "Roberto Arlt",
-  "folder": "Literatura Argentina II",
-  "critics": "Laura Juárez · Sylvia Saítta",
-  "duration": 82.66,
   "audio": "audio.mp3",
-  "cover": "assets/apertura.jpg",
+  "duration": 79.992,
   "scenes": [
     {
       "type": "apertura",
       "start": 0.0,
-      "end": 4.896,
+      "end": 14.256,
       "img": "assets/apertura.jpg",
-      "badgeTitle": "La ciudad en El Mundo",
-      "badgeSub": "Aguafuertes porteñas · Roberto Arlt",
-      "badgeAt": 0.4
+      "badgeTitle": "¿Cómo representa la ciudad en El Mundo?",
+      "badgeSub": "Aguafuertes porteñas · desde 1928",
+      "badgeAt": 0.3
+    },
+    {
+      "type": "duelo",
+      "start": 14.256,
+      "end": 31.536,
+      "title": "El cronista: <span>soñador irónico</span>",
+      "left": {
+        "img": "assets/flaneur_sombrero.png",
+        "aura": "gold",
+        "title": "Mirada de contacto",
+        "sub": "C. Aira: sin distancia estética",
+        "at": 16.5,
+        "dimAt": 25.5
+      },
+      "right": {
+        "img": "assets/calle_goya.png",
+        "aura": "crimson",
+        "title": "Escenario goyesco",
+        "sub": "Calle → escaparate → grotesco",
+        "at": 26.0
+      },
+      "arrow": {
+        "label": "deambular → deformar",
+        "at": 25.5
+      },
+      "pill": {
+        "text": "El placer de vagabundear",
+        "at": 17.5
+      },
+      "footer": {
+        "text": "El repórter moderno sale a la calle",
+        "at": 21.0
+      }
     },
     {
       "type": "foco",
-      "start": 4.896,
-      "end": 23.28,
-      "title": "El <span>flâneur</span> sin perspectiva",
-      "img": "assets/flaneur_sombrero.png",
+      "start": 31.536,
+      "end": 46.968,
+      "title": "La ciudad <span>expresionista</span>",
+      "img": "assets/ventana_amarilla.png",
       "aura": "gold",
       "caption": {
-        "text": "Mirada inmersa que deforma lo cercano",
-        "at": 18.5
+        "text": "Cubos negros y rectángulos amarillos",
+        "at": 36.0
       },
       "pill": {
-        "text": "Laura Juárez · César Aira",
-        "at": 13.0
+        "text": "L. Juárez: chimeneas bizcas y pesadilla",
+        "at": 34.0
       },
-      "arrowAt": 17.5,
+      "arrowAt": 41.5,
       "verse": {
-        "text": "«Un soñador irónico y un poco despierto»",
-        "work": "El placer de vagabundear · El Mundo",
-        "at": 11.0
+        "text": "Cada ventana iluminada es una historia que aún no se ha escrito",
+        "work": "Ventanas iluminadas",
+        "at": 42.0
       }
     },
     {
-      "type": "revelacion",
-      "start": 23.28,
-      "end": 36.624,
-      "title": "Escenario <span>expresionista</span>",
-      "surface": {
-        "img": "assets/flaneur_sombrero.png",
-        "aura": "night",
-        "tag": "Superficie",
-        "title": "La calle lisa",
-        "sub": "Arteria de tráfico cotidiano",
-        "at": 24.5
-      },
-      "depth": {
-        "img": "assets/ventana_amarilla.png",
-        "aura": "crimson",
-        "tag": "Fondo oculto",
-        "title": "Escenario grotesco",
-        "sub": "Geometrías nocturnas (Goya)"
-      },
-      "revealAt": 29.5,
-      "verse": {
-        "text": "«En el cubo negro de la noche… ese rectángulo de luz amarilla»",
-        "work": "Ventanas iluminadas · El Mundo",
-        "at": 31.5
-      },
-      "pill": {
-        "text": "Cartones de Goya · Expresionismo",
-        "at": 27.5
-      }
-    },
-    {
-      "type": "bifurcacion",
-      "start": 36.624,
-      "end": 55.056,
-      "title": "Tensión de la <span>modernidad</span>",
-      "origin": {
-        "img": "assets/flaneur_sombrero.png",
-        "aura": "night",
-        "title": "Modernización",
-        "sub": "Metrópolis contradictoria",
-        "at": 37.0,
-        "dimAt": 39.5
-      },
-      "splitAt": 39.5,
+      "type": "duelo",
+      "start": 46.968,
+      "end": 66.336,
+      "title": "Fascinación vs. <span>rechazo</span>",
       "left": {
         "img": "assets/corrientes_electrica.png",
         "aura": "gold",
-        "title": "Corrientes nocturna",
-        "sub": "Torbellino eléctrico (vs. Florida)",
-        "at": 40.5,
-        "dimAt": 48.0
+        "title": "Corrientes: luz supereléctrica",
+        "sub": "Mezcla carnavalesca sin jerarquías",
+        "at": 49.0,
+        "dimAt": 58.0
       },
       "right": {
-        "img": "assets/ventana_amarilla.png",
+        "img": "assets/molino_flores.png",
         "aura": "crimson",
-        "title": "Encierro y soledad",
-        "sub": "Aire calculado y Robinson Crusoe",
-        "at": 48.5
+        "title": "Flores y progreso",
+        "sub": "Aire cúbicamente calculado",
+        "at": 59.0
+      },
+      "arrow": {
+        "label": "seducción ↔ encierro",
+        "at": 56.5
       },
       "pill": {
-        "text": "Vitalidad eléctrica vs. deshumanización",
-        "at": 44.0
-      }
-    },
-    {
-      "type": "constelacion",
-      "start": 55.056,
-      "end": 68.232,
-      "title": "Ciudad <span>polifónica</span>",
-      "core": {
-        "img": "assets/megafono_voces.png",
-        "aura": "teal",
-        "title": "Ventrílocuo",
-        "sub": "Estallido lingüístico",
-        "at": 55.5
+        "text": "S. Saítta: Corrientes vs. Florida",
+        "at": 48.0
       },
-      "satellites": [
-        {
-          "label": "Voseo",
-          "sub": "Habla oral",
-          "at": 60.5
-        },
-        {
-          "label": "Italianismos",
-          "sub": "Inmigración",
-          "at": 61.5
-        },
-        {
-          "label": "Lunfardo",
-          "sub": "Jerga urbana",
-          "at": 62.5
-        },
-        {
-          "label": "Estafadores",
-          "sub": "Aguafuerte corrosiva",
-          "at": 64.5,
-          "highlightAt": 65.5
-        }
-      ],
-      "pill": {
-        "text": "Juárez · Peter Fritzsche · Facio Hebequer",
-        "at": 57.5
+      "footer": {
+        "text": "Nostalgia de quintas frente al vértigo moderno",
+        "at": 61.0
       }
     },
     {
       "type": "clave",
-      "start": 68.232,
-      "end": 82.656,
-      "critic": "Sylvia Saítta · Laura Juárez",
-      "img": "assets/megafono_voces.png",
-      "aura": "crimson",
-      "title": "Años 30 y <span>extrañamiento</span>",
+      "start": 66.336,
+      "end": 79.992,
+      "critic": "Crisis del treinta · politización",
+      "img": "assets/banco_plaza.png",
+      "aura": "teal",
+      "title": "<span>Buenos Aires</span> se queja",
       "points": [
         {
-          "label": "Crisis del 30",
-          "text": "Desocupados en plazas (Sin laburo…)",
-          "at": 69.0
+          "label": "1930+",
+          "text": "Plazas repletas de desocupados («Sin laburo...»)",
+          "at": 68.5
         },
         {
-          "label": "Denuncia",
-          "text": "Hospitales en la miseria y Buenos Aires se queja",
+          "label": "Márgenes",
+          "text": "Denuncia de barrios periféricos abandonados",
           "at": 72.0
         },
         {
-          "label": "1935–1937",
-          "text": "Corresponsal y regreso: demoliciones céntricas",
-          "at": 76.0
+          "label": "Tensión",
+          "text": "Entre seducción urbana y crítica social mordaz",
+          "at": 75.0
         }
       ],
       "pill": {
-        "text": "Politización y mirada desde el viaje",
-        "at": 79.0
+        "text": "Modernización despareja · S. Saítta",
+        "at": 67.5
       }
     }
   ],
@@ -198,409 +155,369 @@
       "text": "diario El Mundo?"
     },
     {
-      "start": 4.994,
-      "end": 5.643,
-      "text": "En el tabloide"
+      "start": 4.159,
+      "end": 5.264,
+      "text": "Desde mil novecientos"
     },
     {
-      "start": 5.655,
-      "end": 6.484,
-      "text": "moderno El Mundo,"
-    },
-    {
-      "start": 6.809,
-      "end": 7.879,
-      "text": "desde mil novecientos"
-    },
-    {
-      "start": 7.891,
-      "end": 8.456,
+      "start": 5.276,
+      "end": 5.865,
       "text": "veintiocho,"
     },
     {
-      "start": 8.672,
-      "end": 9.513,
-      "text": "Arlt abandona el"
+      "start": 6.118,
+      "end": 6.779,
+      "text": "en el moderno"
     },
     {
-      "start": 9.525,
-      "end": 10.595,
-      "text": "escritorio y camina"
+      "start": 6.791,
+      "end": 7.693,
+      "text": "tabloide porteño,"
     },
     {
-      "start": 10.607,
-      "end": 11.496,
-      "text": "Buenos Aires como"
+      "start": 7.897,
+      "end": 8.534,
+      "text": "Arlt sale a"
     },
     {
-      "start": 11.508,
-      "end": 12.194,
-      "text": "un flâneur."
+      "start": 8.546,
+      "end": 9.182,
+      "text": "la calle como"
     },
     {
-      "start": 13.021,
-      "end": 13.971,
-      "text": "Como señala Laura"
+      "start": 9.195,
+      "end": 10.265,
+      "text": "repórter y convierte"
     },
     {
-      "start": 13.983,
-      "end": 14.86,
-      "text": "Juárez retomando a"
+      "start": 10.276,
+      "end": 10.973,
+      "text": "a Buenos Aires"
     },
     {
-      "start": 14.872,
-      "end": 15.497,
-      "text": "César Aira,"
+      "start": 10.986,
+      "end": 11.947,
+      "text": "en un calidoscopio"
     },
     {
-      "start": 15.761,
-      "end": 16.326,
-      "text": "no mira como"
+      "start": 11.959,
+      "end": 12.776,
+      "text": "contradictorio."
     },
     {
-      "start": 16.338,
-      "end": 17.179,
-      "text": "turista ni desde"
+      "start": 14.354,
+      "end": 14.823,
+      "text": "Primero,"
     },
     {
-      "start": 17.192,
-      "end": 17.793,
-      "text": "las orillas de"
+      "start": 15.099,
+      "end": 15.844,
+      "text": "la mirada del"
     },
     {
-      "start": 17.805,
-      "end": 18.262,
-      "text": "Borges,"
+      "start": 15.857,
+      "end": 16.446,
+      "text": "cronista."
     },
     {
-      "start": 18.526,
-      "end": 19.054,
-      "text": "sino con una"
+      "start": 17.273,
+      "end": 17.85,
+      "text": "En El placer"
     },
     {
-      "start": 19.067,
-      "end": 19.944,
-      "text": "mirada inmersa y"
+      "start": 17.862,
+      "end": 18.679,
+      "text": "de vagabundear se"
     },
     {
-      "start": 19.956,
-      "end": 20.893,
-      "text": "sin perspectiva que"
+      "start": 18.691,
+      "end": 19.52,
+      "text": "define como un"
     },
     {
-      "start": 20.906,
-      "end": 21.975,
-      "text": "deforma lo cercano."
+      "start": 19.532,
+      "end": 20.53,
+      "text": "soñador irónico y"
     },
     {
-      "start": 23.378,
-      "end": 24.208,
-      "text": "Bajo ese prisma,"
+      "start": 20.542,
+      "end": 21.143,
+      "text": "despierto."
     },
     {
-      "start": 24.532,
-      "end": 25.23,
-      "text": "la calle lisa"
+      "start": 21.972,
+      "end": 22.958,
+      "text": "Como señala César"
     },
     {
-      "start": 25.241,
-      "end": 25.758,
-      "text": "se vuelve un"
+      "start": 22.97,
+      "end": 23.282,
+      "text": "Aira,"
     },
     {
-      "start": 25.77,
-      "end": 26.9,
-      "text": "escaparate grotesco,"
+      "start": 23.583,
+      "end": 24.617,
+      "text": "practica una mirada"
     },
     {
-      "start": 27.176,
-      "end": 27.549,
-      "text": "como en los"
+      "start": 24.629,
+      "end": 25.434,
+      "text": "de contacto sin"
     },
     {
-      "start": 27.561,
-      "end": 28.439,
-      "text": "cartones de Goya,"
+      "start": 25.446,
+      "end": 26.42,
+      "text": "distancia estética,"
     },
     {
-      "start": 28.703,
-      "end": 29.171,
-      "text": "y la noche"
+      "start": 26.6,
+      "end": 27.357,
+      "text": "que transforma la"
     },
     {
-      "start": 29.183,
-      "end": 30.205,
-      "text": "aparece recortada en"
+      "start": 27.369,
+      "end": 28.403,
+      "text": "calle en escaparate"
     },
     {
-      "start": 30.217,
-      "end": 30.782,
-      "text": "geometrías"
+      "start": 28.415,
+      "end": 29.605,
+      "text": "y escenario grotesco"
     },
     {
-      "start": 30.794,
-      "end": 31.719,
-      "text": "expresionistas:"
+      "start": 29.617,
+      "end": 30.182,
+      "text": "goyesco."
     },
     {
-      "start": 31.972,
-      "end": 33.03,
-      "text": "ventanas iluminadas"
+      "start": 31.634,
+      "end": 32.163,
+      "text": "Segundo,"
     },
     {
-      "start": 33.042,
-      "end": 33.871,
-      "text": "con luz amarilla"
+      "start": 32.451,
+      "end": 32.933,
+      "text": "la ciudad"
     },
     {
-      "start": 33.883,
-      "end": 34.411,
-      "text": "en el cubo"
+      "start": 32.944,
+      "end": 33.845,
+      "text": "expresionista."
     },
     {
-      "start": 34.424,
-      "end": 35.325,
-      "text": "negro nocturno."
+      "start": 34.685,
+      "end": 35.502,
+      "text": "Como marca Laura"
     },
     {
-      "start": 36.722,
-      "end": 37.419,
-      "text": "Su mirada se"
+      "start": 35.514,
+      "end": 36.488,
+      "text": "Juárez en Ventanas"
     },
     {
-      "start": 37.431,
-      "end": 38.357,
-      "text": "bifurca ante la"
+      "start": 36.5,
+      "end": 37.173,
+      "text": "iluminadas,"
     },
     {
-      "start": 38.369,
-      "end": 39.222,
-      "text": "modernización."
+      "start": 37.401,
+      "end": 37.918,
+      "text": "la noche se"
     },
     {
-      "start": 40.049,
-      "end": 40.602,
-      "text": "Por un lado,"
+      "start": 37.93,
+      "end": 38.615,
+      "text": "traza en cubos"
     },
     {
-      "start": 40.867,
-      "end": 41.564,
-      "text": "Corrientes por la"
+      "start": 38.627,
+      "end": 39.661,
+      "text": "negros y rectángulos"
     },
     {
-      "start": 41.576,
-      "end": 42.477,
-      "text": "noche seduce como"
+      "start": 39.673,
+      "end": 40.418,
+      "text": "amarillos entre"
     },
     {
-      "start": 42.489,
-      "end": 43.115,
-      "text": "un torbellino"
+      "start": 40.43,
+      "end": 41.5,
+      "text": "chimeneas bizcas:"
     },
     {
-      "start": 43.126,
-      "end": 43.98,
-      "text": "eléctrico donde se"
+      "start": 41.74,
+      "end": 42.522,
+      "text": "cada ventana a"
     },
     {
-      "start": 43.992,
-      "end": 44.905,
-      "text": "mezclan todas las"
+      "start": 42.534,
+      "end": 43.002,
+      "text": "las tres de"
     },
     {
-      "start": 44.917,
-      "end": 45.374,
-      "text": "clases,"
+      "start": 43.014,
+      "end": 43.856,
+      "text": "la madrugada es"
     },
     {
-      "start": 45.578,
-      "end": 46.696,
-      "text": "aunque Florida expulse"
+      "start": 43.868,
+      "end": 44.529,
+      "text": "una historia que"
     },
     {
-      "start": 46.708,
-      "end": 47.693,
-      "text": "a los desdichados."
+      "start": 44.541,
+      "end": 45.081,
+      "text": "aún no se"
     },
     {
-      "start": 48.535,
-      "end": 48.919,
-      "text": "Por otro,"
+      "start": 45.094,
+      "end": 45.623,
+      "text": "ha escrito."
     },
     {
-      "start": 49.244,
-      "end": 50.134,
-      "text": "denuncia el encierro"
+      "start": 47.066,
+      "end": 47.571,
+      "text": "Tercero,"
     },
     {
-      "start": 50.146,
-      "end": 51.059,
-      "text": "en departamentos con"
+      "start": 47.835,
+      "end": 49.17,
+      "text": "fascinación y rechazo."
     },
     {
-      "start": 51.071,
-      "end": 51.9,
-      "text": "aire calculado y"
+      "start": 50.009,
+      "end": 51.223,
+      "text": "Según Sylvia Saítta,"
     },
     {
-      "start": 51.912,
-      "end": 52.633,
-      "text": "la soledad en"
+      "start": 51.511,
+      "end": 52.581,
+      "text": "Corrientes brilla bajo"
     },
     {
-      "start": 52.646,
-      "end": 53.126,
-      "text": "medio de la"
+      "start": 52.593,
+      "end": 53.747,
+      "text": "una luz supereléctrica"
     },
     {
-      "start": 53.138,
-      "end": 53.751,
-      "text": "multitud."
+      "start": 53.759,
+      "end": 54.78,
+      "text": "donde confraternizan"
     },
     {
-      "start": 55.154,
-      "end": 56.151,
-      "text": "También construye una"
+      "start": 54.792,
+      "end": 55.321,
+      "text": "poetas,"
     },
     {
-      "start": 56.164,
-      "end": 57.161,
-      "text": "ciudad polifónica,"
+      "start": 55.538,
+      "end": 56.776,
+      "text": "ladrones y burgueses,"
     },
     {
-      "start": 57.45,
-      "end": 58.448,
-      "text": "según observa Juárez"
+      "start": 57.016,
+      "end": 57.353,
+      "text": "frente a la"
     },
     {
-      "start": 58.459,
-      "end": 59.325,
-      "text": "citando a Fritzsche:"
+      "start": 57.365,
+      "end": 58.363,
+      "text": "excluyente calle"
     },
     {
-      "start": 59.601,
-      "end": 60.25,
-      "text": "un ventrílocuo"
+      "start": 58.374,
+      "end": 58.903,
+      "text": "Florida."
     },
     {
-      "start": 60.262,
-      "end": 61.272,
-      "text": "callejero que mezcla"
+      "start": 59.732,
+      "end": 60.382,
+      "text": "Pero en Flores"
     },
     {
-      "start": 61.284,
-      "end": 61.717,
-      "text": "voseo,"
+      "start": 60.393,
+      "end": 60.766,
+      "text": "y Para qué"
     },
     {
-      "start": 62.005,
-      "end": 62.81,
-      "text": "italianismos y"
+      "start": 60.778,
+      "end": 61.608,
+      "text": "sirve el progreso,"
     },
     {
-      "start": 62.822,
-      "end": 63.315,
-      "text": "lunfardo,"
+      "start": 61.944,
+      "end": 62.521,
+      "text": "rechaza los"
     },
     {
-      "start": 63.58,
-      "end": 64.252,
-      "text": "y retrata con"
+      "start": 62.533,
+      "end": 63.614,
+      "text": "departamentos de aire"
     },
     {
-      "start": 64.265,
-      "end": 65.057,
-      "text": "corrosión tipos"
+      "start": 63.627,
+      "end": 64.997,
+      "text": "cúbicamente calculado."
     },
     {
-      "start": 65.07,
-      "end": 66.296,
-      "text": "urbanos y estafadores"
+      "start": 66.434,
+      "end": 67.167,
+      "text": "En síntesis,"
     },
     {
-      "start": 66.308,
-      "end": 66.933,
-      "text": "impunes."
-    },
-    {
-      "start": 68.33,
-      "end": 68.991,
-      "text": "Finalmente,"
-    },
-    {
-      "start": 69.304,
-      "end": 69.977,
+      "start": 67.444,
+      "end": 68.105,
       "text": "tras la crisis"
     },
     {
-      "start": 69.989,
-      "end": 70.47,
+      "start": 68.117,
+      "end": 68.598,
       "text": "del treinta,"
     },
     {
-      "start": 70.698,
-      "end": 71.311,
-      "text": "la crónica se"
+      "start": 68.91,
+      "end": 69.607,
+      "text": "Buenos Aires se"
     },
     {
-      "start": 71.323,
-      "end": 72.02,
-      "text": "politiza para"
+      "start": 69.619,
+      "end": 69.956,
+      "text": "queja:"
     },
     {
-      "start": 72.032,
-      "end": 73.234,
-      "text": "denunciar desocupados"
+      "start": 70.268,
+      "end": 71.386,
+      "text": "Arlt denuncia plazas"
     },
     {
-      "start": 73.246,
-      "end": 73.943,
-      "text": "y hospitales en"
+      "start": 71.398,
+      "end": 72.588,
+      "text": "llenas de desocupados"
     },
     {
-      "start": 73.955,
-      "end": 74.58,
-      "text": "la miseria."
+      "start": 72.6,
+      "end": 73.886,
+      "text": "y barrios abandonados."
     },
     {
-      "start": 75.42,
-      "end": 76.008,
-      "text": "Y tras viajar"
+      "start": 74.725,
+      "end": 75.627,
+      "text": "Su ciudad oscila"
     },
     {
-      "start": 76.02,
-      "end": 76.585,
-      "text": "a España y"
+      "start": 75.639,
+      "end": 76.42,
+      "text": "entre la seducción"
     },
     {
-      "start": 76.597,
-      "end": 76.934,
-      "text": "África,"
+      "start": 76.432,
+      "end": 77.357,
+      "text": "vertiginosa y la"
     },
     {
-      "start": 77.186,
-      "end": 78.208,
-      "text": "Buenos Aires regresa"
-    },
-    {
-      "start": 78.22,
-      "end": 79.097,
-      "text": "en mil novecientos"
-    },
-    {
-      "start": 79.109,
-      "end": 79.77,
-      "text": "treinta y siete"
-    },
-    {
-      "start": 79.782,
-      "end": 80.828,
-      "text": "irreconocible por las"
-    },
-    {
-      "start": 80.84,
-      "end": 81.693,
-      "text": "demoliciones."
+      "start": 77.37,
+      "end": 78.776,
+      "text": "crítica social mordaz."
     }
   ]
 }
